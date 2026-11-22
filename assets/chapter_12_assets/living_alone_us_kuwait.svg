@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="580" viewBox="0 0 1200 580" role="img" aria-labelledby="title desc">
+  <title id="title">Households with only one person: United States and Kuwait</title>
+  <desc id="desc">Two bars. United States, 2019: over 28 percent of all households contain one person. Kuwaiti households, 2018: under 1 percent contain one person, not counting domestic workers.</desc>
+  <defs>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="5" stdDeviation="8" flood-color="#1B2A4A" flood-opacity=".12"/>
+    </filter>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto">
+      <path d="M0,0 L12,6 L0,12 z" fill="#1B2A4A" stroke="none"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="580" fill="#FCFCFA"/>
+  <text x="600" y="52" text-anchor="middle" font-family="Noto Sans, Segoe UI, Arial, sans-serif" font-size="26" font-weight="700" fill="#1B2A4A">HOUSEHOLDS WITH ONLY ONE PERSON: UNITED STATES AND KUWAIT</text><text x="170" y="106" text-anchor="start" font-family="Noto Sans, Segoe UI, Arial, sans-serif" font-size="24" font-weight="700" fill="#1B2A4A">United States, 2019</text><rect x="170" y="120" width="900" height="80" rx="14" fill="#E3E6EB" stroke="none" stroke-width="0" /><rect x="170" y="120" width="252.0" height="80" rx="14" fill="#A47712" stroke="none" stroke-width="0" /><text x="442.0" y="172" text-anchor="start" font-family="Noto Sans, Segoe UI, Arial, sans-serif" font-size="26" font-weight="700" fill="#A47712">over 28%</text><text x="170" y="236" text-anchor="start" font-family="Noto Sans, Segoe UI, Arial, sans-serif" font-size="19" font-weight="500" fill="#6F7985">all households</text><text x="170" y="281" text-anchor="start" font-family="Noto Sans, Segoe UI, Arial, sans-serif" font-size="24" font-weight="700" fill="#1B2A4A">Kuwaiti households, 2018</text><rect x="170" y="295" width="900" height="80" rx="14" fill="#E3E6EB" stroke="none" stroke-width="0" /><rect x="170" y="295" width="8" height="80" rx="14" fill="#147D79" stroke="none" stroke-width="0" /><text x="198" y="347" text-anchor="start" font-family="Noto Sans, Segoe UI, Arial, sans-serif" font-size="26" font-weight="700" fill="#147D79">under 1%</text><text x="170" y="411" text-anchor="start" font-family="Noto Sans, Segoe UI, Arial, sans-serif" font-size="19" font-weight="500" fill="#6F7985">not counting domestic workers</text><text x="600" y="520" text-anchor="middle" font-family="Noto Sans, Segoe UI, Arial, sans-serif" font-size="15" font-weight="500" fill="#6F7985">Bureau of the Census 2019h, as reported in Schaefer; Shah and Fargues 2019, Kuwait Fertility Survey 2018, Table 4.2.</text><text x="600" y="545" text-anchor="middle" font-family="Noto Sans, Segoe UI, Arial, sans-serif" font-size="15" font-weight="500" fill="#6F7985">Instructor illustration.</text>
+</svg>

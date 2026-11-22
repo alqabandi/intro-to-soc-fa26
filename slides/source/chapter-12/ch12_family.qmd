@@ -1,0 +1,1531 @@
+---
+title: "The Family and Household Diversity"
+subtitle: "Dr. Fatima Alqabandi · Kuwait University"
+author: "Chapter 12 · Based on Richard T. Schaefer, *Sociology: A Brief Introduction*, 14th ed."
+output-file: ch12-family.html
+format:
+  revealjs:
+    theme: [default, ch12_ku_sociology_style.scss]
+    embed-resources: true
+    slide-number: true
+    center-title-slide: true
+    transition: fade
+    controls: false
+    progress: true
+    width: 1500
+    height: 1000
+    title-slide-attributes:
+      data-background-color: "#1B2A4A"
+---
+
+# Accordion Families: Adult Children Who Return Home {background-color="#1B2A4A"}
+
+::: {.takeaway}
+In the United States, adult children who move back in with their parents count as a new trend. In Kuwait, living with your parents until marriage is ordinary. The same living arrangement can mean different things in different societies.
+:::
+
+::: {.center}
+![](../../../assets/chapter_12_assets/friday_lunch_ai.jpg){fig-alt="Three generations of a Kuwaiti family share Friday lunch around a platter of machboos at the grandparents' home." style="max-height: 420px !important;"}
+:::
+
+<!-- ::: {.small .center style="color: #D4DBE8;"} -->
+<!-- Friday lunch at the grandparents' house. AI-generated illustration, not a photograph of real people. -->
+<!-- ::: -->
+
+<!-- Instructor enrichment: the Kuwait sentence and the image. -->
+
+## Predict: How Many Young U.S. Adults Expect to Live at Home After College? {.smaller}
+
+::: {.question-box}
+A 2019 U.S. national survey asked young Millennials, aged 22 to 28, whether they expected to live with their parents after college. What share said yes?
+:::
+
+::: {.fragment}
+- **Half** (Friedman 2019)
+- **Accordion families**: they expand and contract as adult children come and go. Others call the returning children **boomerang kids**
+- Some of these adult children are still in school. Many have **short-term or low-paying jobs** that cannot support a separate household
+- Marriages that end in divorce most often end in the **first seven years**, and divorced sons and daughters often return to their parents, sometimes with their own children (Smock and Schwartz 2020)
+:::
+
+::: {.fragment .question-box}
+Most unmarried young adults in Kuwait live with their parents, and nobody calls it a trend. Why does a U.S. sociologist need a whole book to explain the same arrangement?
+:::
+
+## Newman's Accordion Family: Why John Rollo Moved Back Home {.smaller}
+
+:::: {.columns}
+::: {.column width="76%"}
+- **John Rollo** graduated from **Williams College**, one of the most selective liberal arts colleges in the United States, and moved back into his childhood bedroom in Newton, Massachusetts
+- He could have paid rent on an apartment, especially with roommates. What he could not afford was **both** privacy **and** his plans: saving for a three-week trip to Africa to work on a mobile health-care project, to strengthen his application to Harvard's graduate program in public health
+- "Autonomy turns out to be the lesser priority" (Newman 2012)
+- His parents had already invested nearly **$200,000** in his education and expected to spend another **$50,000**. His father saw the cost as worth paying, because his son's work would "help to remake the world"
+- John's own explanation: "A lot of my friends are living at home to save money"
+:::
+
+
+::::
+
+::: {.question-box}
+Which parts of John's decision look like an individual choice? Which parts look like a pattern shaped by the job market and the cost of education?
+:::
+
+## Schaefer's Definition of the Family
+
+- Family life today differs from family life a century ago, or even a generation ago. New roles, new gender distinctions, and new child-rearing patterns have created new forms of family life
+- More women now take the **breadwinner's role**, whether married or as single parents. 
+<!-- - **Blended families**, the result of divorce and remarriage, are almost the norm in the United States (Cherlin 2021) -->
+- **Family** — a set of people related by blood, marriage, or some other agreed-on relationship, or adoption, who share the primary responsibility for reproduction and caring for members of society
+- Family patterns differ from one culture to another and even within the same culture. Yet the family is **universal**: it is found in every culture
+
+::: {.takeaway}
+This chapter looks at the family from the functionalist, conflict, interactionist, and feminist points of view.
+:::
+
+<!-- Omitted from the slide: Schaefer's statements that the word family is inadequate for "gay partnerships," "same-sex marriages," and cohabiting partners, and that in 2011 the majority of births to U.S. women under 30 occurred outside marriage (Cherlin 2011; Wildsmith et al. 2011). Restore the birth statistic if you want it for the exam. -->
+
+# Global View of the Family {background-color="#1B2A4A"}
+
+::: {.takeaway}
+Family forms vary enormously across cultures. Yet every society organizes the same three things: who belongs to the family, which relatives count, and who holds authority.
+:::
+
+:::: {.columns}
+::: {.column width="50%"}
+::: {.center}
+![](../../../assets/chapter_12_assets/betsileo_rice_fields.jpg){fig-alt="Terraced rice fields near Ambalavao in Madagascar, with three people walking between the paddies." style="max-height: 380px !important;"}
+:::
+
+::: {.small .center style="color: #D4DBE8;"}
+Rice fields near Ambalavao, in the Betsileo highlands of Madagascar. Bernard Gagnon, CC BY-SA 3.0, via Wikimedia Commons.
+:::
+:::
+
+::: {.column width="50%"}
+::: {.center}
+![](../../../assets/chapter_12_assets/yanomami_mother_child.jpg){fig-alt="A Yanomami woman and child with red face paint, photographed at Homoxi, Brazil." style="max-height: 380px !important;"}
+:::
+
+::: {.small .center style="color: #D4DBE8;"}
+Yanomami woman and child, Homoxi, Brazil, 1997. Cmacauley, CC BY-SA 3.0, via Wikimedia Commons (cropped).
+:::
+:::
+::::
+
+<!-- Photos preview the next slide's Betsileo and Yanomami cases. Commons had no suitable openly licensed photo of a Tibetan family. -->
+
+## Puzzle: Family Arrangements Among Tibetans, the Betsileo, and the Yanomami {.smaller}
+
+::: {.board}
+Schaefer describes three family arrangements. What problem might each one solve?
+:::
+
+- Among **Tibetans**, a woman may be married to more than one man at the same time, usually brothers. The system allows sons to share the limited amount of good land
+- Among the **Betsileo** of Madagascar, a man has several wives, each living in a different village where he grows rice. The wife in the village with his best rice field is considered his first, or senior, wife
+- Among the **Yanomami** of Brazil and Venezuela, marrying a cousin is proper only if the cousin is the child of your **mother's brother** or your **father's sister**. (Haviland et al. 2017; Kottak and Lukas 2019)
+<!-- - Among the **Yanomami** of Brazil and Venezuela, relations with an opposite-sex cousin are proper if the cousin is the child of your **mother's brother** or your **father's sister**. If the cousin is the child of your **mother's sister** or your **father's brother**, the same relationship counts as **incest** (Haviland et al. 2017; Kottak and Lukas 2019) -->
+
+<!-- ::: {.fragment .question-box} -->
+<!-- Which arrangement struck you as strangest? What does that reaction tell you about ethnocentrism (Chapter 3)? -->
+<!-- ::: -->
+
+::: {.fragment .takeaway}
+The family as a social institution exists in all cultures. General principles of **composition**, **kinship**, and **authority** are universal.
+:::
+
+## Nuclear and Extended Families
+
+::: {.center}
+![](../../../assets/chapter_12_assets/family_types.svg){fig-alt="Two cards. Nuclear family: a married couple and their unmarried children living together; the nucleus, or core, on which larger family groups are built. Extended family: relatives such as grandparents, aunts, or uncles live in the same home as parents and their children; a larger economic unit. A banner lists the advantages of the extended family: death, divorce, and illness put less strain on members, and in a farm or small business, extra members may mean prosperity instead of failure." style="max-height: 1000px !important;"}
+:::
+
+<!-- - **Nuclear family** — a married couple and their unmarried children living together. Most people in the United States see it as the preferred arrangement, yet **less than a quarter** of U.S. family households fit the model, and the share has fallen steadily for 50 years -->
+<!-- - **Extended family** — a family in which relatives, such as grandparents, aunts, or uncles, live in the same home as parents and their children. Such arrangements exist in the United States but are **not common** -->
+
+## Predict: How Did U.S. Living Arrangements Change from 1967 to 2019?
+
+:::: {.columns}
+::: {.column width="45%"}
+::: {.question-box}
+In 1967, about 70 percent of U.S. adults lived with a spouse. What share do you predict for 2019? Which other living arrangements grew?
+:::
+
+::: {.fragment}
+- Living with a spouse fell to **under half** of U.S. adults
+- Living **alone**, as the **child of the householder**, and with an **unmarried partner** all grew
+- The number of **single-parent households** has also increased (American Community Survey 2019a)
+:::
+:::
+
+::: {.column width="55%"}
+::: {.fragment}
+::: {.center}
+![](../../../assets/chapter_12_assets/figure_12_1.png){fig-alt="Figure 12-1, living arrangements of adults age 18 and over, 1967 and 2019. In 1967 about 70 percent lived with a spouse; the remaining 30 percent lived alone, as the child of the householder, or in other arrangements. In 2019 about 46 percent lived with a spouse, and the rest lived with an unmarried partner, alone, as the child of the householder, or in other arrangements. All others includes adults who are single parents or who live with a parent, roommate, sibling, foster child, or grandchild." style="max-height: 760px !important;"}
+:::
+:::
+:::
+::::
+
+<!-- The percentages on the slide are read from the bars of Figure 12-1; Schaefer's text gives no exact values. -->
+
+## Kuwaitis by Relationship to the Household Head, 2021 Census {.smaller}
+
+:::: {.columns}
+::: {.column width="42%"}
+::: {.question-box}
+The 2021 census recorded each Kuwaiti's relationship to the head of his or her household. What share do you think were the head's sons or daughters? What share were grandchildren and other relatives?
+:::
+
+::: {.fragment}
+- More than **half** (56 percent) were the head's **sons or daughters**, and about **1 in 9** (11 percent) were **other relatives**, such as grandchildren
+- Only **3,924** Kuwaitis lived in a household headed by their own son or daughter. Among Kuwaitis aged **65 and over**, **9 in 10** were the head of the household or the head's spouse (Central Statistical Bureau 2021)
+:::
+:::
+
+::: {.column width="58%"}
+::: {.fragment}
+::: {.center}
+![](../../../assets/chapter_12_assets/kuwait_household_relationships.svg){fig-alt="Six bars for the 1,487,580 Kuwaiti citizens in the 2021 census. Son or daughter of the head: 56 percent. Head of the household: 19 percent. Husband or wife of the head: 12 percent. Other relatives, any relative not listed, such as a grandchild: 11 percent. Brother or sister: 1.6 percent. Father or mother of the head: 0.3 percent, or 3,924 people." style="max-height: 560px !important;"}
+:::
+:::
+:::
+::::
+
+::: {.fragment .question-box}
+Figure 12-1 has a category for adults who live "as the child of the householder." In Kuwait, who is usually the householder when three generations share a home?
+:::
+
+<!-- Instructor enrichment: the whole slide. All figures are for Kuwaiti citizens.
+Source: 2021 census, Table 65, "Kuwaitis habitually residing by relationship to the reference person, nationality, five-year age groups, and gender" (Central Statistical Bureau and PACI; census.csb.gov.kw, st_id=85). Total 1,487,580: head 277,935 (18.7 percent); husband or wife 184,501 (12.4); son or daughter 830,452 (55.8); brother or sister 23,419 (1.6); father or mother 3,924 (0.3); other relatives 161,997 (10.9); no relation 4,842 (0.3); not stated 510. Aged 65 and over: 68,965, of whom 48,363 heads (70.1 percent) and 13,987 spouses (20.3), together 90.4 percent; 3,056 (4.4 percent) were the father or mother of the head.
+Ambiguities. The census tables give no definition of a household or of the "reference person." Because the 2021 census was built from PACI address records, a married son registered at a separate apartment or floor with its own address probably counts as a separate household, so these figures likely understate how many Kuwaitis live in multigenerational houses. Table 65 counts 277,935 Kuwaiti heads, but Table 113 counts 316,690 private households with a Kuwaiti head; the census does not explain the gap. Use each table only for its own shares. The table counts Kuwaiti citizens only, so domestic workers and non-Kuwaiti spouses in Kuwaiti homes are not in it.
+Answer to the question: usually the grandparent. Older Kuwaitis rarely appear as "father or mother of the head"; the younger generations appear as sons, daughters, and other relatives of the oldest. -->
+
+## Where Do Newlyweds Live? Patrilocal, Matrilocal, and Neolocal Residence {.smaller}
+
+- **Patrilocal** residence — the couple lives with or near the **husband's** family. In a study of 1,153 cultures, anthropologist David Levinson estimated that about **70 percent** follow this pattern, most often where frequent warfare made families want to keep sons nearby
+- **Matrilocal** residence — the couple lives with or near the **wife's** family, as among the Hopi and Zuni of the southwestern United States. Schaefer notes that the **Navajo** traditionally follow this pattern too
+- **Neolocal** residence — the couple lives apart from both sets of parents. Industrialization drew people to jobs in cities, and neolocality became common, especially among the **highly educated** and couples in which **both spouses work**
+
+::: {.question-box}
+Many houses in Kuwait have a separate floor or apartment for a married son. Is that household nuclear, extended, or something in between? Which residence pattern describes the newlyweds you know, and what role does the cost of housing play?
+:::
+
+<!-- ::: {.small} -->
+<!-- Crash Course Sociology, "Theories About Family and Marriage." The terms *patrilocal*, *matrilocal*, and *neolocal* do not appear in Schaefer's chapter. -->
+<!-- ::: -->
+
+<!-- Instructor enrichment, not from Schaefer, except the Navajo residence pattern, which Schaefer describes in the section on racial and ethnic differences. -->
+
+## Kuwaiti Children Living in a Relative's Household, by Age, 2021 {.smaller}
+
+::: {.center}
+![](../../../assets/chapter_12_assets/kuwait_children_other_relatives.svg){fig-alt="Four bars showing the share of Kuwaiti children recorded as other relatives of the household head, such as grandchildren, nieces, and nephews. Ages 0 to 4: 32 percent. Ages 5 to 9: 22 percent. Ages 10 to 14: 13 percent. Ages 15 to 19: 7 percent. A banner reads: 1 in 3 Kuwaiti children under 5 lives in a household headed by another relative." style="max-height: 470px !important;"}
+:::
+
+- About **1 in 3** Kuwaiti children under 5 was recorded as an **other relative** of the household head, not as the head's son or daughter. The census does not name the relative; for most young children, the head is probably a **grandparent**
+- The share falls as children grow older: **22 percent** at ages 5–9 and **13 percent** at 10–14
+- About **1 in 5** married Kuwaiti men (20 percent) was recorded as the **son** of the household head (Central Statistical Bureau 2021)
+
+::: {.question-box}
+Why might the share fall as children grow older? What does the pattern suggest about where Kuwaiti couples begin married life, and when they move to a home of their own?
+:::
+
+<!-- Instructor enrichment: the whole slide. All figures are for Kuwaiti citizens.
+Children: 2021 census, Table 65 (st_id=85). Other relatives of the head, by age: 0–4, 52,680 of 162,851 (32.3 percent); 5–9, 35,955 of 166,783 (21.6); 10–14, 21,291 of 164,838 (12.9); 15–19, 10,803 of 149,195 (7.2). Almost all the remaining children are recorded as the head's son or daughter (67.5 percent at 0–4).
+Married men: 2021 census, Table 68, "Kuwaitis habitually residing (15 years and over) by relationship to the reference person, nationality, marital status, and gender" (st_id=88). Of 254,756 married Kuwaiti men, 195,991 were heads (76.9 percent) and 51,814 were the son of the head (20.3). "Married" includes men in the milcha stage, after the marriage contract but before the couple live together, so some of these sons have not yet started married life.
+Not on the slide, because the coding is unclear: of 261,466 married Kuwaiti women, 180,111 were the head's wife (68.9 percent), 48,405 the head's daughter (18.5), and 16,594 other relatives (6.3). If wives of co-resident married sons were all coded as other relatives (daughters-in-law), that last figure should be close to the 51,814 married sons; it is far lower. Some daughters-in-law may be coded differently, some wives may be non-Kuwaiti, and the 48,405 married daughters include women in the milcha stage. Do not present the women's figures as a count of daughters-in-law.
+Ambiguity: the census is a snapshot of different children at different ages, not one group followed over time. The falling share fits a life-cycle explanation, in which young couples start in the husband's parents' home and later move out, but it could also reflect change between generations. Present the life-cycle reading as a hypothesis.
+Discussion prompts for the question, not established by these data: the wait for government housing, the cost of land and building, the floor or apartment built for a married son, and patrilocal residence from the previous slide. -->
+
+<!-- ## Family of Orientation and Family of Procreation -->
+
+<!-- - **Family of orientation** — the family you grow up in. It orients you to the world and teaches you how families work -->
+<!-- - **Family of procreation** — the family you create as an adult -->
+<!-- - **Fictive kin** — close friends who are treated as family members -->
+
+<!-- Instructor enrichment from Crash Course Sociology, "Theories About Family and Marriage." Not in Schaefer. -->
+
+## Monogamy, Serial Monogamy, and Polygamy
+
+::: {.center}
+![](../../../assets/chapter_12_assets/marriage_forms.svg){fig-alt="A tree. Monogamy, one partner, leads to serial monogamy: several spouses in a lifetime, but only one at a time. Polygamy, several husbands or wives at the same time, preferred in more than 80 percent of 565 societies in Murdock's 1957 analysis, divides into polygyny, one man with several wives, and polyandry, one woman with several husbands." style="max-height: 470px !important;"}
+:::
+
+- **Monogamy** — a form of marriage in which an individual has only one partner
+- **Serial monogamy** — a person may have several spouses in a lifetime, but only one spouse at a time. 
+- **Polygamy** — a form of marriage in which an individual may have several husbands or wives simultaneously
+
+## Polygyny and Polyandry: What Murdock Found {.smaller}
+
+- In a mid-20th-century analysis of **565 societies**, anthropologist George Murdock found that polygamy was the preferred form of marriage in **more than 80 percent**. Most societies, past and present, have preferred polygamy to monogamy
+- Polygamy declined steadily through most of the 20th century. Still, in at least **32 countries**, 5 percent of all women are in polygamous marriages (Barber 2009; Murdock 1957)
+- **Polygyny** — the marriage of a man to more than one woman at the same time. It is the most common type, endorsed by the majority of cultures Murdock sampled. The wives are often sisters, expected to share values and already experienced in sharing a household
+- In polygynous societies, **relatively few men** actually have multiple wives. 
+<!-- - In polygynous societies, **relatively few men** actually have multiple wives. Most people live in monogamous families, and having multiple wives is viewed as a **mark of status** -->
+- **Polyandry** — the marriage of a woman to more than one husband at the same time. It is exceedingly rare today.
+
+<!-- ::: {.question-box} -->
+<!-- Islamic law permits a man up to four wives, yet most marriages in Kuwait are monogamous.  -->
+<!-- ::: -->
+
+<!-- Instructor enrichment: the Kuwait question. Keep the discussion on the pattern, not on any student's family. Omitted: Schaefer's paragraph on polygamy resurfacing in U.S. debates after the Obergefell decision, per course content rules. Also omitted: Schaefer's Thinking Critically question on the economic advantages and disadvantages of monogamous, polygamous, and polyandrous families for women and men. -->
+
+## Kinship: Who Counts as a Relative?
+
+- **Kinship** — the state of being related to others. In every culture, children encounter relatives to whom they are expected to show emotional attachment
+- Kinship is **culturally learned**. It is not totally determined by biological or marital ties: **adoption** creates a kinship tie that is legally acknowledged and socially accepted
+- The family and the kin group are not the same. The family is a **household unit**; kin, such as aunts, uncles, cousins, and in-laws, do not always live together. The kin group may come together only rarely, for a wedding or a funeral
+- Kinship ties create **obligations and responsibilities**. We may feel compelled to help our kin, and free to call on them for loans and babysitting
+
+::: {.question-box}
+Think of the relatives you see every week and the ones you see only at weddings, funerals, or Eid. What explains the difference: distance, age, which side of the family they are on, or something else?
+:::
+
+## Bilateral, Patrilineal, and Matrilineal Descent {.smaller}
+
+::: {.center}
+![](../../../assets/chapter_12_assets/descent_patterns.svg){fig-alt="Three cards. Bilateral descent: both sides of the family count equally, as in the United States. Patrilineal descent, from the Latin pater, father: only the father's relatives count for property, inheritance, and emotional ties. Matrilineal descent, from the Latin mater, mother: only the mother's relatives count. A banner reads: most societies, 64 percent according to Murdock, favor one side of the family." style="max-height: 500px !important;"}
+:::
+
+- The **principle of descent** assigns people to kinship groups according to their relationship to a mother or father
+- **Bilateral descent** — both sides of a person's family are regarded as equally important. No higher value is given to the brothers of one's father than to the brothers of one's mother
+- **Patrilineal descent** — only the father's relatives are significant in terms of property, inheritance, and emotional ties. **Matrilineal descent** — only the mother's relatives are significant
+<!-- - New **reproductive technologies** combine biological and social processes to "create" a family member, so societies must draw more distinctions about who is related to whom -->
+
+## Puzzle: Why Does Arabic Have Two Words for "Uncle"? {.smaller}
+
+::: {.board}
+English has one word, *uncle*. Arabic has two: **ʿamm**, the father's brother, and **khāl**, the mother's brother. The same holds for aunts: **ʿamma** and **khāla**.
+:::
+
+::: {.center}
+![](../../../assets/chapter_12_assets/uncle_words.svg){fig-alt="A family diagram. You sit below your father and mother. Your father's brother and your mother's brother are both called uncle in English. In Arabic, the father's brother is the ʿamm and the mother's brother is the khāl. Aunts follow the same split: ʿamma and khāla." style="max-height: 340px !important;"}
+:::
+
+- Schaefer: in bilateral descent, "no higher value is given to the brothers of one's father than to the brothers of one's mother." The English word fits that system
+- In Kuwait, children carry their **father's** family name. Yet many students spend as much time with their mother's family as with their father's
+
+<!-- ::: {.fragment .question-box} -->
+<!-- Is Kuwait bilateral, patrilineal, or a mix? What does a language's kinship vocabulary reveal about which relatives a culture treats as different (Chapter 3)? -->
+<!-- ::: -->
+
+::: {.fragment .question-box}
+Is Kuwait bilateral, patrilineal, or a mix? 
+:::
+
+<!-- Instructor enrichment. -->
+
+## Patriarchy, Matriarchy, and the Egalitarian Family {.smaller}
+
+::: {.center}
+![](../../../assets/chapter_12_assets/authority_patterns.svg){fig-alt="Three cards. Patriarchy: males are expected to dominate all family decision making. Matriarchy: women have greater authority than men; very uncommon. Egalitarian family: spouses are regarded as equals; each may hold authority in different spheres." style="max-height: 330px !important;"}
+:::
+
+- Who rules the family? Conflict theorists examine the question in the context of traditional **gender stratification**, under which men have held a dominant position over women
+- **Patriarchy** — a society in which men are expected to dominate all family decision making. In many extremely patriarchal societies, women find it harder to obtain a divorce than men do
+- **Matriarchy** — a society in which women have greater authority than men. Matriarchies are very uncommon. They emerged among Native American tribal societies and in nations where men were absent for long periods because of warfare or food-gathering expeditions (Farr 1999)
+- **Egalitarian family** — an authority pattern in which spouses are regarded as equals. Not all decisions are shared: wives may hold authority in some spheres, husbands in others. Many sociologists believe the egalitarian family has begun to replace the patriarchal family as the norm across many parts of the world, though sociologists do not all agree
+
+<!-- Omitted from the slide: Schaefer's example of Iran as a patriarchal society, in which "an Iranian woman's status is typically defined by her relationship to a male relative." Restore it if you want it verbatim for the exam. Ambiguity: the text says "many sociologists believe" the egalitarian family is replacing the patriarchal one; the chapter summary says sociologists "do not agree." The slide reports both. -->
+
+## Classify: Who Decides in a Newly Married Household?
+
+::: {.board}
+Schaefer asks you to imagine you have just married. In the families you know, who usually decides: the husband, the wife, both, or the extended family?
+:::
+
+:::: {.columns}
+::: {.column width="50%"}
+1. Where will you live?
+2. How will you furnish your home?
+3. Who will cook, shop, and clean?
+4. Whose friends will come to dinner?
+:::
+
+::: {.column width="50%"}
+5. Which family do you visit on Friday?
+6. Which school will the children attend?
+7. How will the salaries be spent?
+8. When will you have your first child?
+:::
+::::
+
+::: {.fragment .question-box}
+Did "the extended family" appear in your answers? 
+:::
+
+<!-- Questions 1–4 are Schaefer's; 5–8 are instructor enrichment. -->
+
+# Sociological Perspectives on the Family {background-color="#1B2A4A"}
+
+::: {.takeaway}
+Do we need the family? Functionalists say it meets needs every society has. Conflict and feminist theorists say it also passes on inequality. Interactionists study what happens between family members day to day.
+:::
+
+## Engels and the Four Perspectives: Do We Need the Family?
+
+:::: {.columns}
+::: {.column width="74%"}
+- More than a century ago, **Friedrich Engels** ([1884] 1959), a colleague of Karl Marx, described the family as the **ultimate source of social inequality**, because it transfers power, property, and privilege
+- More recently, **conflict theorists** have argued that the family contributes to societal injustice, denies women opportunities extended to men, and limits freedom in mate selection
+- **Functionalists** focus on how the family meets its members' needs and contributes to **social stability**
+- **Interactionists** study the **face-to-face relationships** inside the family
+- **Feminists** examine the role of the **wife and mother**, especially in the absence of an adult male
+:::
+
+::: {.column width="26%"}
+![](../../../assets/chapter_12_assets/engels_portrait.jpg){fig-alt="Portrait photograph of Friedrich Engels with a full beard." style="max-height: 460px !important;"}
+
+::: {.small}
+Friedrich Engels, 1877. William Hall, public domain, via Wikimedia Commons.
+:::
+:::
+::::
+
+## Ogburn's Six Functions of the Family
+
+::: {.center}
+![](../../../assets/chapter_12_assets/ogburn_six_functions.svg){fig-alt="Six numbered cards. 1, reproduction: replaces members who die. 2, protection: ultimate responsibility for raising children. 3, socialization: passes on norms, values, and language. 4, regulation of marriage and relationships: standards defined within the family circle. 5, affection and companionship: warm, intimate relationships. 6, social status: children inherit a position from family background." style="max-height: 560px !important;"}
+:::
+
+- Sociologist **William F. Ogburn** first outlined six paramount functions of the family more than 80 years ago (Ogburn and Tibbits 1934)
+
+## Ogburn's Six Functions Explained {.smaller}
+
+1. **Reproduction** — to maintain itself, a society must replace dying members. The family contributes to human survival
+2. **Protection** — in all cultures, the family takes ultimate responsibility for the protection and upbringing of children
+3. **Socialization** — parents and other kin monitor a child's behavior and pass on the norms, values, and language of their culture
+4. **Regulation of marriage and relationships** — every society sets rules about who may marry whom and how couples may behave. These rules change over time, as courtship customs show, and they differ across cultures. Whatever the time or place, the family defines these standards most clearly
+5. **Affection and companionship** — ideally, the family gives members warm, intimate relationships that help them feel satisfied and secure. Some find these rewards outside the family, and some experience home as unpleasant or abusive. Still, we expect relatives to understand us, care for us, and be there when we need them
+6. **Provision of social status** — we inherit a social position from our parents' and siblings' background and reputation. The family gives a newborn an **ascribed status**, and family resources affect children's chances to pursue opportunities such as higher education
+
+<!-- Function 4 is reworded for the classroom. Schaefer's term is "regulation of sexual behavior"; the test bank and the chapter summary use that wording. Omitted from the slide: Schaefer's example comparing "strict Saudi Arabia to the more permissive Denmark" for function 4. -->
+
+## Discuss: Which Family Functions Have Moved Outside the Kuwaiti Home?
+
+:::: {.columns}
+::: {.column width="60%"}
+- Families traditionally also provided **religious training, education, and recreation**
+- Ogburn argued that other social institutions have gradually taken over many of those functions. **Education** once took place at the family fireside; now professionals in schools and colleges provide it
+- Even **recreation** has moved to outside groups such as soccer leagues, athletic clubs, and Twitter (Cherlin 2020)
+:::
+
+::: {.column width="40%"}
+![](../../../assets/chapter_12_assets/avenues_kuwait.jpg){fig-alt="Families with young children walking through The Avenues mall in Kuwait." style="max-height: 380px !important;"}
+
+::: {.small}
+The Avenues, Kuwait. Steve & Jem Copley, CC BY-SA 2.0, via Wikimedia Commons (cropped).
+:::
+:::
+::::
+
+::: {.board}
+Which family functions have Kuwaiti families handed to other institutions? Think of nurseries, tutoring centers, sports academies, The Avenues, and delivery apps. Which functions have stayed firmly at home?
+:::
+
+<!-- Instructor enrichment: the Kuwait examples. -->
+
+## Classify: Which of Ogburn's Six Functions?
+
+::: {.board}
+Match each scene to one of Ogburn's functions.
+:::
+
+1. A grandmother teaches her grandchildren old Kuwaiti expressions and how to greet guests at the diwaniya
+2. A well-known family name helps a new graduate get a job interview
+3. Parents insist on knowing where their teenage son is driving late at night
+4. Three siblings in three different countries talk on a family group chat every evening
+5. A family sets clear rules about how and when an engaged couple may meet before the wedding
+6. A couple decides to have a third child
+
+<!-- ::: {.fragment .question-box} -->
+<!-- Look at scene 2. A functionalist calls it the **provision of social status**. What would a conflict theorist call it? -->
+<!-- ::: -->
+
+<!-- Answers: 1 socialization; 2 provision of social status (a conflict theorist: the transfer of privilege, or wasta); 3 protection; 4 affection and companionship; 5 regulation of marriage and relationships; 6 reproduction. Instructor enrichment: the scenes. -->
+
+## Conflict View: The Family Perpetuates Male Dominance and Passes On Privilege {.smaller}
+
+- Conflict theorists see the family not as a contributor to stability but as a **reflection of the inequality** in wealth and power in the larger society
+- **Male dominance:** throughout most of human history, and in a wide range of societies, husbands have exercised overwhelming power in the family. Wives and children were long treated as the **legal property** of husbands until feminists, beginning in the mid-1800s, challenged that status. The **egalitarian family** has become more common
+- **Unequal care work:** married men do more child care than before, yet their wives still do a disproportionate amount. Worldwide, women perform about **three-quarters** of all unpaid care work (ILO 2018). In the United States, for example, there are **five stay-at-home moms** for every stay-at-home dad
+- **Domestic violence:** some husbands, and some wives, reinforce their power and control through violence. During the coronavirus pandemic, domestic violence hotlines reported **20 to 30 percent** more calls, as isolation, unemployment, and anxiety strained already tense relationships (Al-Harshani 2020; Hardesty and Ogolsky 2020)
+- **Privilege across generations:** the family is an **economic unit** that transfers **power, property, and privilege** from one generation to the next. Parents' social class shapes a child's nutrition, health care, housing, education, and **life chances** (Chapter 8), so conflict theorists argue that the family helps **maintain inequality**
+
+<!-- ::: {.question-box} -->
+<!-- A family passes on a name, a network of contacts, and a house. Where does wasta fit in this argument? -->
+<!-- ::: -->
+
+<!-- Merged from two conflict slides. Instructor enrichment: the worldwide unpaid care figure, from the International Labour Organization's 2018 report Care Work and Care Jobs for the Future of Decent Work (women perform 76.2 percent of unpaid care work, 3.2 times as much time as men); check it before class. Schaefer frames the following as U.S. findings; they are left off the slide: the first wave of feminism "in the United States"; feminist activism of the late 1960s and early 1970s; the number of U.S. fathers at home with their children nearly doubling since 1989, peaking in 2010; and the claim that the United States is "widely viewed as a land of opportunity" with restricted mobility. Cross-reference: Chapter 7 covered Kuwait's 2020 domestic violence law. No humour on this slide. -->
+
+
+## Interactionist View: Fathers' Involvement and Stepparents' Roles
+
+- Interactionists focus on the **micro level**: how individuals interact in families and other intimate relationships, from new couples to long-married ones
+- A study of two-parent households found that when **fathers are more involved** with their children, by reading to them, helping with homework, or restricting television, the children have **fewer behavior problems**, get along better with others, and are more responsible
+- Interactionists increasingly study **stepparents and stepchildren**. The persistent divorce rate, and the likelihood that a third of those divorced will remarry, make these relationships a significant part of parenting
+- Stepparents' roles vary widely. Some become **parentlike figures**; others act more like **friends or honorary aunts and uncles**. Stepparents who do not live with their stepchildren may have more distant relationships (Cherlin 2021; Smock and Schwartz 2020)
+
+<!-- ## Box 12-1: Online Dating in the United States {.smaller} -->
+
+<!-- :::: {.columns} -->
+<!-- ::: {.column width="58%"} -->
+<!-- - In a 2020 national survey, **3 in 10** U.S. adults, and **52 percent** of those who have never married, had used an online dating site or app -->
+<!-- - **12 percent** of online daters report marrying or entering a committed relationship with someone they met online -->
+<!-- - As a source of romantic partners, the Internet is **second only to friends**, ahead of family, the workplace, and the neighborhood. It matters most to people **under 50** -->
+<!-- - Sociologists observe that members of groups with a **thin or limited market** for partners are more likely to go online -->
+<!-- - **Gender differences:** women are more likely to complain that men's profiles lack detail, especially about religion or hobbies, and that men keep contacting them after they have said they are no longer interested -->
+<!-- - Online daters are **more apprehensive** about meeting an online prospect in person than about meeting a stranger in the real world (Vogels 2020a, 2020b) -->
+<!-- ::: -->
+
+<!-- ::: {.column width="42%"} -->
+<!-- ::: {.center} -->
+<!-- ![](../../../assets/chapter_12_assets/where_couples_meet.svg){fig-alt="A podium. First place: friends. Second place: the Internet. Behind both: family, the workplace, and the neighborhood, unranked. The Internet matters most to people under 50." style="max-height: 420px !important;"} -->
+<!-- ::: -->
+<!-- ::: -->
+<!-- :::: -->
+
+<!-- Omitted per course content rules: the box's figures comparing online success for those seeking same-sex and heterosexual relationships (21 and 11 percent). Omitted for the classroom: the box's Let's Discuss question asking whether students have gone out with someone they met online. OCR ambiguity: the text reads "3 in 10 people, or 52 percent of individuals who have never married"; the slide reads it as two separate figures. -->
+
+<!-- ## Box 12-1: Impression Management in Online Profiles -->
+
+<!-- - **Impression management** — altering the presentation of the self to create distinctive appearances and satisfy particular audiences (Goffman). Online dating services give users **more opportunity** to manage their self-presentation than face-to-face meetings do -->
+<!-- - Most online daters believe others **lie** about their age, marital status, and appearance. Some check public records for discrepancies -->
+<!-- - The sites have bred **new occupations**: photographers who specialize in profile pictures, editors who polish profiles, and advisers who coach clients on how to answer inquiries -->
+
+<!-- ::: {.question-box} -->
+<!-- When a match is proposed in Kuwait, families "ask about" each other. What impressions does each family try to manage, and through whom? How is that different from managing an online profile? -->
+<!-- ::: -->
+
+<!-- Instructor enrichment: the Kuwait question. Keep it about families in general, not students' own experiences. -->
+
+## Feminist View: Hochschild's Second Shift
+
+- Because "women's work" has traditionally centered on family life, feminist sociologists study **gender roles** in child care and household chores
+- **Arlie Hochschild** (1990, 2016) calls the child care and housework that employed women do after their paid work the **second shift**. For many women, the second shift now includes the care of **aging parents** too
+
+:::: {.columns}
+::: {.column width="70%"}
+::: {.center}
+![](../../../assets/chapter_12_assets/second_shift.svg){fig-alt="A day runs from morning to night. The first shift is paid work. The second shift is unpaid work at home: child care, housework, and, for many women, the care of aging parents." style="max-height: 330px !important;"}
+:::
+:::
+
+::: {.column width="30%"}
+::: {.center}
+![](../../../assets/chapter_12_assets/hochschild.jpg){fig-alt="Portrait of sociologist Arlie Russell Hochschild." style="max-height: 280px !important;"}
+:::
+
+<!-- ::: {.small .center} -->
+<!-- Arlie Russell Hochschild. Paul572, CC BY-SA 4.0, via Wikimedia Commons (cropped by Innisfree987). -->
+<!-- ::: -->
+:::
+::::
+
+::: {.question-box .smaller}
+Recall that people who care for aging parents and their own children at the same time are called the **sandwich generation**. Where have you seen the sandwich generation in Kuwait? Who in the family usually carries it?
+:::
+
+<!-- Instructor enrichment: the term sandwich generation, from Crash Course Sociology, "Stages of Family Life." Not in Schaefer. -->
+
+<!-- ## Feminist View: Single Mothers, Kin Networks, and Women's Strength -->
+
+<!-- - Feminist theorists urge social scientists to rethink the assumption that families with **no adult male** are automatically a cause for concern or even dysfunctional. Research on single mothers shows the **resiliency** of many such households, despite economic stress -->
+<!-- - Velma McBride **Murray** and colleagues (2001) found that African American single mothers draw heavily on **kin** for material resources, parenting advice, and social support -->
+<!-- - One researcher, reviewing feminist research on the family as a whole, concluded that the family is the **"source of women's strength"** (Few-Demo and Allen 2020) -->
+
+<!-- Omitted per course content rules: Schaefer's mention of feminist research on "lesbian couples." -->
+
+<!-- ## Predict: When Wives Earn More, How Do Couples Report Their Incomes? -->
+
+<!-- ::: {.question-box} -->
+<!-- Researchers matched U.S. labor surveys with tax records for couples in which the wife earns more than the husband. When surveyed, what did these husbands and wives say about their own incomes? -->
+<!-- ::: -->
+
+<!-- ::: {.fragment} -->
+<!-- :::: {.columns} -->
+<!-- ::: {.column width="55%"} -->
+<!-- - **Husbands said they earned more than they did. Wives underreported their income** (Murray-Close and Heggeness 2018) -->
+<!-- - Social norms and accepted gender norms drive expectations and behavior, including how we report facts about ourselves to others -->
+<!-- - Feminists who take the interactionist perspective stress the need to investigate such **neglected topics** in family studies -->
+<!-- ::: -->
+
+<!-- ::: {.column width="45%"} -->
+<!-- ::: {.center} -->
+<!-- ![](../../../assets/chapter_12_assets/income_misreporting.svg){fig-alt="Schematic bars, showing direction only. Husbands' survey answers are higher than their tax records: they reported more than they earned. Wives' survey answers are lower than their tax records: they reported less than they earned." style="max-height: 380px !important;"} -->
+<!-- ::: -->
+<!-- ::: -->
+<!-- :::: -->
+<!-- ::: -->
+
+<!-- ::: {.fragment .question-box} -->
+<!-- Which Chapter 2 concept does this finding threaten: the **validity** or the **reliability** of income surveys? -->
+<!-- ::: -->
+
+<!-- Answer: validity. The survey does not measure what it claims to measure, actual income, and it errs in a consistent direction. -->
+
+## Table 12-1: Sociological Perspectives on the Family
+
+| Theoretical perspective | Emphasis |
+|---|---|
+| **Functionalist** | The family as a contributor to social stability; roles of family members |
+| **Conflict** | The family as a perpetuator of inequality; transmission of poverty or wealth across generations |
+| **Interactionist** | Relationships among family members |
+| **Feminist** | The family as a perpetuator of gender roles; female-headed households |
+
+## Classify: Functionalist, Conflict, Interactionist, or Feminist?
+
+::: {.board}
+Which perspective would make each claim?
+:::
+
+1. "Families teach children how to behave well in society."
+2. "A child born into a wealthy family starts with advantages a poor child never sees."
+3. "When a father reads to his children at night, their behavior at school improves."
+4. "She works a full shift at the hospital, then cooks, checks homework, and visits her mother."
+5. "A new stepfather is unsure whether to act like a parent or a friend."
+
+<!-- Answers: 1 functionalist; 2 conflict; 3 interactionist; 4 feminist (the second shift); 5 interactionist. Instructor enrichment: the statements. -->
+
+# Marriage and Family {background-color="#1B2A4A"}
+
+::: {.takeaway}
+Choosing a spouse feels like the most personal decision a person makes. Sociologists find that rules about age, group, and similarity shape that choice long before two people meet.
+:::
+
+## Marriage Remains Common, but People Marry Later {.smaller}
+
+:::: {.columns}
+::: {.column width="55%"}
+- More than **94 percent** of U.S. men and women marry at least once. Historically, the most consistent feature of U.S. family life has been the **high rate of marriage**, and there are signs of a recent miniboom (American Community Survey 2019a)
+- **In Kuwait**, marriage is just as close to universal for men. In the 2021 census, about **95 percent** of Kuwaiti men aged 45–49 had married at least once, compared with about **91 percent** of Kuwaiti women (Central Statistical Bureau 2021)
+- We think of romance and mate selection as a matter of individual preference. Sociological analysis shows that **social institutions** and distinctive **cultural norms and values** also play an important role
+- Mate selection now takes **longer**. Concerns about financial security and personal independence have contributed to the delay
+- In **1950**, U.S. men typically first married at **23** and women at **20**. In **2019**, the average age was almost **30** for men and **28** for women. In most countries, people are now well into their 20s or even 30s before they marry
+- **Kuwaitis marry later too.** Kuwaiti women's average age at first marriage rose from **18.9** in **1965** to **25.5** in **2000** (Shah 2004). In **2021** it was about **26** for Kuwaiti women and about **28** for Kuwaiti men
+:::
+
+::: {.column width="45%"}
+::: {.center}
+![](../../../assets/chapter_12_assets/marriage_age_1950_2019.svg){fig-alt="Two arrows on an age scale. Men: from 23 in 1950 to almost 30 in 2019. Women: from 20 in 1950 to 28 in 2019." style="max-height: 420px !important;"}
+:::
+:::
+::::
+
+<!-- Instructor enrichment: the two Kuwait bullets. All figures are for Kuwaiti citizens only.
+Ever married: 2021 census table "Kuwaiti population aged 15 and above, by sex, age group and marital status," Central Statistical Bureau and Public Authority for Civil Information, as reproduced by Gulf Labour Markets and Migration (gulfmigration.grc.net). Men 45–49: 31,545 of 33,337 ever married (94.6 percent); women 45–49: 34,965 of 38,513 (90.8 percent); "not stated" excluded. Check against the bureau's own census Table 17 at census.csb.gov.kw.
+Age at marriage: Nasra M. Shah, "Women's Socioeconomic Characteristics and Marital Patterns in a Rapidly Developing Muslim Society, Kuwait," Journal of Comparative Family Studies 35(2), 2004, pp. 163–183: the singulate mean age at marriage for Kuwaiti women rose from 18.9 (1965 census) to 25.5 (2000). The 2021 figures (women 25.8, men 28.4) are my calculation from the same 2021 census table, using Hajnal's singulate mean age at marriage, the method behind Shah's census figures. Shah gives no figures for men; Kohli and Al-Omaim (1990) found little change for Kuwaiti men between 1970 and 1985.
+Do not mix in other measures: marriage registrations give a lower mean age (Kuwaiti men 26.1 and women 23.5 in 2013; GCC-Stat, Marriage and Divorce Statistics in the GCC Countries 2010–2015), and figures quoted online for "Kuwait" (for example 29.9 and 28.7 for 2018) appear to include non-Kuwaiti residents.
+Optional discussion point from the same census table: about half of Kuwaiti men aged 25–29 (51 percent) and over a third of Kuwaiti women aged 25–29 (37 percent) had never married. -->
+
+## Predict: Figure 12-2, Median Age at First Marriage in Nine Countries
+
+:::: {.columns}
+::: {.column width="45%"}
+::: {.question-box}
+Rank these countries from youngest to oldest median age at first marriage: Australia, Canada, Finland, France, Italy, Japan, Mexico, Poland, and the United States.
+:::
+
+::: {.fragment}
+- **Youngest:** Mexico, with median ages of **25.9** and **23.2**
+- **Oldest:** Italy, with **35.3** and **32.2**
+:::
+
+<!-- ::: {.fragment .small} -->
+<!-- The figure's legend labels the higher bar in each pair as women. Schaefer's text gives U.S. men almost 30 and women 28, so the legend's colors appear to be swapped: men marry later. -->
+<!-- ::: -->
+
+<!-- ::: {.fragment .question-box} -->
+<!-- Schaefer asks: why do people marry earlier in Mexico than in Finland? -->
+<!-- ::: -->
+:::
+
+::: {.column width="55%"}
+::: {.fragment}
+::: {.center}
+![](../../../assets/chapter_12_assets/figure_12_2.png){fig-alt="Figure 12-2, median age at first marriage, higher then lower bar for each country: Italy 35.3 and 32.2; France 34.9 and 32.8; Finland 34.3 and 31.7; Australia 31.2 and 29.9; Japan 30.5 and 29.2; USA 29.8 and 28.0; Poland 29.8 and 27.4; Canada 28.7 and 27.2; Mexico 25.9 and 23.2." style="max-height: 800px !important;"}
+:::
+:::
+:::
+::::
+
+<!-- Accuracy check: Figure 12-2's legend labels the orange (higher) bars "Women," which contradicts Schaefer's text (U.S. men almost 30, women 28). The slide flags the likely swap instead of correcting the figure. -->
+
+## Endogamy, Exogamy, and Homogamy
+
+::: {.center}
+![](../../../assets/chapter_12_assets/mate_selection_rules.svg){fig-alt="Three cards. Endogamy, from the Greek endon, within: marry within a group; marriage with others is prohibited. Exogamy, from the Greek exo, outside: marry outside certain groups, usually one's family or certain kin. Homogamy, like marries like: a conscious or unconscious tendency to choose a mate similar to oneself." style="max-height: 560px !important;"}
+:::
+
+- Many societies have explicit or unstated rules that define potential mates as **acceptable or unacceptable**
+
+## Endogamy, Exogamy, and Homogamy Defined {.smaller}
+
+- **Endogamy** — specifies the groups within which a spouse must be found and prohibits marriage with others. For example, many people are expected to marry within their ethnic or religious group. Endogamy reinforces the **cohesiveness of the group** by telling the young to marry someone "of their own kind"
+- In the United States, for example, interracial or interethnic couples make up just over **10 percent** of married-couple households (Rico et al. 2018)
+- **Exogamy** — requires mate selection outside certain groups
+- **Prohibition on marrying close relatives** — a social norm common to virtually all societies that forbids marriage between certain **culturally specified** relatives. It is a rule of exogamy. 
+<!-- - In the United States, people must marry outside the nuclear family: no one may marry a sibling, and in most states no one may marry a first cousin -->
+- **Homogamy** — the conscious or unconscious tendency to select a mate with personal characteristics similar to one's own. "Like marries like" appears in couples with similar personalities and cultural interests
+- Mate selection is unpredictable. Some couples follow the **"opposites attract"** rule instead: one partner is dependent, the other dominant and controlling
+
+## Endogamy, Exogamy, and Homogamy: What Each Is and Is Not {.smaller}
+
+| | What it is | Example of what it **is** | Example of what it is **not** |
+|---|---|---|---|
+| **Endogamy** | A **rule**: marry **within** a group | A family expects their son to marry within the same religious community | The ban on marrying a brother or sister. That rule pushes marriage **outside** the family, so it is exogamy |
+| **Exogamy** | A **rule**: marry **outside** certain groups, usually your own family or certain kin | No one may marry a brother or sister. Among the Yanomami, the child of your mother's sister is forbidden | A student marries someone from another country she met while studying abroad. No rule required her to marry outside her group, so this is a personal choice, not exogamy |
+| **Homogamy** | A **tendency**: choose someone **similar** to yourself, consciously or not | Two engineers with similar personalities who both love camping in the desert marry | A family requires their daughter to marry within the same religious community. A rule set by others is endogamy, even if the couple are also alike |
+
+::: {.fragment .takeaway}
+Endogamy and exogamy are **rules** that a group sets and enforces. Homogamy is a **pattern** in people's own choices. One marriage can show all three: a couple from the same religious community (endogamy) who are not close relatives (exogamy) and who share the same interests (homogamy).
+:::
+
+<!-- Instructor enrichment: the examples, except the Yanomami case, which is Schaefer's (Haviland et al. 2017; Kottak and Lukas 2019). The definitions follow Schaefer: endogamy "specifies the groups within which a spouse must be found and prohibits marriage with others"; exogamy "requires mate selection outside certain groups, usually one's family or certain kinfolk"; homogamy is "the conscious or unconscious tendency to select a mate with personal characteristics similar to one's own."
+Why these "is not" examples: the Arabic test bank's true/false item 12 claims that the prohibition on marrying close relatives and former U.S. laws against Black–white marriage are both examples of endogamy. The test bank marks it false, because the prohibition (Schaefer's incest taboo) is a rule of exogamy; the endogamy example on this slide prepares students for that item. The study-abroad case targets the most common student error, reading exogamy as "marrying an outsider." Exogamy names a rule that requires marrying out; it does not describe any marriage that happens to cross a group line.
+Ambiguity: the test bank's multiple-choice item 58 gives زواج الأقارب ("marriage of relatives") as the answer for endogamy; see the answer key. Keep the discussion on general patterns, not on students' own families. -->
+
+## Which Cousins May Marry? Prohibited Relatives Across Cultures
+
+::: {.board}
+Every society forbids marriage between certain close relatives. Does every society draw the line in the same place?
+:::
+
+- **The Yanomami:** a child of your mother's brother is a proper partner; a child of your mother's sister is not
+- **The United States:** most states prohibit marriage between first cousins (Schaefer)
+- **Kuwait:** Islamic law permits marriage between first cousins, and cousin marriage has a long history in the Gulf
+
+<!-- ::: {.fragment .question-box} -->
+<!-- The prohibition is universal; its boundaries are culturally specified. Medical students: what genetic questions does marriage between relatives raise, and why do Gulf countries offer premarital screening? -->
+<!-- ::: -->
+
+::: {.fragment .takeaway}
+Each society decides which relatives count as "too close." Biology alone does not settle the boundary.
+:::
+
+<!-- Instructor enrichment: the Kuwait and screening points. Keep the tone neutral; many students' parents are cousins. Terminology: the deck says "prohibition on marrying close relatives" for Schaefer's term "incest taboo" ("a social norm common to virtually all societies, prohibits sexual relationships between certain culturally specified relatives"); the test bank likely uses Schaefer's term. -->
+
+<!-- ## Classify: Endogamy, Exogamy, Homogamy, or Propinquity? -->
+
+<!-- ::: {.board} -->
+<!-- Crash Course adds a fourth pattern: **propinquity**, physical closeness. People tend to marry those who are simply nearby. Name the pattern in each case. -->
+<!-- ::: -->
+
+<!-- 1. A family expects their daughter to marry within the same religious community -->
+<!-- 2. Two engineers who both studied abroad and both love camping in the desert marry -->
+<!-- 3. The law forbids marriage between a brother and a sister -->
+<!-- 4. Two neighbors who grew up on the same street in Salwa marry -->
+<!-- 5. Two colleagues who sit in the same ministry office for three years marry -->
+<!-- 6. A family says, "We would prefer someone from a family like ours" -->
+
+<!-- Answers: 1 endogamy; 2 homogamy; 3 exogamy (the prohibition on marrying close relatives); 4 propinquity; 5 propinquity, possibly with homogamy; 6 endogamy or homogamy, a useful case for discussion. Instructor enrichment: the cases, and the term propinquity, from Crash Course Sociology, "Stages of Family Life." Not in Schaefer. -->
+
+<!-- ## Love and Marriage Are Not Always Linked -->
+
+<!-- - U.S. parents value **love** highly as a reason for marriage and encourage their children to build relationships on love and affection. Songs, films, books, television, and even cartoons reinforce the theme -->
+<!-- - At the same time, U.S. society expects parents and peers to help a person confine the search to **"socially acceptable"** partners -->
+<!-- - The coupling of love and marriage is **not a cultural universal**. Many cultures give priority in mate selection to factors other than romantic feelings -->
+<!-- - In societies with **arranged marriages** arranged by parents or religious authorities, **economic considerations** play a significant role. The couple is expected to develop love after the marriage, if at all (J. Lee 2013) -->
+
+<!-- ::: {.small} -->
+<!-- Crash Course Sociology adds that marrying for love alone is a fairly new idea. Historically, people married to tie families together or to gain economic security. -->
+<!-- ::: -->
+
+<!-- Omitted for the classroom: Schaefer's sentence that today's college students "seem more likely to hook up or cruise in large packs" than to date. -->
+
+## Box 12-2: Arranged, Hybrid, and Romantic Marriage {.smaller}
+
+::: {.center}
+![](../../../assets/chapter_12_assets/marriage_continuum.svg){fig-alt="A line runs from couple has no choice to couple has complete autonomy. Three cards sit along it. Arranged: other people, often the parents, choose the partner; love is expected to develop after marriage, if at all. Hybrid, in the middle: the son or daughter identifies the prospective spouse, and the marriage depends on the parents' approval. Romantic: the couple chooses each other; love is the rationale for marriage." style="max-height: 520px !important;"}
+:::
+
+- **Arranged marriage** — other people, often the parents, choose a person's marital partner. 
+- **Hybrid marriage** — the son or daughter identifies the prospective spouse, but the marriage depends on the parents' approval
+
+## Box 12-2: How Arranged Marriages Work and Whether They Succeed {.smaller}
+
+- In an arranged marriage, the two people typically **do not know each other**. They start on **neutral ground**, with no romantic expectations, and understanding develops as the relationship matures
+- The partners are assumed to be compatible because they come from very **similar social, economic, and cultural backgrounds**
+- Arranged marriages were historically common and remain common in many parts of **Asia and Africa**. Young people are usually socialized to expect and look forward to them. 
+- There are shifts happening though. More couples pursue **hybrid** marriages
+- **Do arranged marriages succeed?** Several small-sample studies reach widely different conclusions: some find higher marital satisfaction, others lower, others no difference from love-based marriages
+<!-- - A first-year Princeton student of Asian Indian ancestry: "In a lot of ways, it's easier. I don't have pressure to look for a boyfriend" (Allendorf 2019; Regan, Lakhanpal, and Anguiano 2012) -->
+
+<!-- ## Discuss: Where Do These Marriages Fall on the Continuum? -->
+
+<!-- ::: {.board} -->
+<!-- Place each case on the line from arranged to romantic. -->
+<!-- ::: -->
+
+<!-- 1. A mother notices a young woman at a wedding, asks about her family, and suggests her to her son -->
+<!-- 2. A young man tells his parents about a colleague he respects. The families meet, and the marriage goes ahead only with both families' approval -->
+<!-- 3. A *khatba*, a traditional matchmaker, presents several candidates, and the young woman chooses whom to meet -->
+<!-- 4. Two graduates meet while studying abroad, decide to marry, and then tell their families -->
+
+<!-- ::: {.fragment .question-box} -->
+<!-- Schaefer asks: how do cultures that practice arranged marriage view the importance of the individual compared with the family? Has the typical Kuwaiti marriage moved along this line between your grandparents' generation and yours? -->
+<!-- ::: -->
+
+<!-- Instructor enrichment: the cases. Keep the discussion on general patterns; do not ask students about their own marriages or their parents' plans. -->
+
+## Social Class Shapes Family Life {.smaller}
+
+- **Upper class:** the emphasis is on **lineage** and maintaining the family's position. You belong to a larger family tradition (think of the Rockefellers or the Kennedys), so upper-class families care a great deal about **proper training** for children
+- **Lower class:** families must first struggle to pay their bills and survive the crises of poverty. They are more likely to have **one parent at home**. Their children take on adult responsibilities, including marriage and parenthood, **earlier**, partly because they lack the money to stay in school
+- **Middle class:** families schedule more of their children's time, or even overstructure it. Low-income households face **concentrated disadvantage**, especially job insecurity and precarious work (Cooper and Pugh 2020)
+- Among the **college-educated**, both spouses delay marriage, which usually means both have solid earnings and stable job prospects. Their **divorce rates are relatively low** (Adamy and Overberg 2020)
+- Newman found that the accordion family **differs by class**. An upper-middle-class family can give space to an adult child working toward an advanced degree. Less privileged families hold on to adult children for the **labor or income** they contribute
+
+<!-- ::: {.question-box} -->
+<!-- Return to John Rollo. Would his story look the same in a family that needed his paycheck? -->
+<!-- ::: -->
+
+<!-- OCR note: the source repeats the college-educated paragraph twice, the second time with the stray citation "(femin-ization of poverty) (Semega et al. 2019)." The slide uses the first version. -->
+
+<!-- ## Race, Class, and Kin Networks in U.S. Families {.smaller} -->
+
+<!-- - The **subordinate status** of racial and ethnic minorities in the United States profoundly affects their family lives. **Lower incomes** make creating and keeping successful marriages difficult -->
+<!-- - Sociologist **William Julius Wilson** (1996, 2009) and others describe how economic restructuring over the past 60 years has hit inner cities and desolate rural areas especially hard. U.S. immigration policy has also made it hard for **intact families** from Asia and Latin America to relocate -->
+<!-- - Racial and class factors are often **closely related**: some family patterns result from class as well as culture -->
+<!-- - Black single mothers often belong to **stable, functioning kin networks** of mothers, grandmothers, and aunts who ease financial strain by sharing goods and services. Black family life has also emphasized deep **religious commitment** and high **aspirations for achievement** (Du Bois [1909] 1970; Umaña-Taylor and Hill 2020) -->
+<!-- - The **Navajo** trace descent **matrilineally**. Couples traditionally live with the wife's family, so grandparents help raise the children. Extended families provide a warm home even when no father is present (Dalla and Gamble 2001; John 2012) -->
+
+<!-- Kept brief per course content rules on U.S. race material. Figure 12-3 (single-parent families by race, 1970–2019) is in the folder but left off the deck; insert it here if you want it for the exam. -->
+
+## Familism in Mexican American and Kuwaiti Families {.smaller}
+
+:::: {.columns}
+::: {.column width="55%"}
+- **Machismo** — a sense of virility, personal worth, and pride in one's maleness, which sociologists have used to describe Mexican American men
+- **Familism** (*familismo*) — pride in the extended family, expressed through close ties and strong obligations to kinfolk outside the immediate family. Mexican Americans have traditionally placed living near their extended families above other needs and desires
+- Familism is often seen as positive, but it can have **negative consequences**. Hispanic students' strong desire to stay at home lowers their chances of earning a four-year degree and sharply reduces the chance they will apply to a **selective college**, even when their parents are college-educated
+- These patterns change with social class, education, and occupation.
+:::
+
+::: {.column width="45%"}
+::: {.example-box}
+<h3>Familism in Kuwait</h3>
+
+- **Living near family:** many families gather every week at the grandparents' house, and many homes have a floor or apartment for a married son
+- **Obligations to kin:** relatives are expected to visit during Ramadan and Eid, attend each other's weddings and condolence gatherings, and help one another
+- **Pride in the family name:** when a match is proposed, families "ask about" each other's reputation
+:::
+:::
+::::
+
+::: {.question-box}
+Schaefer finds that familism can keep students from applying to selective colleges far from home. Does family closeness shape whether Kuwaiti students accept a scholarship abroad, or which job they take? What does familism give, and what can it cost?
+:::
+
+<!-- Instructor enrichment: the Kuwait column and question. The 1987 and 1999 figures are from Nasra M. Shah, "Women's Socioeconomic Characteristics and Marital Patterns in a Rapidly Developing Muslim Society, Kuwait," Journal of Comparative Family Studies 35(2), 2004, pp. 163–183. Shah notes that part of the decline may reflect sampling differences after a change in the definition of Kuwaiti nationals. The other points are general observations; let students confirm or challenge them. -->
+
+
+# Child-Rearing Patterns {background-color="#1B2A4A"}
+
+::: {.takeaway}
+Every society expects families to raise children. Societies differ in who does the work: mothers, fathers, uncles, grandparents, stepparents, or a new adoptive family.
+:::
+
+::: {.center}
+![](../../../assets/chapter_12_assets/nair_tharavad.jpg){fig-alt="Black-and-white photograph of a large traditional Nair tharavad, a two-storey house with tiled roofs behind a compound wall, surrounded by palm trees." style="max-height: 400px !important;"}
+:::
+
+::: {.small .center style="color: #D4DBE8;"}
+A traditional Nayar *tharavad*, the ancestral house of a matrilineal family in Kerala. Photographer unknown, public domain, via Wikimedia Commons.
+:::
+
+<!-- Instructor enrichment: the tharavad. Schaefer does not mention it. -->
+
+## Child-Rearing Varies Across Cultures: The Nayars of Southern India
+
+::: {.center}
+![](../../../assets/chapter_12_assets/nayar_childrearing.svg){fig-alt="Two panels. In the United States, the mother and father are responsible for their children, and an uncle plays a peripheral role. Among the Nayars of southern India, the mother's eldest brother is responsible for her children, while the biological father's role is acknowledged." style="max-height: 330px !important;"}
+:::
+
+- The **Nayars** of southern India acknowledge the biological role of fathers, but the **mother's eldest brother** is responsible for her children. 
+- Caring for children is a **universal function** of the family. Societies vary significantly in how they assign it to family members
+<!-- - Even within the United States, children's living situations have been dramatically rearranged since the 1950s. Today **fewer than one in five** U.S. children lives in a household with a father present and working, a mother present, and no step or custodial children (P. Cohen 2014) -->
+
+::: {.question-box}
+Thinking about Kuwait, who usually helps raise children besides the parents, if at all: grandparents, an uncle, older siblings, household helpers? 
+:::
+
+## How Much Training Does Society Give You for Parenthood?
+
+<!-- ::: {.question-box} -->
+<!-- Engineering takes years of training, and medicine takes longer. How many hours of formal training does society give you before you become a parent? -->
+<!-- ::: -->
+
+
+::: {.center}
+![](../../../assets/chapter_12_assets/rossi_four_factors.svg){fig-alt="Four numbered cards. 1, little anticipatory socialization: school gives scant attention to child care and home maintenance. 2, little learning during pregnancy. 3, an abrupt transition: unlike a new job, caregiving cannot be taken on gradually. 4, no clear guidelines: little consensus on how to raise happy, well-adjusted children." style="max-height: 470px !important;"}
+:::
+
+- The socialization of children is essential to the maintenance of any culture, so **parenthood** is one of the most important, and most demanding, social roles
+<!-- - Sociologist **Alice Rossi** (1968, 1984) identified four factors that make the transition to parenthood difficult. Anticipatory socialization appeared in Chapter 4 -->
+
+
+## Grandparents Who Raise and Support Grandchildren
+
+:::: {.columns}
+::: {.column width="52%"}
+- Greater **life expectancy** makes it more likely that grandparents play a role in the lives of their adult children and grandchildren
+<!-- - About **10 percent** of all U.S. children live with a grandparent. In over **15 percent** of those households, no parent is present, so the grandparent is truly raising the child -->
+<!-- - Grandparents in the household are more common among African American, Latino, and immigrant families. Often the grandparent provides **financial** support as well as social support (Carr and Utz 2020) -->
+
+::: {.question-box}
+Friday lunch at the grandparents' house is a fixture for many Kuwaiti families. 
+:::
+:::
+
+::: {.column width="48%"}
+::: {.center}
+![](../../../assets/chapter_12_assets/figure_12_4.png){fig-alt="Figure 12-4, grandparents who support grandchildren, 2018. About 1.3 million grandparents in the labor force are responsible for most of the basic care of coresident grandchildren under 18. In the labor force: 396,993 aged 60 and over and 941,399 aged 30 to 59. Not in the labor force: 683,257 aged 60 and over and 395,165 aged 30 to 59. Coresident means grandparents and grandchildren live in the same household. Source: Bureau of the Census 2019g." style="max-height: 640px !important;"}
+:::
+:::
+::::
+
+## Adoption Defined: Functionalist and Interactionist Views {.smaller}
+
+- **Adoption** — in a legal sense, the transfer of the legal rights, responsibilities, and privileges of parenthood to a new legal parent or parents. 
+- **Functionalist view:** government has both a **humanitarian** and a **financial** stake in adoption. Adoption offers a stable family environment for children who might not otherwise receive satisfactory care. In places like the United States, unwed mothers who keep their babies tend to be of lower socioeconomic status and often need public assistance, so the government lowers its welfare expenses when children move to economically self-sufficient families
+- **Interactionist view:** adoption may require a child to adjust to a very different family environment and approach to child rearing
+
+<!-- ## International Adoption: The 2010 Haiti Earthquake -->
+
+<!-- :::: {.columns} -->
+<!-- ::: {.column width="64%"} -->
+<!-- - In 2018, **4,058** children entered the United States as the adopted children of U.S. citizens (Bureau of Consular Affairs 2020) -->
+<!-- - A new child is a major adjustment for any family. An adopted child is a bigger one, and a child from **another culture** and a different racial or ethnic background is a bigger one still -->
+<!-- - After the **2010 earthquake in Haiti**, well-meaning people from the United States arrived to rescue alleged orphans and arrange their adoption abroad. Government officials objected: some of the children **were not orphans**. Their parents were simply too poor to care for them -->
+<!-- - For the governments of overstressed developing nations, adoption can be **both a solution and a problem** -->
+<!-- ::: -->
+
+<!-- ::: {.column width="36%"} -->
+<!-- ![](../../../assets/chapter_12_assets/haiti_camp_2010.jpg){fig-alt="Children's legs at an earthquake survivor camp in Port-au-Prince; plastic bags from humanitarian meals are tied over their feet as boots." style="max-height: 380px !important;"} -->
+
+<!-- ::: {.small} -->
+<!-- Children at a survivor camp in Port-au-Prince, January 2010, wearing bags from humanitarian meals as boots. Fred W. Baker III, U.S. Department of Defense, public domain, via Wikimedia Commons. -->
+<!-- ::: -->
+<!-- ::: -->
+<!-- :::: -->
+
+<!-- Omitted per course content rules: Schaefer's paragraph on adoption by unmarried and same-sex couples, the 1995 New York decision, the Obergefell decision, and the reference to Box 12-3. -->
+
+## Is Adoption the Same Everywhere? Adoption and Kafala
+
+::: {.board}
+Schaefer writes that adoption "creates a kinship tie that is legally acknowledged and socially accepted." Does every society define that tie the same way?
+:::
+
+- Islamic law does not permit adoption that changes a child's **lineage or family name**
+- It encourages **kafala**, a guardianship: a family commits to raise, protect, and support a child, who keeps his or her own lineage
+- A guardianship performs Ogburn's **protection**, **socialization**, and **affection** functions without transferring the family name
+
+
+::: {.fragment .question-box}
+Which part of Schaefer's legal definition of adoption does kafala share, and which part does it leave out? What does that tell you about kinship being "culturally learned"?
+:::
+
+<!-- Instructor enrichment, not from Schaefer. Check current Kuwaiti practice (the Ministry of Social Affairs' foster-family arrangements) before adding any local detail. -->
+
+<!-- ## Dual-Income Families and Married Couples Who Live Apart {.smaller} -->
+
+<!-- - The family with a wage-earning husband and a wife who stays home has largely given way to the **dual-income household**. Among U.S. couples with children under 18, **93 percent** of men and **72 percent** of women were in the labor force in 2018 (Bureau of Labor Statistics 2019e) -->
+<!-- - The number of married people **living apart** has risen **44 percent** since 2000, to **3.96 million** (2018 census data). The count includes every reason except marital discord, including incarceration and nursing homes, but a sizable number live apart **for work** -->
+<!-- - Living apart is most common among adults in their **20s and 30s**, when careers are being built, and falls as couples approach retirement -->
+<!-- - The causes: **economic need** and the desire of both men and women to pursue careers. Typically one spouse rents an apartment in the city where he or she works while the other holds down the home front -->
+<!-- - Couples living apart are nothing new: for generations men worked as soldiers, truck drivers, or traveling salesmen. Now the **woman's job** is often the one that creates the separation, which reflects acceptance of the **egalitarian family** (Sklar 2020) -->
+
+<!-- ::: {.question-box} -->
+<!-- Schaefer asks: what stresses does living apart place on family life? What economic or social factors make it acceptable? -->
+<!-- ::: -->
+
+## Single-Parent Families
+
+- In recent decades, the **stigma** attached to unwed mothers and other single parents has significantly diminished
+- **Single-parent families** — families in which only one parent is present to care for the children.
+- Life in a single-parent family is **not inevitably** harder than life in a nuclear family. It is as inaccurate to assume that a single-parent family is deprived as to assume that a two-parent family is always secure and happy
+- Even so, life in a single-parent family can be extremely **stressful**, both economically and emotionally
+
+<!-- Omitted from the slide, per course content rules or classroom fit: the 2019 breakdown of single-parent families by race (19 percent of non-Hispanic white, 29 percent of Hispanic, and 53 percent of African American families with children; Figure 12-3), Schaefer's interactionist explanation of why low-income teenage women may choose motherhood, and the stereotype of "babies having babies." Restore any of these if you want them for the exam. -->
+
+## Women Who Head Kuwaiti Households, 2021 Census {.smaller}
+
+::: {.center}
+![](../../../assets/chapter_12_assets/kuwait_female_heads.svg){fig-alt="A card reads: 22 percent of Kuwaiti households were headed by a woman, 69,228 of 316,690. Four bars show these women by marital status: widowed 39 percent, divorced 33 percent, married 20 percent, never married 8 percent. A banner reads: among the 247,462 men who headed Kuwaiti households, 90 percent were married." style="max-height: 470px !important;"}
+:::
+
+- **69,228** of **316,690** Kuwaiti households, more than **1 in 5**, were headed by a woman
+- Most of these women were **widowed** (39 percent) or **divorced** (33 percent). One in five was **married**
+- Among men who headed Kuwaiti households, **90 percent** were married (Central Statistical Bureau 2021)
+
+<!-- ::: {.question-box} -->
+<!-- Schaefer writes that it is as inaccurate to assume a single-parent family is deprived as to assume a two-parent family is always secure and happy. What would you need to know about these 69,228 households before drawing any conclusion about them? -->
+<!-- ::: -->
+
+<!-- Instructor enrichment: the whole slide. All figures are for Kuwaiti heads of household.
+Source: 2021 census, Table 114, "Private households by marital status (15 years and over), nationality and gender of the head of the household" (census.csb.gov.kw; the same table as the never-married heads on the living-alone slide). Women: never married 5,297; married 13,800; divorced 23,151; widowed 26,807; not stated 173; total 69,228 (21.9 percent of 316,690). Men: never married 4,241; married 222,189 (89.8 percent); divorced 15,994; widowed 4,690; not stated 348; total 247,462.
+Table 65 gives a similar share (59,985 female heads of 277,935, 21.6 percent) and shows that many are older: 20,911 of them (35 percent) were aged 65 or over.
+Link to Table 12-1: feminists study female-headed households. Female heads are not all single parents; many widows head households of adult children and grandchildren.
+Answers to the question, for discussion: income and its source (salary, pension, alimony, or social assistance), whether children live in the household and how old they are, support from kin, and housing. Why a married woman might be recorded as the head is not answered by these data; possible reasons include a husband who lives or works elsewhere, a husband registered at another wife's address, or a non-Kuwaiti husband. Keep the discussion on the pattern, not on any student's family. No humour on this slide. -->
+
+## Stepfamilies: Remarriage Requires Resocialization
+
+- Rising divorce and remarriage rates have produced a noticeable increase in **stepfamilies**
+- **Resocialization** (Chapter 4) is required when an adult becomes a stepparent or a child becomes a stepchild and stepsibling
+- Sociologists distinguish **first-time stepfamilies** from households that have gone through repeated divorces, breakups, or changes in custody
+
+::: {.question-box}
+Schaefer asks: what special challenges might stepfamilies face? What advantages might they enjoy?
+:::
+
+## Do Children Gain When a Divorced Parent Remarries?
+
+::: {.question-box}
+A divorced father remarries. His children gain a second adult in the house and often a second income. Are they better off than children who stay in a single-parent home?
+:::
+
+::: {.fragment}
+- After reviewing many studies, sociologist **Andrew J. Cherlin** (2021) concluded that children whose parents remarry do **not** have higher levels of well-being than children in divorced single-parent families
+- Stepparents can play valuable roles, but their involvement does not guarantee a better family life. Standards may even decline
+- Children raised with **stepmothers** are likely to have less health care, education, and money spent on their food than children raised by biological mothers. The measures are also negative for **stepfathers**, but only **half as negative**
+- These results do not mean stepmothers are "evil." A stepmother may hold back so she does not seem intrusive, or rely mistakenly on the biological father to carry out parental duties (Jensen and Howard 2015; Raley and Sweeney 2020)
+:::
+
+# Divorce {background-color="#1B2A4A"}
+
+::: {.takeaway}
+"Half of all marriages end in divorce" is one of the most repeated statistics about family life. It is also misleading.
+:::
+
+## Predict: Do Half of All U.S. Marriages End in Divorce?
+
+::: {.question-box}
+The media often report that one out of every two marriages ends in divorce. True or false?
+:::
+
+::: {.fragment}
+- **Misleading.** The figure compares all divorces in a single year, regardless of when the couples married, with the number of new marriages in the same year
+- About **70 percent** of marriages that began in the 1990s were still intact in late 2014. Couples who married in the 2000s show an even stronger tendency to stay together
+- Given current trends, **two-thirds** of marriages will never end in divorce (C. Miller 2014)
+:::
+
+::: {.fragment .question-box}
+What is wrong with dividing this year's divorces by this year's marriages? Are they the same couples?
+:::
+
+## Why the "One in Two" Divorce Figure Misleads
+
+::: {.center}
+![](../../../assets/chapter_12_assets/divorce_rate_math.svg){fig-alt="Two boxes divided by each other. This year's divorces come from couples who married in many different decades, from the 1970s to the 2010s. This year's marriages come only from couples who married this year. A banner reads: follow the same couples instead; about 70 percent of 1990s marriages were intact in late 2014." style="max-height: 640px !important;"}
+:::
+
+<!-- The decade labels are illustrative; Schaefer says only that the figure counts divorces "regardless of when the couples married." -->
+
+## Figure 12-5: Marriage and Divorce Rates in the United States, 1920–2017
+
+:::: {.columns}
+::: {.column width="60%"}
+::: {.center}
+![](../../../assets/chapter_12_assets/figure_12_5.png){fig-alt="Figure 12-5, trends in marriage and divorce in the United States, 1920 to 2017, as rates per 1,000 total population. The marriage rate starts near 12, dips to about 9 around 1930, rises to about 12 in the early 1940s, spikes above 16 just after 1945, and then declines unevenly to about 7 by 2017. The divorce rate stays near 1.5 to 2 until 1940, spikes above 4 after 1945, falls back, rises to a peak above 5 around 1980, and then declines to about 3. A note reads: both the divorce rate and the marriage rate have declined since 1979." style="max-height: 560px !important;"}
+:::
+:::
+
+::: {.column width="40%"}
+- In many countries, divorce began to rise in the late 1960s and then leveled off. Since the late 1980s, it has **declined by 30 percent**
+- Two reasons: couples **wait longer to marry**, and married people tend to be **better educated** and have **higher incomes** than those who do not marry (Cohen 2020)
+:::
+::::
+
+::: {.question-box}
+Both lines spike just after 1945. What happened?
+:::
+
+<!-- Answer, instructor enrichment: the end of World War II, when soldiers returned home. -->
+
+## Predict: Do Half of Kuwaiti Marriages End in Divorce?
+
+::: {.question-box}
+In August 2025, *Al-Seyassah* ran the headline "Half of marriages end in divorce." The figures came from the Ministry of Justice: **6,968** marriage contracts and **3,661** divorces from January to June 2025. Does the headline follow from the figures?
+:::
+
+::: {.fragment}
+- **No. It repeats the U.S. mistake.** It divides six months of divorces by six months of new marriages, and the two groups are mostly different couples
+- For Kuwaiti couples in 2024, the same ratio is **5,103** divorces to **10,564** marriages, or **48 percent**. Yet **2,432** of those divorces ended marriages that had lasted **five years or more** (Ministry of Justice 2025)
+:::
+
+::: {.fragment .question-box}
+Kuwait does not publish the figure Schaefer recommends: the share of couples who married in a given year and are still married years later. What would you need to track to calculate it?
+:::
+
+<!-- Instructor enrichment: the whole slide.
+Headline: Jaber Al-Humoud, "نصف حالات الزواج ينتهي بالطلاق" (Half of marriages end in divorce), Al-Seyassah, 30 August 2025, reporting Ministry of Justice figures for January to June 2025: 6,968 marriage contracts, 3,661 divorces (52.5 percent of the marriage count), and 478 reconciliations. Gulf News repeated it on 2 September 2025 ("Kuwait: 50% of marriages ended in divorce in first six months of 2025"). The same calculation has circulated for years: Al Jazeera (19 December 2015) reported a "divorce rate" of 52.5 percent for the first half of 2015 (3,751 divorces, 7,138 marriages).
+2024 figures: Ministry of Justice, Statistical Annual Book 2024 (published 2025; moj.gov.kw), Table 9 (marriages by spouses' nationality, 1992–2024), Table 15 (divorces, 1992–2024), and Table 3 (divorces by length of marriage, 2024). "Kuwaiti couples" means a Kuwaiti husband and a Kuwaiti wife. Totals for all nationalities in 2024: 14,639 marriages and 8,168 divorces. The 2024 book is the latest full year as of November 2026; 2025 so far appears only in monthly bulletins.
+Answer to the question: follow each year's marriage contracts forward and link later divorce certificates to the year of marriage. The ministry holds both records but does not publish the linked figure. -->
+
+## How Long Kuwaiti Couples Had Been Married When They Divorced, 2024
+
+::: {.center}
+![](../../../assets/chapter_12_assets/kuwait_divorce_duration.svg){fig-alt="Five bars for the 5,103 divorces between a Kuwaiti husband and a Kuwaiti wife in 2024. Married less than 1 year: 913, 18 percent. 1 to 4 years: 1,758, 34 percent. 5 to 9 years: 886, 17 percent. 10 to 19 years: 976, 19 percent. 20 years or more: 570, 11 percent. A banner reads: 2,432 of these 5,103 divorces, 48 percent, ended marriages that began in 2019 or earlier." style="max-height: 600px !important;"}
+:::
+
+<!-- Instructor enrichment. Ministry of Justice, Statistical Annual Book 2024, Table 3, Kuwaiti husband and Kuwaiti wife; the five groups sum to 5,103. For all nationalities the shares are similar: under 1 year 17.3 percent, 1–4 years 33.8, 5–9 years 18.7, 10–19 years 19.7, 20 or more 10.5. This is the Kuwaiti version of the previous diagram: this year's divorces come from weddings in many different years. -->
+
+## Marriages and Divorces Among Kuwaiti Couples, 1993–2024 {.smaller}
+
+:::: {.columns}
+::: {.column width="60%"}
+::: {.center}
+![](../../../assets/chapter_12_assets/kuwait_marriage_divorce_1993_2024.svg){fig-alt="Two lines showing registered marriages and divorces between a Kuwaiti husband and a Kuwaiti wife each year from 1993 to 2024. Marriages rise unevenly from 6,739 in 1993 to 10,564 in 2024, with a peak of 11,322 in 2021. Divorces rise steadily from 1,579 in 1993 to 5,103 in 2024, with a dip to 3,953 in 2020." style="max-height: 520px !important;"}
+:::
+:::
+
+::: {.column width="40%"}
+- Divorces between Kuwaiti couples more than **tripled**, from **1,579** in 1993 to **5,103** in 2024. Marriages grew only about **1.6 times**, from **6,739** to **10,564**
+- Over the same years the Kuwaiti population grew about **2.4 times**, from about **657,000** to about **1.57 million**
+- Per 1,000 Kuwaiti citizens, divorces rose from **2.4** to **3.3**, and marriages fell from **10.2** to **6.7**
+- So the divorces-per-marriage ratio doubled, from **23** to **48 percent**, partly because divorce became more common and even more because marriage became less common
+:::
+::::
+
+::: {.question-box}
+Divorces fell by a fifth in 2020, and marriages reached their highest number in 2021. What happened?
+:::
+
+<!-- Instructor enrichment: the whole slide.
+Marriages and divorces: Ministry of Justice, Statistical Annual Book 2024, Tables 9 and 15 (Kuwaiti husband and Kuwaiti wife). The chart starts in 1993 because the population series has no 1992 figure. Divorces fell from 4,938 in 2019 to 3,953 in 2020 (minus 20 percent); marriages reached 11,322 in 2021, the highest in the series.
+Population: Public Authority for Civil Information and Central Statistical Bureau, "Kuwait: Population by nationality (Kuwaiti/non-Kuwaiti) (1990–Dec. 2024)," as reproduced by Gulf Labour Markets and Migration (gulfmigration.grc.net): 657,493 Kuwaitis in 1993 and 1,566,168 in 2024.
+Rates are my calculation: Kuwaiti-couple marriages and divorces divided by all Kuwaiti citizens, including children, so they are crude rates and not comparable with the U.S. rates in Figure 12-5. Kuwaiti men who married non-Kuwaiti wives are excluded from the counts but included in the population, which lowers both rates slightly. 1993: 10.25 marriages and 2.40 divorces per 1,000; 2024: 6.75 and 3.26. On a log scale, the fall in the marriage rate accounts for a little under three-fifths of the doubling of the ratio. This links to Schaefer's point that couples are waiting longer to marry, and to the earlier Kuwait bullet on age at first marriage.
+Answer to the question, instructor enrichment: the COVID-19 pandemic. Kuwait suspended most government work from March 2020 and imposed curfews, so fewer divorces were registered, and many weddings postponed in 2020 were registered in 2021. The ministry's book reports the dip but does not explain it; present this as the likely explanation, not a documented finding. -->
+
+## Divorced Kuwaitis in the 2021 Census and What the Divorce Count Includes {.smaller}
+
+:::: {.columns}
+::: {.column width="50%"}
+### Counting people
+
+- The census records each person's marital status on census day, so it follows **people** rather than certificates
+- Among Kuwaitis aged **45–49** who had ever married, about **17 percent of women** were divorced, compared with about **8.5 percent of men** (Central Statistical Bureau 2021)
+- Women make up more than **two-thirds** of the **74,422** divorced Kuwaitis aged 15 and over
+- These shares **undercount** divorce. Anyone who divorced and remarried is counted as married
+:::
+
+::: {.column width="50%"}
+### Counting certificates
+
+- About **two-thirds** of the 8,168 divorces registered in 2024 were **revocable**: the husband may take his wife back during the waiting period (*ʿidda*). The ministry registered **1,149** such reconciliations that year
+- **633** divorces came **before consummation**, after the marriage contract (*milcha*) but before the couple lived together
+- A couple who divorce, reconcile, and divorce again appear **twice** in the count (Ministry of Justice 2025)
+:::
+::::
+
+::: {.question-box}
+Why are there more than twice as many divorced Kuwaiti women as divorced men?
+:::
+
+<!-- Instructor enrichment: the whole slide.
+Census: 2021 census table "Kuwaiti population aged 15 and above, by sex, age group and marital status," Central Statistical Bureau and Public Authority for Civil Information, as reproduced by Gulf Labour Markets and Migration (gulfmigration.grc.net); the same table as the ever-married figures on the "Marriage Remains Common" slide. Women 45–49: 5,887 divorced of 34,965 ever married (16.8 percent); men 45–49: 2,681 of 31,545 (8.5 percent); "not stated" excluded. All ages: 74,422 divorced, of whom 50,981 women (68.5 percent) and 23,441 men. The census defines "divorced" as a person whose last marriage ended in divorce and who holds no current marriage contract.
+Certificates: Ministry of Justice, Statistical Annual Book 2024, all nationalities. Revocable divorces: 4,612 first revocable and 769 second revocable, 5,381 of 8,168 (65.9 percent). Reconciliations (مراجعة): 1,149, of which 63.7 percent were Kuwaiti couples. Divorces before consummation (طلاق قبل الدخول): 633. The book tabulates reconciliations separately and does not subtract them from the divorce count. A second revocable divorce can only follow an earlier divorce and reconciliation, which is why the same couple can be counted twice.
+Answer to the question: the next slide gives Schaefer's point that women are less likely than men to remarry; divorced men leave the "divorced" count when they remarry. Other possible contributors, not established by these data: Kuwaiti men can marry non-Kuwaiti wives, and a polygynous husband who divorces one wife stays "married." Keep the discussion on the pattern, not on any student's family. -->
+
+<!-- ## Remarriage and New Kin Networks -->
+
+## Remarriage
+
+- Divorce does not sour people on marriage: about **40 percent** of all marriages are remarriages
+- **Women** are less likely than men to remarry, because many keep custody of their children, which complicates a new adult relationship (Raley and Sweeney 2020)
+- Remarriage creates **kin networks** of current and prior marital relationships, which grow especially complex when children are involved or an ex-spouse remarries
+<!-- - Social media adapt too. In 2016 **Facebook** introduced a Compassion Team to help users erase ex-spouses and ex-partners from their online presence (Green 2016) -->
+<!-- - U.S. family life combines commitments to **marriage** and to **self-expression and personal growth**, and the tension between them can undermine a marriage. In **Italy**, the culture strongly supports marriage and discourages divorce. In **Sweden**, people treat marriage like cohabitation, and both last about as long (Cherlin 2021) -->
+
+## Where Divorced Kuwaitis Live, 2021 Census {.smaller}
+
+:::: {.columns}
+::: {.column width="58%"}
+::: {.center}
+![](../../../assets/chapter_12_assets/kuwait_divorced_living.svg){fig-alt="Three pairs of bars for divorced Kuwaitis, by relationship to the household head. Head of own household: 58 percent of divorced men and 39 percent of divorced women. Son or daughter of the head: 35 percent of men and 34 percent of women. Other relationship, mainly a brother, sister, or other relative of the head: 6 percent of men and 27 percent of women." style="max-height: 520px !important;"}
+:::
+:::
+
+::: {.column width="42%"}
+- About **1 in 3** divorced Kuwaitis was recorded as the **son or daughter** of the household head: 35 percent of divorced men and 34 percent of divorced women
+- **58 percent** of divorced men headed their own household, compared with **39 percent** of divorced women (Central Statistical Bureau 2021)
+- Recall the accordion families at the start of the chapter: divorced sons and daughters often return to their parents, sometimes with their own children (Smock and Schwartz 2020)
+:::
+::::
+
+::: {.question-box}
+Newman's accordion families expand when adult children cannot afford a household of their own. Does a divorced Kuwaiti son or daughter move back for the same reason, or for different ones?
+:::
+
+<!-- Instructor enrichment: the whole slide. All figures are for Kuwaiti citizens aged 15 and over.
+Source: 2021 census, Table 68 (st_id=88). Divorced men, 23,422: head 13,633 (58.2 percent); son of the head 8,287 (35.4); brother 874; other relatives 451; other categories 177. Divorced women, 50,952: head 19,887 (39.0 percent); daughter of the head 17,120 (33.6); other relatives 7,337 (14.4); wife of the head 2,816 (5.5); sister 2,474 (4.9); mother of the head 918 (1.8); other categories 400. The chart's "other relationship" bar combines everything except heads and sons or daughters.
+Ambiguities. The census does not say whether a divorced son or daughter moved back after the divorce or never left. The 2,816 divorced women recorded as the head's wife may be in the waiting period (ʿidda) after a revocable divorce, or the records may lag; the table does not say. These totals (74,374 divorced Kuwaitis) differ slightly from the 74,422 on the earlier census slide, which comes from a different table.
+Answers to the question, for discussion: housing costs and income, as in Newman; custody of children and help with child care; family norms about where a divorced daughter should live; and the "other relatives" category, which suggests some divorced women live with a brother or another relative. Keep the discussion on the pattern, not on any student's family. No humour on this slide. -->
+
+## Predict: What Raises More Moral Objection Worldwide: Divorce, Gambling, or Alcohol?
+
+::: {.question-box}
+A cross-national study asked people in 40 nations whether divorce, gambling, and alcohol use are morally acceptable. Rank the three from most to least objectionable.
+:::
+
+::: {.fragment}
+- **Gambling and alcohol** were deemed less morally acceptable than divorce
+- The majority see divorce as morally acceptable or not a moral issue at all. In only **12 of 40 nations** did at least 40 percent find divorce unacceptable, and those nations are in **Latin America, Africa, and Asia** (Poushter 2014; Wang and Schofer 2018)
+- The most important factor in the rise of divorce over the past century has been its **greater social acceptance**. People no longer consider it necessary to endure an unhappy marriage
+:::
+
+<!-- ## Four Factors Behind the Rising Acceptance of Divorce in the United States -->
+
+<!-- 1. **More liberal divorce laws.** Most states have liberalized their divorce laws in the past four decades. **No-fault divorce** laws, which let a couple end a marriage without fault on either side, caused an initial surge after they were introduced in the 1970s but had little effect beyond that -->
+<!-- 2. **Fewer children.** Families have fewer children than in the past, so divorce has become a more practical option -->
+<!-- 3. **Higher incomes.** Rising family incomes, together with free legal aid for some poor people, mean more couples can afford costly divorce proceedings -->
+<!-- 4. **More opportunities for women.** As wives become less dependent on their husbands, economically and emotionally, they may feel more able to leave a marriage that seems hopeless -->
+
+<!-- ::: {.takeaway} -->
+<!-- None of the four factors describes a particular couple. Each describes a change in society. -->
+<!-- ::: -->
+
+<!-- ## Classify: Personal Trouble or Social Pattern? Explaining Divorce -->
+
+<!-- ::: {.board} -->
+<!-- Mills's sociological imagination links individual experience to the wider society (Chapter 1). Sort each explanation: is it about one couple, or about a social pattern? -->
+<!-- ::: -->
+
+<!-- 1. "They argued about money constantly." -->
+<!-- 2. "Divorce laws no longer require proof that one spouse was at fault." -->
+<!-- 3. "She had her own job and income, so she could leave." -->
+<!-- 4. "They married too young." -->
+<!-- 5. "Couples have fewer children than they used to." -->
+<!-- 6. "He never helped at home." -->
+
+<!-- ::: {.fragment .takeaway} -->
+<!-- Every divorce has a personal story. Divorce **rates** rise and fall with laws, incomes, women's opportunities, and the age at which people marry. -->
+<!-- ::: -->
+
+<!-- Discussion notes: 1 and 6 are personal on their face, but 6 connects to the second shift; 2 and 5 are social; 3 and 4 are both, since women's opportunities and age at marriage are social trends that show up in individual cases. Instructor enrichment: the statements. -->
+
+<!-- ## Divorce and Children {.smaller} -->
+
+<!-- - More than **1 million** U.S. children see their parents divorce each year -->
+<!-- - For some, divorce ends a very dysfunctional relationship. A national study that tracked **6,332 children** before and after their parents' divorce found that their **behavior did not suffer**. Other studies find **more unhappiness** among children who live amid parental conflict than among children whose parents divorce -->
+<!-- - Still, it is simplistic to assume children are automatically better off. The parents' interests do not necessarily serve the children. Custody arrangements can take a long time to work out and are not always followed -->
+<!-- - Only about **53 percent** of court-ordered child support to custodial mothers is paid. Where only one parent has custody, that parent is overwhelmingly the **mother** -->
+<!-- - **32 percent** of children who live with custodial mothers live below the poverty level. Only about **half as many** custodial fathers live in poverty (H. Kim 2011; Grall 2020) -->
+
+<!-- ::: {.question-box} -->
+<!-- Schaefer asks: in a society that maximizes the welfare of all family members, how easy should it be for couples to divorce? How easy should it be to get married? -->
+<!-- ::: -->
+
+# Diverse Lifestyles {background-color="#1B2A4A"}
+
+::: {.takeaway}
+More people are staying single longer, and more couples are choosing not to have children. Both trends follow money: who earns it, and what children cost.
+:::
+
+## Predict: What Share of Each U.S. Generation Was Married by Age 32? {.smaller}
+
+::: {.question-box}
+Predict the share married by age 32 for each generation: the Silent Generation, Baby Boomers, Gen X, and Millennials.
+:::
+
+::: {.fragment}
+::: {.center}
+![](../../../assets/chapter_12_assets/married_by_32.svg){fig-alt="Four bars. Silent Generation, born 1928 to 1945: 65 percent married by age 32. Baby Boomers, born 1946 to 1964: 48 percent. Gen X, born 1965 to 1980: 36 percent. Millennials, born 1981 to 1996: 26 percent." style="max-height: 540px !important;"}
+:::
+
+- **69 percent** of unmarried Millennials say they would like to marry, but a higher share than in earlier generations will stay single, or single for long periods
+:::
+
+## Kuwaitis Aged 30–34 Who Had Ever Married, 2012–2021 {.smaller}
+
+::: {.center}
+![](../../../assets/chapter_12_assets/kuwait_ever_married_30_34.svg){fig-alt="Three pairs of bars for Kuwaiti citizens aged 30 to 34. 2012, born about 1978 to 1982: 86 percent of men and 85 percent of women had ever married. 2017, born about 1983 to 1987: 81 percent of men and 83 percent of women. 2021, born about 1987 to 1991: 77 percent of men and 80 percent of women." style="max-height: 430px !important;"}
+:::
+
+- Most Kuwaitis in their early thirties have married, but the share is falling. Among Kuwaiti men aged 30–34, those who had **never married** rose from about **1 in 7** in 2012 to almost **1 in 4** in 2021 (PACI 2012; Central Statistical Bureau 2021)
+- In 2012 men and women were about equally likely to have married by their early thirties. By 2021 **men** lagged behind **women**
+
+::: {.question-box}
+Schaefer links later marriage in the United States to financial security and personal independence. What delays marriage for young Kuwaiti men and women?
+:::
+
+<!-- Instructor enrichment: the whole slide. All figures are for Kuwaiti citizens; "not stated" excluded.
+Sources: Public Authority for Civil Information register tables "Population aged 15 and above by nationality (Kuwaiti/non-Kuwaiti), sex, age group and marital status," December 2012 and December 2017, and the 2021 census table "Kuwaiti population aged 15 and above, by sex, age group and marital status" (Central Statistical Bureau and PACI), all as reproduced by Gulf Labour Markets and Migration (gulfmigration.grc.net). The 2021 census was built from the same PACI administrative records, so the three years are comparable.
+Ever married at 30–34: 2012, men 35,048 of 40,631 (86.3 percent), women 36,499 of 42,921 (85.0); 2017, men 39,597 of 48,729 (81.3), women 43,443 of 52,541 (82.7); 2021, men 41,332 of 53,805 (76.8), women 44,937 of 56,069 (80.1). Never married, men: 13.7 percent in 2012, 23.2 percent in 2021. December 2013 matches 2012 closely (men 85.6, women 84.7).
+This is not Schaefer's measure. Schaefer reports "the likelihood of being married by age 32" for each generation, at a single age, without saying whether it counts current or ever-married status; this slide counts anyone aged 30–34 who has ever married, by year. Do not compare the Kuwaiti bars directly with the U.S. bars.
+Sources disagree on the level: the Kuwait Fertility Survey 2018 (Shah and Fargues 2019, Table 4.5B) found 11.2 percent of Kuwaiti women aged 30–34 never married, against 17.3 percent in the December 2017 register, and a 1987 Kuwait Child Health Survey found 4.5 percent (Al-Rashoud 1994, Table 3.3). Register and survey figures should not be mixed in one trend; the slide uses only the register series.
+Discussion prompts for the question, not established by these data: housing costs and the wait for government housing, wedding costs and mahr, study abroad, and the age at which graduates find work. -->
+
+## Remaining Single: Living Alone in the United States, 1950 and 2019 {.smaller}
+
+::: {.center}
+![](../../../assets/chapter_12_assets/living_alone.svg){fig-alt="Two bars showing the share of U.S. households made up of one person living alone. 1950: a little under 10 percent, about 4 million people. 2019: over 28 percent, more than 36 million people." style="max-height: 300px !important;"}
+:::
+
+- In **1950**, about **4 million** Americans lived alone: a little less than **10 percent** of households. Living alone was most common in Western states such as Alaska, Montana, and Nevada, where single migrant men went
+- By **2019**, more than **36 million** people lived alone: over **28 percent** of U.S. households. Single people now concentrate in **big cities**. In most cities, **35 to 45 percent** of the population is single. In Manhattan, about **half** of all households contain one person
+- A 2020 government report showed the **lowest rate of new marriages** since data collection began in **1867**
+- Being single has become both a **deliberate choice** and a result of marriage no longer being an automatic step toward adulthood (Bureau of the Census 2019h; Gemmill 2019; Klinenberg 2012)
+
+::: {.question-box}
+Few unmarried young adults in Kuwait live alone. Which of this chapter's concepts explain the difference: familism, the extended family, or the accordion family?
+:::
+
+## Living Alone in Kuwait: The 2018 Kuwait Fertility Survey and the 2021 Census {.smaller}
+
+::: {.center}
+![](../../../assets/chapter_12_assets/living_alone_us_kuwait.svg){fig-alt="Two bars. United States, 2019: over 28 percent of all households contain one person. Kuwaiti households, 2018: under 1 percent contain one person, not counting domestic workers." style="max-height: 300px !important;"}
+:::
+
+- In a national survey of Kuwaiti households in 2018, fewer than **1 percent** had a single member once domestic workers were left out. The average household had **5.3** members, and **87 percent** had at least one domestic worker (Shah and Fargues 2019)
+- The 2021 census counted **368,733** Kuwaitis aged 15 and over who had never married. Only **9,538** Kuwaiti households were headed by someone who had never married: about **3 percent** of all Kuwaiti households (Central Statistical Bureau 2021)
+
+::: {.question-box}
+A single Kuwaiti woman lives in a flat with only her housemaid. Does she live alone? How should a survey count her household?
+:::
+
+<!-- Instructor enrichment: the whole slide.
+Survey: Nasra M. Shah and Philippe Fargues, Fertility Levels, Trends, and Differentials Among Kuwaiti Nationals, Gulf Labour Markets, Migration and Population Programme Research Report, 2019 (posted online December 2021), Table 4.2 and p. 4 text: a random sample of Kuwaiti households in all six governorates; 1,124 households interviewed (66.1 percent response), including 124 with no eligible woman, so one-person households could be sampled. One usual member, excluding domestic workers: 9 households, 0.8 percent (the table's size rows total 1,140, slightly more than 1,124; the report does not explain the difference). Mean household size 5.3 (Capital 4.6, Ahmadi 5.8). No domestic worker: 13.4 percent, so 86.6 percent had at least one. The report's text says "less than 1 per cent of all Kuwaitis lived in a single-person house." Small sample: present this as a survey estimate.
+Census: 2021 census, Table 114, "Private households by marital status, nationality and gender of the head of the household" (census.csb.gov.kw): 9,538 of 316,690 Kuwaiti households had a never-married head (4,241 men, 5,297 women). Never-married Kuwaitis aged 15 and over: 368,733 (the marital-status table on earlier slides). A never-married head may live with siblings or domestic workers, so this is an upper bound on never-married Kuwaitis living alone, not a count of them. The census tables on household size (Table 115) do not separate Kuwaiti from non-Kuwaiti households.
+Answer to the question: the survey would count her as living alone, because it leaves domestic workers out of household size. The census definitions list housemaids, drivers, and cooks under "relationship to the head of the household," which suggests it would count a two-person household. The definition decides the statistic.
+Optional, handle with care and only if students raise it: across all nationalities, 322,590 of 832,569 private households in the 2021 census (39 percent) had one member (Table 115), mostly men heading their own household. This echoes Schaefer's 1950 point that living alone was most common where single migrant men went. Keep it descriptive. -->
+
+## Why More People Stay Single Longer
+
+- The trend is tied to the growing **economic independence** of young people, especially **women**. Freed from financial need, women do not have to marry to enjoy a satisfying life. Divorce, late marriage, and longer lives also play a part (Curtin and Sutton 2020)
+- Some men and women do not want to become highly dependent on one person, or to have anyone depend heavily on them
+- In a society that values **individuality and self-fulfillment**, the single lifestyle offers freedoms that married couples may not enjoy
+- Divorced parents may not feel the need to remarry. **Andrew J. Cherlin** (2009) argues that a single parent who builds a solid, supportive child-rearing relationship with other adults, such as grandparents, should not feel compelled to re-partner
+
+<!-- Omitted for the classroom: Schaefer's reason that "some singles do not want to limit their sexual intimacy to one lifetime partner." Source gap: the OCR text has no section on cohabitation, though the chapter summary defines it: "More and more people are living together without marrying, a practice known as cohabitation." -->
+
+## Marriage Without Children: Childless or Child-Free? {.smaller}
+
+::: {.center}
+![](../../../assets/chapter_12_assets/childlessness.svg){fig-alt="Two rows of ten figures. In 1976, 1 in 10 U.S. women had never given birth. By 2019, about 2 in 10 had never given birth." style="max-height: 260px !important;"}
+:::
+
+- Over the last 50 years, **childlessness** has become an important social phenomenon. The share of U.S. women who never gave birth **doubled**, from **10 percent** in 1976 to about **20 percent** by 2019. Just over half (**56 percent**) of eventually childless women expected it before turning 30 (Bureau of the Census 2019e)
+- About **16 to 22 percent** of women in the United States and other industrial countries will now finish their childbearing years without children, compared with **9 to 10 percent** in 1980 (Economist 2017c)
+- Childlessness within marriage was long seen as a **problem** to solve through adoption or artificial insemination
+- More couples now **choose** not to have children and call themselves **child-free** rather than childless. They do not believe children automatically follow marriage, or that reproduction is the duty of every married couple. They have formed support groups, with names like **No Kidding**, and set up websites
+
+<!-- Ambiguity: Schaefer gives two different childlessness figures, 10 to 20 percent (1976–2019, U.S. women who never gave birth) and 16 to 22 percent versus 9 to 10 percent in 1980 (women in the U.S. and other industrial countries). The slide reports both with their sources. -->
+
+## Predict: How Much Does It Cost to Raise a Child to Age 18?
+
+::: {.question-box}
+A U.S. government estimate for 2015 calculated what an average middle-class family spends to feed, clothe, and shelter one child from birth to age 18. What is your guess?
+:::
+
+::: {.fragment}
+- **$284,570**, about **87,000 dinars**. If the child attends college, the total could **double** (Lino et al. 2017)
+- In **1960**, parents spent **2 percent** of their income on child care and education. Now they spend **16 percent**, which reflects rising dependence on **nonfamily child care**
+- Aware of these pressures, some couples weigh the advantages of a child-free marriage
+- Childless workers are beginning to question workplace practices, such as tolerating employees who leave early for children's doctor visits, ball games, or after-school classes. As more dual-career couples balance work and family, conflicts with childless employees may increase (Blackstone 2014)
+:::
+
+<!-- Instructor enrichment: the dinar conversion, at roughly 0.31 dinars per dollar. Check the current exchange rate before class. Crash Course cites a different USDA estimate ($233,000 for children born in 2015); the slide uses Schaefer's figure. -->
+
+<!-- ## Use Your Sociological Imagination: A Society Where Fewer Couples Have Children -->
+
+<!-- ::: {.board} -->
+<!-- Schaefer asks: what would happen to our society if many more married couples suddenly decided not to have children? -->
+<!-- ::: -->
+
+<!-- :::: {.columns} -->
+<!-- ::: {.column width="55%"} -->
+<!-- - Think about **schools and universities**, the future **workforce**, **pensions**, and who will **care for aging parents** -->
+<!-- - Think about Kuwaiti family life: the **diwaniya**, Friday lunch at the grandparents' house, the **family home** with a floor for each married son -->
+<!-- - Which of Ogburn's six functions would other institutions have to take over? -->
+<!-- ::: -->
+
+<!-- ::: {.column width="45%"} -->
+<!-- ![](../../../assets/chapter_12_assets/diwaniya_ai.jpg){fig-alt="Kuwaiti men of three generations in white dishdashas talk and laugh over tea and Arabic coffee in a carpeted diwaniya." style="max-height: 420px !important;"} -->
+
+<!-- ::: {.small} -->
+<!-- A diwaniya. AI-generated illustration, not a photograph of real people. -->
+<!-- ::: -->
+<!-- ::: -->
+<!-- :::: -->
+
+<!-- Instructor enrichment: the Kuwait prompts. Omitted per course content rules and source gaps: the chapter's section on lesbian and gay relationships (not in the OCR text) and its section on cohabitation (also not in the OCR text). -->
+
+# Social Policy: Family Leave Worldwide {background-color="#1B2A4A"}
+
+::: {.takeaway}
+Of 185 countries surveyed by the International Labor Organization, only two gave women no cash benefits during maternity leave: the United States and Papua New Guinea.
+:::
+
+## Kim Knoblauch Gave Birth in the United States and in Germany
+
+- **In the United States**, Kim Knoblauch's only "maternity leave" pay was one month of accrued vacation and sick time. When she was ready to return, her **job no longer existed**. She worked for a small company, so the federal requirement to protect her job for **12 weeks** did not apply
+- **In Germany**, four years later, her family received the full range of maternity and postpartum benefits. The day after baby Eva came home, a **midwife** visited to weigh her, check the cord stump, and help with breast-feeding
+- The family also received **Kindergeld**, a government allowance toward the cost of raising children: about **$180 a month** for her two children (Expatica 2020)
+- Countries have long protected working parents: allowing pregnant women to work, prohibiting child labor, and providing family health and life insurance. Leave laws came next: first **unpaid**, then **paid**, then extended to **fathers**
+
+## Predict: Figure 12-6, Paid Parental Leave in Eight Countries {.smaller}
+
+:::: {.columns}
+::: {.column width="45%"}
+::: {.question-box}
+Which of these countries gives mothers the most weeks of paid leave: Belgium, Bulgaria, Canada, Finland, Mexico, Spain, Turkey, or the United States? Which give fathers any paid leave at all?
+:::
+
+::: {.fragment}
+- **Bulgaria:** 59 weeks for mothers, at 90 percent of salary
+- **United States:** zero weeks for mothers and fathers
+- **Canada:** 16 weeks for mothers, none for fathers
+- Every other country shown gives fathers 1 to 4 weeks
+- The pandemic's economic costs pressured some governments to **reduce** parental leave benefits (OECD 2020b)
+:::
+:::
+
+::: {.column width="55%"}
+::: {.fragment}
+::: {.center}
+![](../../../assets/chapter_12_assets/figure_12_6.png){fig-alt="Figure 12-6, paid parental leave in weeks, with the percentage of salary paid. Mothers then fathers: Bulgaria 59 weeks at 90 percent and 2 weeks at 90 percent; Finland 18 at 74 and 3 at 63; Spain 16 at 100 and 4 at 100; Turkey 16 at 67 and 1 at 100; Canada 16 at 50 and 0; Belgium 15 at 64 and 2 at 93; Mexico 12 at 100 and 1 at 100; USA 0 and 0. Data for 2018 compiled in 2020." style="max-height: 800px !important;"}
+:::
+:::
+:::
+::::
+
+<!-- ## The United States Leaves Paid Family Leave to Employers -->
+
+<!-- - Paid parental leave for mothers and fathers of newborn or newly adopted children is **common in industrial countries** -->
+<!-- - When **Australia** enacted its family leave law in **2010**, the United States became the only industrialized nation that did not mandate paid family leave -->
+<!-- - In the United States, family leave is left to **employers' discretion**, including whether leave is paid or unpaid and whether employees may use accrued sick leave -->
+<!-- - Of the **185 countries** surveyed by the International Labor Organization, only **two** provided no cash benefits for women during maternity leave: the **United States** and **Papua New Guinea** -->
+
+<!-- Ambiguity: Schaefer writes that "the United States does not even require employers to grant unpaid leave," and the chapter summary says the United States has no laws that mandate family leave, "paid or unpaid." Both conflict with Schaefer's own description of the Family and Medical Leave Act of 1993, which guarantees eligible employees up to 12 weeks of unpaid, job-protected leave. The slide avoids the contradiction by stating only what all three passages agree on. -->
+
+## Puzzle: Where Would Kuwait Sit on Figure 12-6? {.smaller}
+
+::: {.board}
+Predict how many weeks of paid leave a new mother and a new father receive in Kuwait, and at what share of salary. Does the answer differ between the government and the private sector?
+:::
+
+::: {.fragment}
+| | Mothers | Fathers |
+|---|---|---|
+| **Private sector** (Labour Law No. 6 of 2010) | **70 days** (10 weeks) at **full pay**, paid by the employer. Up to 4 more months **unpaid**, if the employer agrees | **No** paid leave |
+| **Government** (Civil Service rules) | **2 months** at **full pay** for childbirth. Kuwaiti employees can then take up to **4 more months**: 1 month at **full pay** and 3 months at **half pay**. Total: up to **6 months** | **No** paid leave |
+
+- On Figure 12-6, a private-sector mother would sit just below **Mexico** (12 weeks). A Kuwaiti government employee gets about **13 weeks** at full pay and about **13 more** at half pay
+- Kuwaiti fathers in both sectors sit with the **United States** and **Canada**: no paid leave
+:::
+
+::: {.fragment .question-box}
+Should Kuwait give fathers paid leave? How would a functionalist, a conflict theorist, and a feminist each answer?
+:::
+
+<!-- Instructor enrichment: the whole answer. Checked November 2026.
+Private sector: Law No. 6 of 2010 on Labour in the Private Sector, Article 24: "A pregnant working woman shall be entitled to a paid maternity leave of 70 days, not included in her other leaves, provided that she gives birth within this period. After the end of the maternity leave, the employer may give the working woman, at her request, an unpaid leave for a period not exceeding four months to take care of the baby." The article also bars dismissal during the leave. It applies to Kuwaiti and non-Kuwaiti workers alike. The employer pays (World Bank, Women, Business and the Law 2026, Kuwait profile). Article 25 adds two nursing hours a day and requires a nursery for children under 4 where a workplace has more than 50 women or 200 workers. Article 24 has not been amended; the law's amendments (2013, 2016, 2017, 2018) leave it unchanged.
+Government: Civil Service Decree of 4 April 1979, Article 47: two months' special leave at full pay for childbirth, not deducted from other leave, provided the birth falls within it. Civil Service Council Resolution No. 6 of 2011 (27 March 2011): four months of maternity-care leave immediately after childbirth leave for a Kuwaiti employee, the first month at full pay and the other three at half pay on request; it may also be granted to a non-Kuwaiti employee married to a Kuwaiti. Kuwait University restates both rules in its Maternity Policy for Supporting Women's Participation (document 07-2026, effective March 2026), which students can find on ku.edu.kw.
+Weeks: 70 days is 10 weeks. Two months is about 8.6 weeks; adding the first month of maternity-care leave gives about 13 weeks at full pay, followed by about 13 weeks at half pay. A non-Kuwaiti government employee who is not married to a Kuwaiti gets the two months only. Mention the nationality difference only if students raise it, and keep it descriptive.
+Fathers: neither law provides paternity leave. The ILO Global Care Policy Portal (2025) and the World Bank (2026) record no statutory paternity leave for Kuwait. Some private companies and banks give fathers one to three days under their own policies. Fathers in government may take unpaid family-care leave: the Civil Service Bureau told the National Assembly in 2018 that Council Resolution No. 13 of 1979, as amended by No. 8 of 2011, allows unpaid leave of up to 4 years for women and 3 years for men (Al-Jarida, 10 March 2018). Online sources that say Kuwaiti fathers get three days of paid leave are describing Saudi Arabia's civil service rules.
+Comparison: Kuwait's private-sector 70 days falls short of the ILO standard of 14 weeks in Maternity Protection Convention No. 183 (WORLD Policy Analysis Center, CEDAW brief on Kuwait, 2023). A February 2023 proposal in the National Assembly would have given government employees four months at full pay for childbirth plus up to two years at full pay (Al-Jarida, 21 February 2023). It had not become law by March 2026, when Kuwait University's policy still cited the 2011 rules.
+Ambiguity: the civil service rules count leave in months, not days, so the government weeks on the slide are approximate. -->
+
+
+
+## Functionalist, Interactionist, Conflict, and Feminist Views of Family Leave {.smaller}
+
+- **Functionalists:** socialization is critical for newborns and newly adopted children. Family leave makes room for the **parent-child interaction** that socialization requires
+- **Interactionists:** at work, supervisors, peers, and subordinates must adjust to the worker's absence. At home, when mothers receive leave, infants are more likely to be **breast-fed**, which lowers illness and hospitalization rates for infants and benefits women's health. Paid maternity leave also reduces health care costs and recruitment and retraining costs, and improves women's long-term earnings (Heymann with McNeill 2013)
+- **Conflict theorists:** leave policy has a **class bias**. It favors long-term, full-time employees over part-time workers, many of them women
+    - **Kuwait:** Kuwaiti government employees get up to **6 months**; private-sector employees get **70 days**. A conflict theorist would also ask "Who is supposed to watch the children while the parents work?"
+    - **Hiring:** when employers pay for leave, some avoid hiring women likely to become pregnant soon (EHRC 2018; Becker et al. 2019)
+<!-- - **Feminists:** companies seem to stigmatize the use of leave beyond the limited help given to new mothers. **Flexibility stigma** — the devaluation of workers who seek or are presumed to need flexible work arrangements. Women face a tough and unfair choice: be stigmatized for taking leave, or remain in precarious, low-paying jobs (Jacobs and Padavic 2015) -->
+
+<!-- Conflict bullet, shortened for the slide. Say aloud: leave rules are often based on a worker's job history, which favors higher-level employees; unless government supports family leave, part-time workers and those who piece together several jobs cannot take part. Recalling Marx and Engels's call for workers of all countries to unite, conflict theorists argue that dividing leave policies between full-time professionals and everyone else only deepens inequality among workers (Tucker 1978). In Kuwait, 3 of the government's 6 months are at full pay, the private-sector 70 days are paid by the employer, and about 4 in 5 employed Kuwaiti women work in government (figures below). On hiring: 36 percent of British managers said it was reasonable to ask women about plans to have children during recruitment, and a field experiment found fewer callbacks for married childless women applying to part-time jobs (details below); the ILO asks countries to fund maternity leave through social insurance or public funds for this reason.
+Also omitted from the slide, Schaefer's U.S. illustration: "In the United States, employees who receive paid leave are a relatively small number of relatively affluent workers. The much larger group of workers in retail and service jobs are left out," and "Most paid leave programs in the United States are limited to long-term, full-time employees." The exam term is still "class bias"; restore the U.S. sentences if you want them verbatim.
+Instructor enrichment: the Kuwait sub-bullet. Sources are on the "Where Would Kuwait Sit on Figure 12-6?" slide: Civil Service Article 47 and Council Resolution No. 6 of 2011 (government), Labour Law No. 6 of 2010, Article 24 (private sector). The extended government leave covers Kuwaiti employees and non-Kuwaiti women married to Kuwaitis; other non-Kuwaiti government employees get two months. Raise the nationality difference only if students do, and keep it descriptive. Employment by sector: 2021 census, Table 93, "Kuwaiti employed persons (15 years and over) by work status, institutional sector, nationality and gender" (census.csb.gov.kw, st_id=1089). Of 224,988 employed Kuwaiti women, 185,446 worked in government (82.4 percent) and 37,065 in the private sector (16.5 percent); the rest were in joint, cooperative, other, or not-stated sectors. Men: 174,633 of 219,786 in government (79.5 percent).
+Discussion point, not established by these data: a conflict theorist would ask which workers the more generous rules serve, and whether the gap in leave helps keep young Kuwaiti women out of private-sector jobs.
+Instructor enrichment: the hiring sub-bullet. Not in Schaefer.
+Survey: Equality and Human Rights Commission, YouGov survey of 1,106 senior decision makers in British businesses, published February 2018 (equalityhumanrights.com, "Pregnancy and maternity discrimination research findings"). Other findings from the same survey: 59 percent agreed a woman should have to disclose during recruitment whether she is pregnant; 46 percent said it was reasonable to ask women whether they have young children; 41 percent agreed that pregnancy puts "an unnecessary cost burden" on the workplace. These are attitudes, not observed hiring decisions, and asking such questions is unlawful in Britain.
+Experiment: Sascha O. Becker, Ana Fernandes, and Doris Weichselbaumer, "Discrimination in Hiring Based on Potential and Realized Fertility: Evidence from a Large-Scale Field Experiment," Labour Economics 59 (2019): 139–152. About 9,000 fictitious applications. For part-time jobs, married childless women received 4–6 percentage points fewer callbacks than single childless women, an effect the authors call marginally significant in half their specifications; mothers of older children, who were unlikely to have more children soon, received 8–9 points more. For full-time jobs the authors found no significant difference, which they suggest is because applying full-time signals that childcare is arranged. Present the finding with these limits; do not say the study found discrimination in all jobs.
+ILO: Maternity Protection Convention, 2000 (No. 183), Article 6(8): "In order to protect the situation of women in the labour market, benefits in respect of the leave ... shall be provided through compulsory social insurance or public funds, or in a manner determined by national law and practice. An employer shall not be individually liable for the direct cost of any such monetary benefit ... without that employer's specific agreement," with exceptions for countries whose law already placed the cost on employers before 2000. The ILO's report Social Protection for Maternity: Key Policy Trends and Statistics (2015) adds that employer liability "often results in a double burden": the employer pays the absent woman's wages and her replacement.
+Link to Kuwait, for the "Design a Family Leave Policy" slide: in Kuwait's private sector the employer pays the 70 days of maternity leave (Labour Law No. 6 of 2010, Article 24; World Bank, Women, Business and the Law 2026). Ask students who should pay, and what each answer means for women's hiring. These sources do not show how Kuwaiti employers behave; do not present the pattern as a Kuwaiti finding. -->
+
+<!-- ## Initiating Policy: The FMLA, Paid Leave Proposals, and Company Policies {.smaller} -->
+
+<!-- - The **Family and Medical Leave Act (FMLA)** of **1993** entitles eligible employees of covered employers to up to **12 weeks** of **unpaid**, job-protected leave for specified family and medical reasons, with continued group health insurance -->
+<!-- - The proposed **FAMILY Act** would provide paid leave at up to **66 percent** of regular wages, to a maximum of **$1,000 a week**. Opponents question its cost to employers or the government; supporters cite studies showing it would promote family stability, bring long-term health benefits, and lower public assistance rates -->
+<!-- - In **2020**, President Donald Trump became the first Republican president to propose a national parental leave policy. It was not truly paid leave: new parents could collect part of their future child tax credits early and receive smaller credits for the next 10 to 15 years (Miller 2020) -->
+<!-- - Many developed nations guarantee paid leave. **Croatia** pays mothers **100 percent** of their pay for **30 weeks**; fathers receive **42 percent** for **26 weeks** -->
+<!-- - Some private companies lead. In **2015**, **Facebook** gave 12,000 employees worldwide four months of paid parental leave, and co-founder Mark Zuckerberg took two months when his first child was born (Zorthian 2015) -->
+<!-- - The details remain hard: how much coverage, for how long, and **who pays**, employers or taxpayers? -->
+
+## Design a Family Leave Policy for Kuwait
+
+::: {.board}
+Schaefer asks: should family leave be mandatory? What kind of program would you design, and who should pay for it?
+:::
+
+:::: {.columns}
+::: {.column width="50%"}
+### Decide
+
+- How many weeks for mothers? For fathers?
+- What share of salary?
+- Does it cover adoption and kafala?
+- Does it cover care for an aging parent?
+:::
+
+::: {.column width="50%"}
+### Then defend it
+
+- Who pays: the employer, the government, or both?
+- Does it reach part-time and private-sector workers?
+- How will you prevent **flexibility stigma**?
+:::
+::::
+
+<!-- Instructor enrichment, built on Schaefer's "Take the Issue with You" question 3. Business majors can cost it out; medical students can argue from the breast-feeding evidence. -->
+
+# Concluding the chapter {background-color="#1B2A4A"}
+
+::: {.takeaway}
+Living at home, marrying later, choosing a spouse, having fewer children: each looks like a private family decision. Each also follows a social pattern.
+:::
+
+## John Rollo's Accordion Family Explained with the Chapter's Concepts {.smaller}
+
+::: {.board}
+Return to John Rollo, the Williams graduate living in his childhood bedroom. Use the chapter's concepts to explain his situation.
+:::
+
+- **Functionalist:** his parents perform the **protection** function into his adulthood and invest in his **social status**
+- **Conflict:** his family transfers **privilege**: nearly $200,000 already spent on his education. Newman found that less privileged families keep adult children at home for their **labor or income**
+- **Interactionist:** how do a father and an adult son negotiate rules in the same house?
+- **Feminist:** who does the extra cooking and laundry when an adult child moves back home? Recall the **second shift**
+- **Marriage trends:** later marriage (Figure 12-2) means more years between graduation and a household of one's own
+
+::: {.question-box}
+Now explain why young adults in Kuwait live at home until marriage. Which concepts fit best: familism, the extended family, social class, or the accordion family?
+:::
+
+<!-- ## Sociology in Your Major -->
+
+<!-- - **Medicine:** premarital genetic screening and marriage between relatives; family leave and breast-feeding lower infant hospitalization rates; grandparents as caregivers; the second shift now includes the care of aging parents -->
+<!-- - **Engineering:** dual-income couples who live apart for work; homes designed with a floor for each married son, an extended family in architectural form -->
+<!-- - **Business:** flexibility stigma, the cost of paid leave set against lower recruitment and retraining costs, and childless employees' concerns about fairness at work -->
+<!-- - **Computer science:** online dating platforms built on impression management; survey data in which husbands overstate their earnings, a lesson in validity for anyone who designs a data set -->
+
+<!-- Instructor enrichment. -->
+
+## Before You Leave {.smaller}
+
+- **Family:** people related by blood, marriage, another agreed-on relationship, or adoption, who share responsibility for reproduction and care. **Nuclear** and **extended** families; **monogamy**, **serial monogamy**, **polygamy** (**polygyny**, **polyandry**)
+- **Kinship** is culturally learned. Descent is **bilateral**, **patrilineal**, or **matrilineal**. Authority is **patriarchal**, **matriarchal**, or **egalitarian**
+- **Ogburn's six functions:** reproduction, protection, socialization, regulation of marriage and relationships, affection and companionship, and social status. **Conflict** theorists: the family perpetuates male dominance and passes on privilege. **Interactionists:** fathers' involvement, stepparents' roles. **Feminists:** the **second shift**, female-headed households
+- **Mate selection:** people marry later. **Endogamy**, **exogamy** (the **prohibition on marrying close relatives**), **homogamy**; **arranged**, **hybrid**, and **romantic** marriage. Family life varies by **class** (Newman's accordion family) and ethnicity (**familism**)
+- **Child rearing:** the Nayars; Rossi's four factors; grandparents; **adoption**; **single-parent**, and **stepfamilies** (Cherlin)
+- **Divorce:** the "one in two" figure misleads
+- **Diverse lifestyles:** more people live alone and marry later; more couples are **child-free** or delaying having children
+
+::: {.small}
+Next: Government and the Economy.
+:::
