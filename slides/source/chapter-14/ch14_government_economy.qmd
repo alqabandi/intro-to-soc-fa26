@@ -1,0 +1,1422 @@
+---
+title: "Government and the Economy"
+subtitle: "Dr. Fatima Alqabandi · Kuwait University"
+author: "Chapter 14 · Based on Richard T. Schaefer, *Sociology: A Brief Introduction*, 14th ed."
+output-file: ch14-government-economy.html
+format:
+  revealjs:
+    theme: [default, ch14_ku_sociology_style.scss]
+    embed-resources: true
+    slide-number: true
+    center-title-slide: true
+    transition: fade
+    controls: false
+    progress: true
+    width: 1500
+    height: 1000
+    title-slide-attributes:
+      data-background-color: "#1B2A4A"
+---
+
+# Who Rules America? Domhoff's Class-Domination Theory {background-color="#1B2A4A"}
+
+::: {.takeaway}
+Sociologist G. William Domhoff argues that unless you belong to the corporate elite, you have no real power over the U.S. economy or the government's economic policies. This chapter asks who holds power, how they hold it, and how economies are changing.
+:::
+
+## Predict: How Many Americans Say Big Corporations Have Too Much Power?
+
+::: {.question-box}
+In December 2019, a U.S. survey asked whether big corporations have too much power and should be strongly regulated to better serve the public interest. What share agreed?
+:::
+
+::: {.fragment}
+- **68 percent** (Halpin et al. 2019)
+- The public seems to share Domhoff's view of who rules America
+- In the United States, a small group of corporate elites wields more power than the entire citizenry. **Inequality of income and wealth** compounds that unequal distribution of power
+:::
+
+<!-- ::: {.fragment .question-box} -->
+<!-- How much power do you think an ordinary citizen has over a country's economy? What would you need to have more? -->
+<!-- ::: -->
+
+## Domhoff's Argument: How the Corporate Rich Dominate {.smaller}
+
+- **Domination** — one group gives orders, and others follow with little resistance. The group does not need to push hard, because it has already shaped the organizations, rules, and customs of everyday life
+- Domhoff traces domination to **distributive power**: power *over* other people. Most Americans accept the policies of the corporate rich, or at least go along with them
+- **Structural power** — the corporate rich decide where to invest and whom to hire and fire. Politicians know that voters punish them when jobs disappear, so they work hard to keep business investing
+- **The policy-planning network** — organizations that draft new policies for the corporate rich. Shared interests and close social ties kept the corporate rich united long enough to build it over many decades
+- Many Americans still **feel** powerful. They can worship freely, speak freely, and vote, and they hope to move up if they work hard
+- Domhoff's point: **rights are not the same as power**. Between **1965 and 2000**, Americans gained individual rights, and corporations gained power at the same time (Domhoff 2014a)
+
+::: {.question-box}
+How can ordinary people gain rights while a small group gains more power?
+:::
+
+<!-- Omitted from the slide: Domhoff's passages on the two-party system controlled by the Northern and Southern rich, the opinion-shaping network, and the expansion of rights "for gays and lesbians" (course content rules). The definitions of domination and structural power are the examinable core of the excerpt. -->
+
+## Predict: OXFAM's 2019 Report on the World's Billionaires {.smaller}
+
+::: {.question-box}
+Between 2017 and 2019, how often did the world gain a new billionaire: every two days, every two weeks, or every two months?
+:::
+
+::: {.fragment}
+- **Every two days**
+- The wealth of the world's billionaires rose by **$900 billion** in 2019 alone, or **$2.5 billion a day**. Meanwhile, the wealth of the poorest half of the world's population, **3.8 billion** people, **fell by 11 percent**
+- If the world's richest people paid just **0.5 percent** more tax on their wealth, it would raise more money than it would cost to educate all **262 million** children who do not go to school and to provide health care that would save an estimated **3.3 million** lives (OXFAM 2019)
+:::
+
+<!-- ::: {.fragment .takeaway} -->
+<!-- Inequality within the United States, and between the industrial powers and the developing world, shows why we need to understand economic and political institutions together. -->
+<!-- ::: -->
+
+## Economic and Political Systems: Two Intertwined Institutions
+
+- **Economic system** — the social institution through which goods and services are produced, distributed, and consumed. It shapes other parts of the social order and is shaped by them
+- **Political system** — the social institution founded on a recognized set of procedures for implementing and achieving society's goals
+- Government is the **largest employer** in the Kuwait It regulates commerce and entry into many occupations. The economy, in turn, generates the revenue that pays for government services
+
+::: {.question-box}
+Think of the job you hope to hold after graduation: doctor, engineer, accountant, programmer. Which government body licenses it, regulates it, or pays for it?
+:::
+
+<!-- Schaefer's photo caption: a boy scavenges on Smokey Mountain, a landfill in Manila, Philippines; about half of Manila's 11 million people live in slums. Use it aloud if you want an image of unequal power and wealth outside the industrial nations. -->
+
+# Economic Systems {background-color="#1B2A4A"}
+
+::: {.takeaway}
+Capitalism and socialism are ideal types. No nation fits either one exactly; every industrial economy mixes the two.
+:::
+
+## From Preindustrial Societies to the Industrial Society {.smaller}
+
+:::: {.columns}
+::: {.column width="58%"}
+- Gerhard **Lenski's** sociocultural evolution approach classifies preindustrial societies by how they organize the economy: **hunting-and-gathering**, **horticultural**, and **agrarian** societies (Chapter 5)
+- The **Industrial Revolution** took place largely in **England** from **1760 to 1830**. People left their homesteads and began working in central locations such as factories
+- **Industrial society** — a society that depends on **mechanization** to produce its goods and services
+- Over the last three centuries, industrialization has greatly increased the **wealth of nations**
+:::
+
+::: {.column width="42%"}
+::: {.center}
+![](../../../assets/chapter_14_assets/s08_coalbrookdale_by_night_1801.jpg){fig-alt="Painting of an English ironworks at night, furnaces glowing orange against a dark sky, with horses and carts in the foreground." style="max-height: 420px !important;"}
+:::
+
+::: {.small}
+Philip James de Loutherbourg, *Coalbrookdale by Night*, 1801. Science Museum, London. Public domain, via Wikimedia Commons.
+:::
+:::
+::::
+
+## Which Economy Rose from 11th to 2nd After 1990? {.smaller}
+
+:::: {.columns}
+::: {.column width="42%"}
+::: {.question-box}
+One country began to mechanize its rural areas only in the second half of the 20th century. By 2018 it had the world's second-largest economy. Which country, and where did it rank in 1990?
+:::
+
+::: {.fragment}
+- **China**, which ranked **eleventh** in 1990
+- The **United States** remained first, with a gross domestic product of about **$20.5 trillion** in 2018. China followed with about **$13.6 trillion**
+- **India** moved from 13th in 1990 into the top ten
+:::
+
+::: {.fragment .question-box}
+Schaefer asks: what changes would you expect in the next 30 years?
+:::
+:::
+
+::: {.column width="58%"}
+::: {.fragment}
+::: {.center}
+![](../../../assets/chapter_14_assets/figure_14_1.png){fig-alt="Figure 14-1, the world's largest economies, gross domestic product for 2018 in billions of dollars, with world rank in 1990. United States 20,544, ranked 1st in 1990. China 13,608, ranked 11th. Japan 4,971, ranked 2nd. Germany 3,948, ranked 3rd. Great Britain 2,855, ranked 6th. France 2,778, ranked 4th. India 2,719, ranked 13th. Italy 2,084, ranked 5th. Brazil 1,869, ranked 10th. Canada 1,713, ranked 7th." style="max-height: 800px !important;"}
+:::
+:::
+:::
+::::
+
+## Capitalism, Socialism, and Communism as Ideal Types
+
+::: {.center}
+![](../../../assets/chapter_14_assets/economic_systems.svg){fig-alt="Three cards. Capitalism: the means of production are held largely in private hands, and the main incentive is accumulating profits. Socialism: the means of production and distribution are owned collectively, and the goal is to meet people's needs rather than maximize profits. Communism: all property is communally owned, and no social distinctions are made on the basis of people's ability to produce. A banner reads: no nation fits any ideal type exactly; every industrial economy, including the United States, the European Union, and Japan, mixes capitalism and socialism." style="max-height: 620px !important;"}
+:::
+
+- Two basic types of economic system distinguish contemporary industrial societies: **capitalism** and **socialism**. One type or the other is usually more useful in describing a given society
+
+<!-- Ambiguity: the body text says "two basic types" (capitalism and socialism) and treats communism as an ideal type that socialism was expected to become; the chapter summary and Table 14-1 refer to "the three major economic systems." The slide shows all three and keeps Schaefer's "two basic types" sentence. -->
+
+## Capitalism: Private Ownership and the Pursuit of Profit {.smaller}
+
+:::: {.columns}
+::: {.column width="64%"}
+- In preindustrial societies, **land** was the source of virtually all wealth. The Industrial Revolution required people willing to take large risks to finance new inventions, machinery, and businesses
+- **Bankers, industrialists**, and other holders of large sums of money replaced landowners as the most powerful economic force
+- **Capitalism** — an economic system in which the means of production are held largely in **private hands** and the main incentive for economic activity is the accumulation of **profits**
+- Capitalist systems vary in how much the government regulates private ownership and economic activity (D. Rosenberg 1991)
+- **Laissez-faire** ("let them do") — the form that prevailed right after the Industrial Revolution. British economist **Adam Smith** (1723–1790) argued that people should compete freely, with **minimal government intervention**. Business regulated itself (Smelser 1963)
+:::
+
+::: {.column width="36%"}
+::: {.center}
+![](../../../assets/chapter_14_assets/s11_adam_smith_muir_portrait.jpg){fig-alt="Portrait of Adam Smith in profile, wearing an eighteenth-century coat and wig." style="max-height: 520px !important;"}
+:::
+
+::: {.small}
+Adam Smith, the "Muir portrait," unknown artist, c. 1800. National Galleries of Scotland. Public domain, via Wikimedia Commons.
+:::
+:::
+::::
+
+## Capitalism Today: Private Ownership with Government Regulation
+
+- Private ownership and maximizing profits remain the most significant features of capitalism. Unlike laissez-faire, today's capitalism features **government regulation**
+- Without regulation, firms can **mislead consumers**, **endanger workers' safety**, and even **defraud their own investors**, all in pursuit of profit
+- So the government of a capitalist nation often:
+    - monitors prices
+    - sets safety and environmental standards
+    - protects the rights of consumers
+    - regulates collective bargaining between labor unions and management
+- Yet under capitalism as an ideal type, government **rarely takes over ownership** of an entire industry
+
+## Why Was the Board Game Monopoly Invented? {.smaller}
+
+:::: {.columns}
+::: {.column width="56%"}
+::: {.question-box}
+For more than a century, Monopoly has entertained millions of people. Players try to dominate the economy and gleefully bankrupt each other. What was the game originally designed to teach?
+:::
+
+::: {.fragment fragment-index=1}
+- To demonstrate the **weaknesses of capitalist economies**, such as excessive rents and the tendency for money to accumulate in the hands of a few
+- **Monopoly** — control of a market by a single business firm. The firm can dictate pricing, quality standards, and availability, and buyers have nowhere else to go
+- Contemporary capitalism **tolerates monopolistic practices**, which violate the ideal of free competition that Adam Smith and other supporters of laissez-faire cherished
+:::
+:::
+
+::: {.column width="44%"}
+::: {.fragment fragment-index=1}
+::: {.center}
+![](../../../assets/chapter_14_assets/s13_landlords_game_1906.jpg){fig-alt="The 1906 Landlord's Game board, a square track of properties and railroads with corners labelled Poorhouse, Jail, Lord Blueblood's Estate, and Labor upon Mother Earth Produces Wages." style="max-height: 560px !important;"}
+:::
+
+::: {.small}
+Lizzie J. Magie, *The Landlord's Game*, Economic Game Co., New York, 1906. Image courtesy of Thomas Forsyth, LandlordsGame.info, via Wikimedia Commons.
+:::
+:::
+:::
+::::
+
+<!-- Monopoly began as Lizzie Magie's Landlord's Game (patented 1904). Point to the corners: "Poorhouse," "Lord Blueblood's Estate: No Trespassing, Go to Jail," and "Labor upon Mother Earth Produces Wages." -->
+
+## Monopolies, Antitrust Laws, and Government Bailouts {.smaller}
+
+- Some capitalist nations, such as the United States, outlaw monopolies through **antitrust legislation**, which prevents any business from controlling an entire market
+- The U.S. government allows monopolies only in exceptional cases, such as the **utility** and **transportation** industries, and regulatory agencies scrutinize them to protect the public. The long legal battles between the Justice Department and **Microsoft** show the uneasy relationship between government and private monopolies
+- **Conflict theorists:** pure monopolies are rare, yet competition is far more restricted than a "free enterprise" system implies. In many industries, **a few companies** dominate and keep new businesses out
+- **Bailouts:** from 2008, the U.S. government invested hundreds of billions of dollars in failing banks, investment firms, and insurers. In 2009 it bailed out the **automobile industry**. Both paled beside the support for the **2020 pandemic** shutdown, when the government's first step was to reassure the **energy, airline, and cruise** industries
+
+::: {.question-box}
+Think of markets in Kuwait served by only a few companies, such as mobile phone networks. What happens to prices and quality when a newcomer enters, or when one firm buys another?
+:::
+
+<!-- Instructor enrichment: the Kuwait question. Kuwait's mobile market has three operators; keep the discussion general and avoid claims about any firm's conduct. -->
+
+## What Does Your Phone Have to Do with a War in the Congo? {.smaller}
+
+:::: {.columns}
+::: {.column width="55%"}
+- **Coltan** (columbite-tantalite) goes into electronic circuit boards. U.S. manufacturers once bought most of it from **Australia**, then turned to miners in the Democratic Republic of **Congo** when demand peaked
+    - **Demand soars:** makers of cell phones, pagers, and laptops need more coltan for circuit boards
+    - **The price climbs:** up to **$600 a kilogram**, more than three times a Congolese worker's yearly wages
+    - **Neighbors raid:** Rwanda, Uganda, and Burundi, at war with one another, slash and burn the Congo's national parks to reach the coltan
+    - **The consequences:** demand for coltan indirectly **finances war** and destroys the environment
+- Since **2017**, most major manufacturers have pledged to buy only from legitimate suppliers. Yet **children** still collect much of the coltan, under the harshest working conditions
+- Globalization spreads the capitalist pursuit of profit, and developing nations are not always prepared for the sudden influx of foreign capital. It can have **unintended consequences** (Tsango 2020)
+:::
+
+::: {.column width="45%"}
+::: {.center}
+![](../../../assets/chapter_14_assets/s15_coltan_mine_rubaya_2014.jpg){fig-alt="Aerial view of a hillside coltan mine dug into hundreds of pits, with crowds of workers between them." style="max-height: 560px !important;"}
+:::
+
+::: {.small}
+Luwowo coltan mine near Rubaya, North Kivu, Democratic Republic of the Congo, 18 March 2014: a site certified as conflict-free. MONUSCO Photos, CC BY-SA 2.0, via Wikimedia Commons.
+:::
+:::
+::::
+
+<!-- The coltan diagram was replaced by the photo; its four steps and banner are now the sub-bullets and the 2017 bullet. To restore it:
+![](../../../assets/chapter_14_assets/coltan_chain.svg){fig-alt="Four steps linked by arrows. One: demand soars, as makers of cell phones, pagers, and laptops need more coltan for circuit boards. Two: the price climbs, up to 600 dollars a kilogram, more than three times a Congolese worker's yearly wages. Three: neighbors raid, as Rwanda, Uganda, and Burundi, at war with one another, slash and burn the Congo's national parks to reach the coltan. Four: the consequences, as demand for coltan indirectly finances war and destroys the environment. A banner reads: since 2017, most major manufacturers have pledged to buy only from legitimate suppliers, yet children still collect much of the coltan." style="max-height: 560px !important;"}
+The photo shows a mine validated as conflict-free under regional certification rules (Wikimedia Commons description), so it illustrates the post-2017 legitimate-supplier pledges, not a mine that financed war. -->
+
+<!-- ::: {.fragment .question-box} -->
+<!-- Schaefer asks: which aspects of capitalism do you appreciate? Which do you find worrisome? -->
+<!-- ::: -->
+
+## Socialism: Collective Ownership to Meet People's Needs {.smaller}
+
+- **Karl Marx** and **Friedrich Engels** refined socialist theory. They were disturbed by the exploitation of the working class during the Industrial Revolution
+- In their view, capitalism forced large numbers of people to exchange their labor for low wages. Owners profit because they pay workers **less than the value of the goods** they produce
+- **Socialism** — an economic system in which the means of production and distribution are **collectively** rather than privately owned. Its basic objective is to **meet people's needs** rather than maximize profits
+- Socialists reject the laissez-faire belief that free competition benefits the public. The **central government**, acting for the people, should make basic economic decisions
+- So **government ownership of all major industries**, including steel, automobile manufacturing, and agriculture, is a primary feature of socialism as an ideal type
+
+## Socialism in Practice: British Airways and Universal Health Care
+
+- Socialist economies vary in how much private ownership they tolerate. **Great Britain** mixes socialism and capitalism: passenger air service was once concentrated in the government-owned **British Airways**. Even before it was **privatized in 1987**, private airlines were allowed to compete with it
+- Socialist nations differ from capitalist nations in their commitment to **social service programs**
+    - The U.S. government provides health care and health insurance to the elderly and the poor through **Medicare** and **Medicaid**
+    - Socialist countries typically offer **government-financed medical care to all citizens**
+- In theory, the wealth of the people as a collectivity provides **health care, housing, education**, and other key services to each individual and family
+
+## Is Kuwait's Economy Capitalist or Socialist? {.smaller}
+
+::: {.board}
+Weigh the evidence. Which ideal type describes Kuwait's economy better?
+:::
+
+:::: {.columns}
+::: {.column width="50%"}
+### Looks socialist
+
+- The government owns **Kuwait Airways** and the oil sector, through the Kuwait Petroleum Corporation
+- Citizens receive government-funded **education** and **health care**
+- About **4 in 5** employed Kuwaitis work for the **government** (Central Statistical Bureau 2021)
+
+::: {.center}
+![](../../../assets/chapter_14_assets/s18_kuwait_airways_777.jpg){fig-alt="Kuwait Airways Boeing 777 on the ground." style="max-height: 210px !important;"}
+:::
+
+::: {.small}
+Kuwait Airways Boeing 777-300ER, London Heathrow, 2023. DaHuzyBru, CC BY-SA 4.0, via Wikimedia Commons.
+:::
+:::
+
+::: {.column width="50%"}
+### Looks capitalist
+
+- **Jazeera Airways**, Kuwait's first private airline, has competed with Kuwait Airways since **2005**
+- Private banks, telecom companies, retailers, and malls such as **The Avenues** compete for customers
+- Shares in private companies trade on **Boursa Kuwait**
+
+::: {.center}
+![](../../../assets/chapter_14_assets/s18_jazeera_airways_a320.jpg){fig-alt="Jazeera Airways Airbus A320 at Kuwait International Airport." style="max-height: 210px !important;"}
+:::
+
+::: {.small}
+Jazeera Airways Airbus A320, Kuwait International Airport, 2019. Anna Zvereva, CC BY-SA 2.0, via Wikimedia Commons.
+:::
+:::
+::::
+
+::: {.fragment .takeaway}
+Like Britain before 1987, Kuwait combines government ownership with private competition. Schaefer's point holds: real economies mix both ideal types.
+:::
+
+<!-- Instructor enrichment: the whole slide.
+Kuwait Airways is wholly owned by the government (government share reached 100 percent in 1962–63; Directorate General of Civil Aviation, "History"; KUNA via Kuwait Times, 27 February 2024). Jazeera Airways was established in April 2004 as Kuwait's first private airline and flew its first flight, to Dubai, on 30 October 2005 (Al Jazeera, 30 October 2005; Jazeera Airways, "About Us").
+Government employment: 2021 census, Table 93 (census.csb.gov.kw, st_id=1089). 185,446 of 224,988 employed Kuwaiti women and 174,633 of 219,786 employed Kuwaiti men worked in government: 360,079 of 444,774, or 81 percent. These figures count Kuwaiti citizens only; most private-sector workers in Kuwait are not citizens. Mention that only if students raise it, and keep it descriptive.
+Schaefer calls the mix found in industrial societies elements of "both capitalism and socialism." Kuwait is an oil exporter rather than an industrial society in Lenski's sense; students may notice this. -->
+
+## Communism: An Ideal Type No Nation Has Reached
+
+- Marx believed that socialist societies would eventually **"wither away"** and evolve into communist societies
+- **Communism** — an economic system under which **all property is communally owned** and no social distinctions are made on the basis of people's ability to produce
+- Russia, the People's Republic of China, Vietnam, Cuba, and the nations of Eastern Europe were popularly called communist. That usage **misapplies** a term with sensitive political connotations
+- All nations known as communist in the 21st century fell **far short of the ideal type** (Walder and Nguyen 2008). By the early 1990s, Communist parties no longer ruled the nations of Eastern Europe
+
+## Which City Had More Billionaires in 2020: Moscow, Beijing, or New York?
+
+::: {.question-box}
+Rank the three cities by the number of billionaires who lived there in 2020.
+:::
+
+::: {.fragment}
+- **New York City:** 116
+- **Moscow:** 70
+- **Beijing**, the capital of traditionally communist China: 67 (Forbes 2020)
+:::
+
+::: {.fragment .takeaway}
+Under communism as an ideal type, all property is communally owned. Seventy billionaires in Moscow and 67 in Beijing show how far these economies are from that ideal.
+:::
+
+## Table 14-1: Characteristics of the Three Major Economic Systems {.smaller}
+
+| Economic system | Characteristics | Contemporary examples |
+|---|---|---|
+| **Capitalism** | Private ownership of the means of production; accumulation of profits the main incentive | Canada, Mexico, United States |
+| **Socialism** | Collective ownership of the means of production; meeting people's needs the basic objective | Russia, Venezuela |
+| **Communism** | Communal ownership of all property; no social distinctions made on the basis of people's ability to produce | Cuba, North Korea |
+
+::: {.small}
+*Note:* Countries listed in the right-hand column are typical of one of the three economic systems, but not perfectly so. In practice, the economies of most countries include a mix of elements from the three major systems.
+:::
+
+<!-- ::: {.fragment .question-box} -->
+<!-- Table 14-1 lists Cuba and North Korea as examples of communism. Yet Schaefer writes that every nation called communist in the 21st century fell far short of the ideal type, and that Moscow had 70 billionaires. How can both statements be true? -->
+<!-- ::: -->
+
+::: {.fragment .takeaway}
+Whether a society fits capitalism or socialism more closely, every industrial society relies chiefly on **mechanization** to produce goods and services.
+:::
+
+<!-- Table 14-1 is typed from table_14_1.png in Schaefer's wording; summing_up_table.png is the same table without the note. The photo credit printed under summing_up_table.png (Tom Stoddart/Hulton Archive/Getty Images) belongs to a nearby textbook photo, not to the table.
+Answer to the question: the countries are ideal-type examples, "typical ... but not perfectly so," as the note says. Each real economy only approximates one type and mixes elements of all three.
+Ambiguity for the exam: the table lists Russia as socialist, while the text says that calling Russia "communist" misapplies the term; the two are consistent, but students may confuse them. The text also names China, Vietnam, and Eastern Europe as nations popularly called communist; the table does not list them. -->
+
+## The Informal Economy: Transactions the Government Never Sees {.smaller}
+
+- **Informal economy** — transfers of money, goods, or services that take place but are **not reported to the government**. It fits neither capitalism nor socialism
+- Examples: **trading services**, such as a haircut for a computer lesson; **selling goods on the street**; illegal transactions such as **gambling or drug deals**; and off-the-books work in **landscaping, child care, and housecleaning**
+- Participants avoid **taxes** and **government regulations**
+- In the **United States**, the informal economy accounts for about **8 percent** of total economic activity. Elsewhere it ranges from **20 to 30 percent** of the labor force in the industrial nations of Europe and North America to **85 percent** in the developing nations of Asia and Africa (Bjelland and Montello 2020; Loayza 2016)
+- In developing nations, the informal economy is a significant part of total economic activity. 
+
+<!-- Ambiguity: Schaefer mixes two measures in one passage: the U.S. figure is a share of total economic activity, and the 20–30 and 85 percent figures are shares of the labor force. The text also groups North America, which includes the United States, in the 20–30 percent range. The slide reports both as written. The point about women's work comes from the chapter summary, not the body text. -->
+
+## Classify: Formal or Informal Economy?
+
+::: {.board}
+Is each transaction part of the formal or the informal economy? What would move it from one to the other?
+:::
+
+1. A tutor gives private physics lessons before finals and is paid in cash
+2. A pharmacist works shifts at a hospital pharmacy
+3. A home baker takes cake orders through Instagram messages, with no license
+4. Two students trade: one fixes the other's laptop; the other teaches her statistics
+5. A licensed café sells coffee through a delivery app
+6. A cousin repairs neighbors' cars on weekends for cash
+
+::: {.fragment .question-box}
+Schaefer says participants in the informal economy avoid taxes. Kuwait has no personal income tax. So why would anyone in Kuwait work off the books?
+:::
+
+<!-- Answers: 1 informal; 2 formal; 3 informal; 4 informal (a trade of services, like Schaefer's haircut for a computer lesson); 5 formal; 6 informal. Any of the informal cases becomes formal once it is licensed and reported. Instructor enrichment: the scenes and the tax question. Kuwait levies no personal income tax. Possible answers: avoiding licensing and paperwork, regulations, and fees, as Schaefer's functionalist argument on the next slide suggests. If students raise residency or work-permit rules for non-Kuwaiti workers, keep it descriptive and do not ask anyone about their own situation. -->
+
+## Functionalist View: Why the Informal Economy Grows and What It Costs {.smaller}
+
+- **Why it grows:** in the developing world, governments often set up burdensome business regulations that overworked bureaucrats must administer. When requests for licenses and permits pile up, legitimate entrepreneurs **go underground** to get anything done
+- **Dysfunctional for the country:** despite its apparent efficiency, the informal economy hurts a nation's political and economic well-being
+    - Informal firms operate in remote locations to avoid detection, so they **cannot easily expand** when they become profitable
+    - With limited protection for their property and contracts, participants are **less likely to save and invest**
+- **Dysfunctional for workers:**
+    - Working conditions are often **unsafe**, and the jobs rarely provide **benefits** for those who become ill or cannot work
+    - The longer a worker stays in the informal economy, the **less likely** he or she is to move to the formal economy. Employers expect formal experience: a successful street vendor's record carries little weight with interviewers (Venkatesh 2006; WIEGO 2016)
+
+::: {.question-box}
+Schaefer asks: what factors might encourage the growth of the informal economy? Are they related to the country's economic system?
+:::
+
+# Power and Authority {background-color="#1B2A4A"}
+
+::: {.takeaway}
+In every society, someone decides how to use resources and allocate goods. Sociologists ask why people obey: because they are forced, because they are persuaded, or because they recognize a right to rule.
+:::
+
+## Politics: "Who Gets What, When, and How" {.smaller}
+
+- Someone, whether a tribal chief, a dictator, or a parliament, makes important decisions about how to use resources and allocate goods. The exercise of **power and authority** is a **cultural universal**
+- **Politics** — in political scientist **Harold Lasswell's** (1936) definition, "who gets what, when, and how"
+- Sociologists study social interactions among individuals and groups and their effects on the larger political and economic order
+- **Power** — in **Max Weber's** definition, the ability to exercise one's will over others. Whoever can overcome others' resistance and control their behavior is exercising power. Power relations can involve large organizations, small groups, or even people in an intimate relationship
+- Weber focused on the **nation-state**. Today, with globalization, countries and **multinational corporations** compete on a global stage to control resources and the distribution of capital (R. Schaefer 2008b)
+
+## Force, Influence, and Authority: Three Sources of Power
+
+::: {.center}
+![](../../../assets/chapter_14_assets/sources_of_power.svg){fig-alt="Three cards. Force: the actual or threatened use of coercion to impose one's will on others, as when leaders imprison dissidents or terrorists bomb an embassy. Influence: power exercised through persuasion, as through a newspaper editorial, expert testimony, or a social media influencer. Authority: institutionalized power recognized by the people over whom it is exercised; a referee can call a penalty but cannot set ticket prices. A banner gives Max Weber's definition of power: the ability to exercise one's will over others." style="max-height: 620px !important;"}
+:::
+
+- **Force:** leaders who imprison or execute political dissidents apply force. So do terrorists who seize or bomb an embassy or assassinate a political leader
+
+## Influence: From an Editorial to an Instagram Recommendation
+
+- **Influence** — the exercise of power through **persuasion**. A citizen may change her view of a Supreme Court nominee after a newspaper editorial, a law school dean's expert testimony before the Senate, or an activist's speech at a rally
+- **Influencers** — social media users who have established **credibility** in a specific industry, have access to a **huge audience**, and can persuade others to act on their recommendations (Chapter 1)
+- Sociologists see the influencer and the law school dean exercising the same kind of power
+
+::: {.question-box}
+An influencer in Kuwait recommends a new restaurant, and the next evening the line stretches out the door. Nobody forced those diners to come. What kind of power is that, and where does it end?
+:::
+
+<!-- Instructor enrichment: the Kuwait scene. -->
+
+## Authority and Weber's Three Ideal Types
+
+::: {.center}
+![](../../../assets/chapter_14_assets/weber_authority.svg){fig-alt="Three cards. Traditional authority: legitimate power conferred by custom and accepted practice, as with a monarch who inherits the crown or a tribal chief. Rational-legal authority: power made legitimate by law, meaning written rules such as a constitution, as with Congress and the president under the U.S. Constitution. Charismatic authority: power made legitimate by a leader's exceptional personal or emotional appeal, as with Joan of Arc, Gandhi, or Martin Luther King Jr. A banner reads: these are ideal types; real leaders and political systems combine two or more." style="max-height: 560px !important;"}
+:::
+
+<!-- - **Authority** — institutionalized power that is **recognized by the people** over whom it is exercised. It usually comes from elected or publicly acknowledged positions, and it is often **limited** -->
+- **Authority** — institutionalized power that is **recognized by the people** over whom it is exercised. It usually comes from elected or publicly acknowledged positions.
+- Weber's classification is one of early sociology's most useful and most cited contributions. All three types can be present in one society; their relative importance varies
+
+## Traditional and Rational-Legal Authority {.smaller}
+
+:::: {.columns}
+::: {.column width="68%"}
+- **Traditional authority** — legitimate power conferred by **custom and accepted practice**
+    - Until the middle of the 20th century, a revered **emperor** ruled **Japan** with absolute power passed down from generation to generation
+    - A king or queen rules by inheriting the crown; a tribal chief rules because that is the accepted practice. Whether the ruler is loved or hated, competent or destructive, does not affect legitimacy
+    - Authority rests in **custom**, not in personal qualities, technical competence, or written law. It is **absolute** when the ruler can determine laws and policies
+- **Rational-legal authority** — power made legitimate **by law**
+    - The **U.S. Constitution** gives Congress and the president the authority to make and enforce laws and policies
+    - Leaders draw their authority from **written rules and regulations**. They are thought to have specific areas of competence, not divine inspiration
+:::
+
+::: {.column width="32%"}
+::: {.center}
+![](../../../assets/chapter_14_assets/s30_emperor_showa_portrait.jpg){fig-alt="Official portrait of Emperor Hirohito of Japan in ceremonial robes." style="max-height: 500px !important;"}
+:::
+
+::: {.small}
+Emperor Shōwa (Hirohito), official portrait, c. 1928–35. Imperial Household Ministry of Japan. Public domain, via Wikimedia Commons.
+:::
+:::
+::::
+
+## Charismatic Authority: Joan of Arc and the Beliefs of Followers {.smaller}
+
+:::: {.columns}
+::: {.column width="66%"}
+- **Joan of Arc**, a peasant girl in medieval France, rallied the French people and led them into major battles against English invaders. How was this possible?
+- **Charismatic authority** — power made legitimate by a leader's **exceptional personal or emotional appeal** to followers. Charisma lets a person lead without relying on set rules or traditions
+- Charismatic authority comes more from the **beliefs of followers** than from the leader's actual qualities. As long as people see a leader such as Joan of Arc, Gandhi, Malcolm X, or Martin Luther King Jr. as set apart from ordinary citizens, that authority stays secure
+- **Interactionist view:** sociologist **Carl Couch** (1996) argues that electronic media help charismatic authority grow. In the 1930s and 1940s, the leaders of the United States, Great Britain, and Germany used **radio** to appeal directly to citizens. Television and the Internet now let leaders "visit" people's homes
+- **Real leaders combine types.** Presidents Franklin D. Roosevelt, John F. Kennedy, and Ronald Reagan held rational-legal authority and were also unusually charismatic
+- Business has charismatic leaders too: English billionaire **Richard Branson** founded the Virgin Group, more than **400 companies**, including Virgin Orbit, a rocket meant to take paying customers into orbit
+:::
+
+::: {.column width="34%"}
+::: {.center}
+![](../../../assets/chapter_14_assets/s31_ingres_joan_of_arc_1854.jpg){fig-alt="Painting of Joan of Arc in armour, holding a banner, standing beside an altar in Reims Cathedral." style="max-height: 580px !important;"}
+:::
+
+::: {.small}
+Jean-Auguste-Dominique Ingres, *Joan of Arc at the Coronation of King Charles VII*, 1854. Musée du Louvre. Public domain, via Wikimedia Commons.
+:::
+:::
+::::
+
+## Classify: Force, Influence, or Which Type of Authority?
+
+::: {.board}
+Schaefer asks for examples of the three types of authority on your campus. Classify each case as force, influence, or traditional, rational-legal, or charismatic authority.
+:::
+
+1. A traffic officer stops a driver on the Fifth Ring Road and writes a ticket
+2. The dean approves a student's request to take an extra course, citing university regulations
+3. The eldest uncle settles a family disagreement, because that is how the family has always done it
+4. Classmates will join any campaign one admired student leader backs
+5. A beauty influencer's review sells out a new perfume in a weekend
+<!-- 6. A government imprisons a political dissident -->
+
+::: {.fragment .question-box}
+A relative makes one phone call, and your paperwork moves to the top of the pile. Is **wasta** force, influence, or authority?
+:::
+
+<!-- Answers: 1 rational-legal authority; 2 rational-legal authority; 3 traditional authority; 4 charismatic authority; 5 influence; 6 force. Wasta, for discussion: closest to influence exercised through personal networks. It is not authority in Weber's sense, because the person making the call holds no recognized right to decide, and it is not force. Instructor enrichment: all the scenes except 6, which is Schaefer's. -->
+
+# Types of Government {background-color="#1B2A4A"}
+
+::: {.takeaway}
+Every society establishes a political system to govern itself. Schaefer surveys five basic types, from rule by one royal family to rule by the people.
+:::
+
+## Five Basic Types of Government
+
+::: {.center}
+![](../../../assets/chapter_14_assets/government_types.svg){fig-alt="Five cards. Monarchy: a single member of a royal family rules, usually by inheritance. Oligarchy: a few individuals rule; today often military officers who seize power. Dictatorship: one person holds nearly total power and rules mainly through coercion. Totalitarianism: virtually complete government control and surveillance over all aspects of social and political life. Democracy: government by the people, usually through elected representatives. A note reads: dictators often develop such control that their governments are called totalitarian; monarchies and oligarchies can too." style="max-height: 640px !important;"}
+:::
+
+<!-- Ambiguity: the body text lists five types (monarchy, oligarchy, dictatorship, totalitarianism, democracy). The chapter introduction and summary say "four major types" and omit totalitarianism, which Schaefer describes as a degree of control that dictatorships, monarchies, and oligarchies can reach. Tell students both counts, in case an exam item uses "four." -->
+
+## Monarchy and Oligarchy {.smaller}
+
+- **Monarchy** — a form of government headed by a single member of a **royal family**, usually a king, queen, or other hereditary ruler
+    - In earlier times, many monarchs claimed a **divine right** to rule, granted by God. They governed mainly through **traditional authority**, sometimes with force
+    - By the 21st century, Schaefer writes, monarchs held genuine governmental power in only a few nations, such as **Monaco**. Most now serve mainly **ceremonial** purposes
+- **Oligarchy** — a form of government in which **a few individuals** rule
+    - An old method that flourished in ancient **Greece** and **Egypt**. Today it often takes the form of **military rule**: in developing nations in Africa, Asia, and Latin America, small factions of officers forcibly seize power
+    - Stretching the term, the People's Republic of **China** is an oligarchy: power rests with a large but exclusive group, the Communist Party
+    - Drawing on **conflict theory**, one might argue that many Western industrial nations are oligarchies too, since only leaders of big business, government, and the military actually rule
+
+<!-- Students may point out that several monarchies, including those of the Gulf, hold genuine power. Schaefer's "such as Monaco" is one example, not a full list. Keep any comparison descriptive. -->
+
+## Dictatorship and Totalitarianism {.smaller}
+
+:::: {.columns}
+::: {.column width="60%"}
+- **Dictatorship** — a government in which **one person** has nearly total power to make and enforce laws
+    - Dictators rule mainly through **coercion**, which often includes torture and executions
+    - Typically they **seize** power, rather than being freely elected, as in a democracy, or inheriting it, as in a monarchy
+    - Some dictators are quite charismatic and achieve a certain popularity, though their supporters' enthusiasm is almost certainly **tinged with fear**. Others are bitterly hated
+- **Totalitarianism** — virtually **complete government control and surveillance** over all aspects of a society's social and political life
+    - Dictators often gain such overwhelming control that their governments are called totalitarian. Monarchies and oligarchies can reach this dominance too
+    - Examples: **Germany** under Hitler, the **Soviet Union** in the 1930s, and **North Korea** today. At a 2015 celebration, masses of North Koreans paid homage to Kim Jong-un
+:::
+
+::: {.column width="40%"}
+::: {.center}
+![](../../../assets/chapter_14_assets/s36_pyongyang_mass_games_2019.jpg){fig-alt="A stadium at night. Thousands of performers in red and pink fill the field, and a wall of spectators holding coloured cards forms a giant slogan in Korean." style="max-height: 460px !important;"}
+:::
+
+::: {.small}
+Mass Games, May Day Stadium, Pyongyang, 2019. Jan Engelhardt, CC BY-SA 4.0, via Wikimedia Commons.
+:::
+:::
+::::
+
+<!-- The photo is from the 2019 Mass Games, not the 2015 celebration Schaefer mentions. -->
+
+## Democracy: Government by the People Through Representatives {.smaller}
+
+- **Democracy** — government **by the people**. The word comes from two Greek roots: ***demos***, "the populace" or "the common people," and ***kratia***, "rule"
+- In large nations, government by the people is impractical at the national level: Americans cannot vote on every issue before Congress
+- **Representative democracy** — a form of government in which certain individuals are **selected to speak for the people**. The United States is commonly classified as one, since elected members of Congress and state legislatures make its laws
+<!-- - Critics ask whether U.S. democracy is truly representative. The **poor**, many **racial and ethnic groups**, the **working class**, and **people with disabilities** have questioned whether their views are included in political debate -->
+
+::: {.question-box}
+Schaefer asks: contrast Weber's idea of power in a dictatorship and in a democracy. Which source of power does each rely on most: force, influence, or authority?
+:::
+
+<!-- Omitted per course content rules: "the LGBT community" from Schaefer's list of groups that question their representation. Answer, for discussion: a dictatorship rests mainly on force (coercion), sometimes with charisma; a democracy rests on rational-legal authority and on influence, since citizens and groups try to persuade representatives. -->
+
+# Political Participation and Representation {background-color="#1B2A4A"}
+
+::: {.takeaway}
+A representative democracy works best when an informed, active electorate tells its leaders what it wants. Schaefer finds voter apathy in the United States and in other countries: the young vote least, and women remain a minority in almost every national legislature.
+:::
+
+## Participation and Apathy: Why Turnout Matters for Accountability {.smaller}
+
+- Each society has its own ways of governing itself and making decisions. Some countries have two or more competing parties; residents of **Cuba** and the **People's Republic of China** are used to one-party rule by the Communist Party
+- In theory, a representative democracy works most effectively and fairly when an **informed and active electorate** communicates its views to leaders
+- Political participation makes government **accountable** to voters. When participation falls, government operates with less sense of accountability to society
+<!-- - The problem is most serious for the **least powerful** groups. The **poor**, whose focus is understandably on survival, are traditionally underrepresented among voters -->
+- A common feeling of **powerlessness** helps explain their low turnout. Low turnout, in turn, encourages power brokers to keep ignoring their interests
+
+::: {.question-box}
+Staying home on election day looks like a private decision. How can it also become a social pattern that keeps a whole group's interests off the agenda?
+:::
+
+<!-- Omitted as U.S.-specific: the Bill of Rights list, Democratic and Republican party identification and polarization (Jones 2020), 1980s alienation, and the African American turnout comparison. Schaefer's U.S. turnout trend (1896 to 2018) now appears as one line on the Figure 14-2 slide. -->
+
+## Voter Turnout in Twelve Countries {.smaller}
+
+:::: {.columns}
+::: {.column width="40%"}
+::: {.question-box}
+Among Australia, Brazil, Canada, Germany, Great Britain, India, Italy, Lebanon, Mexico, South Africa, South Korea, and the United States, which country had the highest turnout in its most recent parliamentary election? Which had the lowest?
+:::
+
+::: {.fragment}
+- **Highest:** Australia, **91.9 percent**
+- **Lowest:** Lebanon, **49.7 percent**
+- The **United States**, at **56.8 percent**, ranks second to last. Schaefer notes that almost **80 percent** of eligible U.S. voters went to the polls in **1896**
+:::
+
+::: {.fragment .question-box}
+Australia requires citizens to vote. Would compulsory voting make a government more accountable?
+:::
+:::
+
+::: {.column width="60%"}
+::: {.fragment}
+::: {.center}
+![](../../../assets/chapter_14_assets/figure_14_2.png){fig-alt="Figure 14-2, voter turnout worldwide, turnout at the most recent parliamentary election in percent. Australia 91.9. Brazil 79.8. Germany 76.2. Italy 72.9. Canada 67.7. Great Britain 67.6. India 67.4. South Korea 66.2. South Africa 66.0. Mexico 63.4. United States 56.8. Lebanon 49.7." style="max-height: 640px !important;"}
+:::
+:::
+:::
+::::
+
+<!-- Instructor enrichment: Australia has required citizens to vote in federal elections since 1924. Schaefer does not mention it; check before class. -->
+
+<!-- ## Puzzle: Why Do Young People Vote Less Than Older People? {.smaller} -->
+
+<!-- - The young show the most voter **apathy**. In Schaefer's U.S. data from the 2012 and 2016 presidential elections, **51 percent or fewer** of citizens aged **18 to 24** voted, compared with **over 70 percent** of those **65 and older** -->
+<!-- - **The popular explanation:** young people are alienated from the political system, turned off by shallow and negative candidates and campaigns -->
+<!-- - **Schaefer's reasoning:** young people do vote as they age, so other explanations seem more plausible: -->
+<!--     - the difficulty of **registering** or of **absentee voting** -->
+<!--     - young people do not see voting as a **duty**; they see it as the candidates' responsibility to **persuade them** (Economist 2017d; File 2017) -->
+
+<!-- ::: {.question-box} -->
+<!-- Were you brought up to consider political involvement a civic duty? Think of student union elections at Kuwait University: who votes, and who does the persuading? -->
+<!-- ::: -->
+
+<!-- Instructor enrichment: the student union prompt. Keep it about participation, not about any list or candidate. -->
+
+<!-- ## Marginalized Groups and Political Power {.smaller} -->
+
+<!-- - Politics is synonymous with power and authority, so political strength is lacking in **marginalized groups**, such as women and racial and ethnic minorities -->
+<!-- - Winning the vote does not bring power overnight. Groups that were once excluded need **time** to develop their political power and exercise it effectively -->
+<!-- - Schaefer's U.S. example: women gained the national vote in **1920**, yet after the **2018** election they held **24 percent** of seats in Congress -->
+
+<!-- ::: {.question-box} -->
+<!-- Kuwaiti women gained the right to vote and run for office in 2005. Based on Schaefer's argument, how many seats would you expect them to win in the first elections that followed? -->
+<!-- ::: -->
+
+<!-- <!-- Omitted per course content rules on U.S. race material: the voting dates for Chinese Americans (1926) and African Americans (1965), the 22 percent minority share of Congress, and the Rashida Tlaib example. Tlaib (Palestinian American, one of three Muslims and eight Arab Americans in Congress as of 2020) could be mentioned aloud if students ask. Source gap: Box 14-1, on the growing political voice of Hispanic Americans, is not in the OCR text. Answer to the question box: none in 2006 or 2008; four in 2009 (see the Kuwait slide). -->
+
+<!-- ## How Newspapers Cover Female Politicians -->
+
+<!-- ::: {.question-box} -->
+<!-- Researchers analyzed newspaper coverage of recent races for governor. Did reporters write about female and male candidates in the same way? -->
+<!-- ::: -->
+
+<!-- ::: {.fragment} -->
+<!-- - **No.** Reporters wrote more often about a female candidate's **personal life, appearance, or personality**, and less often about her **political positions and voting record** -->
+<!-- - When articles raised political issues, reporters were more likely to illustrate them with **statements by male candidates** (Devitt 1999; Dittmar et al. 2018) -->
+<!-- - The method is **content analysis** (Chapter 2) -->
+<!-- ::: -->
+
+<!-- ::: {.fragment .question-box} -->
+<!-- Think of recent news coverage of a woman in public life, in Kuwait or elsewhere. Did it match this pattern? -->
+<!-- ::: -->
+
+<!-- ## Figure 14-3, Women in National Legislatures {.smaller} -->
+
+<!-- :::: {.columns} -->
+<!-- ::: {.column width="45%"} -->
+<!-- ::: {.question-box} -->
+<!-- Which country has the highest share of women in its national legislature? Kuwait appears in Figure 14-3. Where do you think it ranks? -->
+<!-- ::: -->
+
+<!-- ::: {.fragment} -->
+<!-- - **Rwanda**, with **61.3 percent**, is the only country where women hold more than half the seats -->
+<!-- - **Kuwait**, at **6.4 percent**, ranks second to last among the twelve countries shown, ahead of Iran (5.9 percent) -->
+<!-- - The **United States** ranked **81st** of 192 nations in March 2020 -->
+<!-- - To remedy the gap, **86 countries** and some territories use **quotas** (International Institute for Democracy and Electoral Assistance 2018b): -->
+<!--     - **Reserved seats:** the government sets aside **14 to 30 percent** of seats for women -->
+<!--     - **Party quotas:** parties decide that **20 to 40 percent** of their candidates should be women -->
+<!-- ::: -->
+<!-- ::: -->
+
+<!-- ::: {.column width="55%"} -->
+<!-- ::: {.fragment} -->
+<!-- ::: {.center} -->
+<!-- ![](../../../assets/chapter_14_assets/figure_14_3.png){fig-alt="Figure 14-3, women in national legislatures, selected countries, percent female in the lower house as of April 10, 2020. Rwanda 61.3. Cuba 53.2. Sweden 47.0. Costa Rica 45.6. Canada 29.0. People's Republic of China 24.9. United States 23.5. Jordan 15.4. India 14.4. Japan 9.9. Kuwait 6.4. Iran 5.9. Source: Inter-Parliamentary Union 2020." style="max-height: 800px !important;"} -->
+<!-- ::: -->
+<!-- ::: -->
+<!-- ::: -->
+<!-- :::: -->
+
+## Kuwaiti Women in the National Assembly Since 2005 {.smaller}
+
+:::: {.columns}
+::: {.column width="48%"}
+- On **16 May 2005**, the National Assembly approved Kuwaiti women's political rights: the right to vote and to run for office. Kuwait now marks **16 May** as Kuwaiti Women's Day
+- Women first voted and ran in **2006**. 
+- In **2009**, four women won seats: **Masouma Al-Mubarak**, **Aseel Al-Awadhi**, **Rola Dashti**, and **Salwa Al-Jassar**, or **8 percent** of the 50 elected seats. 
+- Kuwait has no officially licensed political parties. Candidates run as **individuals**
+:::
+
+::: {.column width="52%"}
+::: {.center}
+![](../../../assets/chapter_14_assets/s41_kuwait_women_mps_2009.jpg){fig-alt="Four women members of parliament smiling and gesturing in the chamber of Kuwait's National Assembly." style="max-height: 520px !important;"}
+:::
+
+::: {.small}
+The four women elected in 2009 at the opening session of the National Assembly, 31 May 2009. Photo: Yasser Al-Zayyat/AFP via Getty Images, as published in *Al Majalla*, 27 November 2012.
+:::
+:::
+::::
+
+<!-- Getty lists a photo from the same session (no. 97793684) with a left-to-right caption; this frame (Al Majalla file 97793680) may differ, so the caption does not name the women by position. -->
+
+<!-- ::: {.question-box} -->
+<!-- Schaefer describes two kinds of quota: reserved seats and party quotas for candidates. Which could work in a system where candidates run as individuals? Why might it be harder for women to win election there? -->
+<!-- ::: -->
+
+<!-- Instructor enrichment: the whole slide. Sources: Kuwait Government Online, "Kuwaiti women: a journey of achievements, empowerment," 31 May 2024 (16 May 2005 approval; first participation 2006; four women elected in 2009 from 17 candidates; Kuwaiti Women's Day); IPU PARLINE, Kuwait, elections in 2009 (4 of 50 elected seats, 8 percent; candidates stand as independents, and political "lists" function though parties are not recognized; cabinet members sit as ex officio members); IPU press release no. 326, May 2009; The Guardian, 17 May 2009 (Al-Mubarak appointed first female cabinet minister in 2005).
+Ambiguity: Figure 14-3's 6.4 percent for April 2020 probably counts cabinet ministers who sit as ex officio members, as the IPU does, so it need not match the share of elected seats held by women. Check before class.
+The Amir suspended the National Assembly in May 2024. Keep the discussion on the 2005–2023 elections and on how quotas work; do not ask students for views on current political arrangements. -->
+
+# Elite and Pluralist Models of Power Structure {background-color="#1B2A4A"}
+
+::: {.takeaway}
+Do citizens run the country through elected representatives, or does a small elite control both the government and the economy? The elite and pluralist models answer differently. Their best-known studies examine the United States, but the question applies to any political system, and both models agree that power is unequally distributed.
+:::
+
+<!-- Schaefer titles this section "Models of Power Structure in the United States." Retitled because the models are general; the Mills, Domhoff, and Dahl slides still identify their U.S. evidence. -->
+
+
+## Marx's Elite Model: Representative Democracy as a Sham
+
+- **Karl Marx** believed that 19th-century representative democracy was essentially a **sham**
+- Industrial societies, he argued, were dominated by a relatively small number of people who **owned factories** and **controlled natural resources**
+- Government officials and military leaders were essentially **servants** of this capitalist class. Key decisions by politicians inevitably reflected the interests of the dominant **bourgeoisie**
+- **Elite model** — a view of society as ruled by a **small group of individuals** who share a common set of political and economic interests
+
+## Mills's Power Elite: Corporate, Executive, and Military Leaders {.smaller}
+
+:::: {.columns}
+::: {.column width="66%"}
+- In ***The Power Elite*** ([1956] 2000b), sociologist **C. Wright Mills** took the elite model a step further. A small group of **military, industrial, and government** leaders controlled the fate of the United States, both inside and outside government
+- **Mills's pyramid** (Figure 14-4a):
+    - **Top:** the corporate rich, leaders of the executive branch, and heads of the military, whom Mills called the "warlords"
+    - **Middle:** local opinion leaders, members of the legislative branch, and leaders of special-interest groups. They basically follow the wishes of the power elite
+    - **Bottom:** the unorganized, exploited masses
+- **How Mills differs from Marx:** the economically powerful **coordinate** with the military and political establishments to serve their common interests. Mills rejected Marx's belief that the economic structure of capitalism, **by itself**, could create a ruling class
+- Still, the powerless masses at the bottom recall Marx's oppressed workers, who have "nothing to lose but their chains"
+- **Not a conspiracy:** the power elite is a small, **self-conscious, cohesive** unit of similar people who interact regularly and share political and economic interests. It is a community of interest and sentiment (A. Hacker 1964)
+:::
+
+::: {.column width="34%"}
+::: {.center}
+![](../../../assets/chapter_14_assets/s44_c_wright_mills.jpg){fig-alt="Black-and-white photograph of C. Wright Mills in glasses, seated, with a younger man beside him." style="max-height: 360px !important;"}
+:::
+
+::: {.small}
+C. Wright Mills (left) with his assistant Saul Landau, undated. Institute for Policy Studies, CC BY 2.0, via Wikimedia Commons.
+:::
+:::
+::::
+
+## Figure 14-4: Mills's and Domhoff's Power Elite Models
+
+::: {.center}
+![](../../../assets/chapter_14_assets/figure_14_4.png){fig-alt="Figure 14-4, power elite models. On the left, C. Wright Mills's 1956 model is a pyramid. The top layer, the power elite, contains the corporate rich, the executive branch, and military leaders. The middle layer contains interest group leaders, legislators, and local opinion leaders. The bottom layer contains the unorganized, exploited masses. On the right, G. William Domhoff's 2014 model shows three overlapping circles: the social upper class, the corporate community, and the policy-planning network. The power elite sits where all three overlap." style="max-height: 760px !important;"}
+:::
+
+## Domhoff's Model: Three Overlapping Groups {.smaller}
+
+- Over three decades, **G. William Domhoff** (2014a, 2014b, 2018), author of the chapter's opening excerpt, has agreed with Mills that a powerful elite runs the United States. It is still largely **older, white, male, and upper class**
+- Domhoff stresses three groups that **overlap** (Figure 14-4b): the **corporate community**, leaders of the **policy-planning network**, such as chambers of commerce and labor unions, and the **social upper class**
+- He notes a small number of **women and minority men** in key positions, groups that Mills's top echelon excluded and that are still underrepresented
+- The groups **do not always agree** on specific policies. In elections, two coalitions have exercised influence (Zweigenhaft and Domhoff 2006):
+    - **Corporate-conservative coalition:** plays a large role in both parties, building support for candidates through direct-mail appeals
+    - **Liberal-labor coalition:** based in unions, local environmental organizations, part of the minority community, liberal churches, and the university and arts communities
+
+## The Power Elite Today: Campaign Money and a Global Elite
+
+- In ***Citizens United v. Federal Election Commission*** (2010), the Supreme Court ended restrictions on how much organizations, corporations, lobbyists, and individuals could spend to create their own campaign materials or media advertising
+- In an era of globalization and networking, it is reasonable to speak of a **global elite**: people who run multinational investment firms and giant corporations
+- A relatively small number of people, **perhaps fewer than 200**, sit on boards, serve as officers of international organizations, and network with one another fairly regularly
+- Yet despite some coordination, there remains **significant conflict** within the elite (Inoue 2019)
+
+::: {.question-box}
+In 2020, President Donald Trump met with the leaders of energy companies at the White House. Schaefer asks: is that good governance and public-private cooperation, or a power elite going about its business? What evidence would help you decide?
+:::
+
+## The Pluralist Model: Dahl's Study of New Haven {.smaller}
+
+:::: {.columns}
+::: {.column width="66%"}
+- Several social scientists argue that power in the United States is **shared more widely** than the elite models suggest
+- **Pluralist model** — many **competing groups** within the community have access to government, so that **no single group is dominant**
+- Pluralists typically use intensive **case studies** or **community studies** based on observation research
+- **Robert Dahl** (1961) studied decision making in **New Haven, Connecticut**:
+    - Only a small number of people took part in any important decision, yet community power was **diffuse**
+    - Few political actors had decision-making power on **all** issues. A person or group might be influential in a battle over urban renewal, yet have little effect on educational policy
+:::
+
+::: {.column width="34%"}
+::: {.center}
+![](../../../assets/chapter_14_assets/s48_robert_dahl_classroom.jpg){fig-alt="Robert A. Dahl teaching a political science class at Yale University." style="max-height: 500px !important;"}
+:::
+
+::: {.small}
+Robert A. Dahl teaching at Yale University, undated. Dahl family archives. Public domain, via Wikimedia Commons.
+:::
+:::
+::::
+
+## Three Criticisms of the Pluralist Model {.smaller}
+
+1. **The local elite belongs to a national class.** Domhoff (1978, 2014a) reexamined Dahl's New Haven study. He argued that Dahl failed to trace how prominent local decision makers belonged to a larger **national ruling class**
+2. **Some issues never reach the agenda.** Community studies can examine only issues that become part of the political agenda. They miss the power of elites to keep certain matters **out of government debate** entirely
+3. **The most significant criticism:** as first proposed, the model overlooked that it described largely a pluralism of white Americans. Racial and ethnic minority decision makers exert influence mainly in areas such as **voting rights** or **immigration reform**, and rarely in other policy areas (Berry and Junn 2015; Pinderhughes 1987)
+
+::: {.takeaway}
+Elite and pluralist theorists agree on one point: power is unequally distributed. All citizens may be equal in theory, yet those high in the power structure are "more equal."
+:::
+
+- New communications technologies increase the opportunity to be heard, in the United States and in developing countries. Upheavals like political protests can create broad political participation, but long-term decision making remains in the hands of relatively few (Freedman 2014; Ishak 2013)
+
+## The Elite and Pluralist Models Compared
+
+| | **Elite model** | **Pluralist model** |
+|---|---|---|
+| **Who holds power** | A small group sharing political and economic interests | Many competing groups, none dominant |
+| **Shape of power** | A pyramid (Mills) or overlapping circles (Domhoff) | Diffuse; different actors win on different issues |
+| **Key thinkers** | Marx, C. Wright Mills, G. William Domhoff | Robert Dahl |
+| **Typical evidence** | Shared backgrounds and networks of leaders; campaign finance | Case studies and community studies of decisions |
+| **Main criticism** | Elites still conflict among themselves | Misses national class ties, agenda control, and minorities' absence |
+
+<!-- Built from Schaefer's prose; not a textbook table. "Elites still conflict among themselves" draws on Domhoff's coalitions and Inoue (2019). -->
+
+<!-- ## Classify: Elite Model or Pluralist Model? -->
+
+<!-- ::: {.board} -->
+<!-- Which model of power does each statement support? -->
+<!-- ::: -->
+
+<!-- 1. "The same executives, generals, and senior officials serve on each other's boards and share the same interests." -->
+<!-- 2. "Doctors' associations shaped the health law, teachers' groups shaped the education law, and neither won both." -->
+<!-- 3. "Some issues never come up for a vote, because the powerful keep them out of debate." -->
+<!-- 4. "Big donors decide which candidates are viable long before voters see a ballot." -->
+<!-- 5. "A new app lets any citizen petition the city council directly, and the council must respond." -->
+
+<!-- Answers: 1 elite (Mills); 2 pluralist (Dahl: different actors on different issues); 3 elite, a criticism of pluralist community studies; 4 elite (Domhoff; Citizens United); 5 pluralist (new technologies increase the opportunity to be heard). Instructor enrichment: the statements. -->
+
+<!-- ## Box 14-2: How Social Media Changed Political Participation {.smaller} -->
+
+<!-- - Citizens once exercised political rights by **voting**, supporting candidates with time or money, writing an occasional letter to the newspaper, and joining public rallies or protests. The Internet and social media broadened the possibilities dramatically -->
+<!-- - Today, social media is the **major force** in people's political and civic engagement. Even people who are not engaged in politics learn from others what is happening on the platforms. Social media is the go-to platform for **finding news** -->
+<!-- - Candidates use **online advertising** more widely, because it costs less -->
+<!-- - Online politicking is more common among the young, but the age gap is not large: **43 percent** of those under 30 seek out digital political material, compared with **22 percent** of those aged 50 to 64 -->
+<!-- - Early analysis of politicians' Twitter use in **Europe** suggests social media may mostly be **"preaching to the converted."** Given the low cost, though, any new votes, or confirming supporters and making them more likely to vote, would be significant outcomes -->
+<!-- - Online politicking seems an obvious way to engage young voters. Yet **18- to 21-year-olds** are not typically in the voter databases campaigns use, so young voters must contact a campaign themselves (Anderson and Rainie 2020; Auxier et al. 2019) -->
+
+<!-- ## Box 14-2: Governments Online: Suppression, Misinformation, and Public Diplomacy {.smaller} -->
+
+<!-- - Because the Internet and social media encourage political activity, governments have tried to **suppress** them. Nations frequently clamp down on online activity that opposes the central government or asserts human rights, such as freedom of expression or minority or religious views -->
+<!-- - **Digital disruption and misinformation** from China, Russia, and North Korea, among others, has been a growing concern, around the Brexit decision, the 2016 U.S. presidential election, and the origins of the coronavirus pandemic -->
+<!-- - **Public diplomacy:** in 2012, within minutes of violent attacks on U.S. embassies and consulates in the Middle East, the U.S. embassy in **Cairo** tweeted an emergency number to American citizens -->
+<!-- - **Twitter** became a useful platform for candidate and then President **Donald Trump**. About **one in six** news stories about the president mentioned his tweets (Fowler et al. 2019; Vergeer 2015) -->
+
+<!-- ::: {.question-box} -->
+<!-- Do you use social media for political purposes? Do the people in your network shape your views? What are the drawbacks of online political activity? -->
+<!-- ::: -->
+
+# War and Peace {background-color="#1B2A4A"}
+
+::: {.takeaway}
+Perhaps the ultimate test of power is the decision to go to war. Leaders make the decision, but soldiers drawn from the least powerful groups bear its costs. If the public is not convinced, military action is unlikely to succeed.
+:::
+
+## War Defined, and Three Ways Sociologists Study It
+
+- Conflict is a central part of social relations. Too often it becomes ongoing and violent, engulfing **innocent bystanders** as well as intentional participants
+- **War** — conflict between organizations that possess **trained combat forces** equipped with **deadly weapons**. This is broader than the legal definition, which typically requires a formal declaration of hostilities
+- Sociologists study war in three ways (Kiser 1992; Wimmer 2014):
+    - **Global view:** how and why two or more nations become engaged in military conflict
+    - **Nation-state view:** the interaction of internal political, socioeconomic, and cultural forces
+    - **Micro view:** the social impact of war on individuals and the groups they belong to
+
+## The Nation-State View: War's Costs at Home {.smaller}
+
+- From the nation-state perspective, there is little to be said for the supposed **socioeconomic benefits** of war
+- Spending on troops and weapons tends to stimulate the economy. But war also **diverts workers** from civilian health and medical services, so it harms civilians' life chances and raises **civilian mortality**. A society can hardly fight a war while keeping its citizens well at home (Carlton-Ford 2010)
+- **Public opinion** plays a significant role in carrying out a war. By **1971**, more than **50,000** U.S. soldiers had died in Vietnam. Surveys showed the public split roughly equally on whether war was an appropriate way to settle differences between nations
+<!-- - **Women in the military:** women now make up **16 percent** of enlisted personnel and **18 percent** of the officer corps, and serve in all combat units. The first U.S. casualty of the war in Iraq was Private First Class **Lori Piestewa**, a member of the Hopi tribe -->
+
+## Who Funded Zimbardo's Prison Experiment? {.smaller}
+
+:::: {.columns}
+::: {.column width="55%"}
+::: {.question-box}
+In 2004, images of U.S. soldiers abusing Iraqi prisoners at **Abu Ghraib** prison shocked the world. Social scientists were reminded of Philip Zimbardo's 1971 mock prison experiment (Chapter 5). Who paid for that experiment?
+:::
+
+::: {.fragment}
+- The **Office of Naval Research**. Zimbardo's results have been applied mostly to civilian prisons, but the U.S. Navy funded the study
+- In **July 2004**, the U.S. military began using a documentary film about the experiment to train military interrogators to **avoid mistreating** prisoners (Zarembo 2004a; Zimbardo 2004)
+<!-- - **Micro view:** war can bring out the worst, as well as the best, in people -->
+:::
+:::
+
+::: {.column width="45%"}
+::: {.center}
+![](../../../assets/chapter_14_assets/s54_stanford_prison_experiment_1971.jpg){fig-alt="Two guards in khaki uniforms and sunglasses lead a blindfolded prisoner in a smock through a doorway." style="max-height: 420px !important;"}
+:::
+
+::: {.small}
+Stanford Prison Experiment, 1971: guards with a blindfolded prisoner. Philip Zimbardo, prisonexp.org, CC BY-SA 4.0, via Wikimedia Commons.
+:::
+:::
+::::
+
+## Militarized Drones: New Technology, New Questions
+
+:::: {.columns}
+::: {.column width="55%"}
+- **Militarized drones** — unmanned aviation systems that gather intelligence and carry and drop bombs. 
+- Like earlier new technologies of war, drones raise a host of issues (Etzioni 2013; Chamayou 2015):
+    - the potential for **collateral damage**
+    <!-- - **stress on drone pilots**, who are typically far from both the aircraft and the target -->
+    - the target's **inability to fight back**
+    - the relative **ease of deployment**, since the nation using them suffers no death toll
+:::
+
+::: {.column width="45%"}
+::: {.center}
+![](../../../assets/chapter_14_assets/s55_mq9_reaper_2007.jpg){fig-alt="A grey MQ-9 Reaper drone in flight, with missiles under its wings." style="max-height: 440px !important;"}
+:::
+
+::: {.small}
+MQ-9 Reaper returning from a mission over Afghanistan, 2007. U.S. Air Force photo by Staff Sgt. Brian Ferguson. Public domain, via Wikimedia Commons.
+:::
+:::
+::::
+
+<!-- ::: {.question-box} -->
+<!-- Engineers and computer scientists design these systems. Which of the four issues, if any, should be the designer's responsibility? -->
+<!-- ::: -->
+
+## Peace: More Than the Absence of War
+
+- Sociologists consider peace in two ways: as the **absence of war**, and as a **proactive effort** to develop cooperative relations among nations
+- The vast majority of armed conflicts occur **within** states rather than between them. Outside powers often become involved, either to support a faction or to broker a peace accord
+<!-- - The countries where such conflicts occur would not be considered **core nations** in world systems analysis (Chapter 9) (Institute for Economics and Peace 2015a; Kriesberg 1992; D. Smith 1999) -->
+
+## Predict: Figure 14-5, Where Does Kuwait Rank on the Global Peace Index? {.smaller}
+
+:::: {.columns}
+::: {.column width="45%"}
+::: {.question-box}
+The Global Peace Index ranks 163 nations on **23 indicators**, including organized internal conflict, violent crime, political instability, weapons exports, and military spending compared with neighbors'. Guess where the United States and Kuwait rank.
+:::
+
+::: {.fragment}
+- **Most peaceful:** Iceland and New Zealand. **Least peaceful:** Syria and Afghanistan
+- **United States:** **128th** of 163
+- **Kuwait:** **43rd** in the same 2019 index
+<!-- - North America and Europe have large areas of very high peace, yet **many people** live in the least peaceful countries -->
+:::
+:::
+
+::: {.column width="55%"}
+::: {.fragment}
+::: {.center}
+![](../../../assets/chapter_14_assets/figure_14_5.png){fig-alt="Figure 14-5, Global Peace Index world map, shaded from more peaceful in dark green to less peaceful in red. Canada, Australia, New Zealand, Japan, and much of Europe are dark green. The United States, Russia, and parts of Africa and the Middle East are shaded orange or light orange. Greenland is not included. Source: Institute for Economics and Peace 2019a." style="max-height: 760px !important;"}
+:::
+:::
+:::
+::::
+
+<!-- Instructor enrichment: Kuwait's rank. Institute for Economics and Peace, Global Peace Index 2019, ranking table: Kuwait 43rd, score 1.794, up seven places from 2018. The same table confirms Schaefer's figures: Iceland 1st, New Zealand 2nd, South Africa 127th, United States 128th, Saudi Arabia 129th, Syria 162nd, Afghanistan 163rd. -->
+
+## How Societies Prevent War: Trade, NGOs, and Mutual Security {.smaller}
+
+- **International trade** may deter armed conflict. As countries exchange goods, people, and then cultures, they become more integrated and less likely to threaten each other's security. **Immigration** and **foreign exchange programs** help in the same way
+- **Nongovernmental organizations (NGOs)** — international charities and activist groups, such as the **Red Cross and Red Crescent** and **Doctors Without Borders**, which serve wherever they are needed, without regard to nationality
+    - By sharing news of local conditions and clarifying local issues, they often keep conflicts from escalating into war. Some have initiated cease-fires, reached settlements, and even ended wars
+- **Mutual security agreements:** many analysts argue that nations cannot stay secure by threatening violence. Strong agreements between potential adversaries maintain peace best (Etzioni 1965; Shostak 2002)
+
+::: {.question-box}
+Many Kuwait University students join exchange programs or study abroad. By Schaefer's argument, how could a semester abroad make war less likely?
+:::
+
+<!-- ## Terrorism: Violence Against Random or Symbolic Targets -->
+
+<!-- - Since 9/11, the United States has recognized that political groups operating outside legitimate authority, not only nation-states, can threaten its security. Terrorism is now considered the **foremost threat** to U.S. security -->
+<!-- - **Terrorism** — the use or threat of violence against **random or symbolic targets** in pursuit of **political aims** -->
+<!-- - For terrorists, **the end justifies the means**: -->
+<!--     - they believe the status quo is oppressive and that desperate measures are needed to end the suffering of the deprived -->
+<!--     - they are convinced that the formal political process will not bring change, so illegal actions, often against **innocent people**, are needed -->
+<!--     - ultimately, they hope to **intimidate** society and bring about a new political order -->
+
+<!-- ## Figure 14-6: The Global Terrorism Index {.smaller} -->
+
+<!-- :::: {.columns} -->
+<!-- ::: {.column width="45%"} -->
+<!-- - The index measures the direct and indirect impact of about **170,000** incidents in **163 nations**, from 1970 through 2018: lives lost, injuries, property damage, and the emotional toll of the aftermath -->
+<!-- - Each country's score is a **five-year weighted average**, to account for terrorism's lasting effects -->
+<!-- - **Most affected:** Afghanistan, Iraq, and Nigeria, which together account for **three-quarters** of the world's deaths from terrorism -->
+<!-- - The **United States** ranked **22nd** -->
+<!-- - **Least affected:** countries as varied as **Cuba** and **Singapore** -->
+<!-- - **Kuwait** ranked **75th**, and recorded no terrorist attack in 2017 or 2018 -->
+<!-- ::: -->
+
+<!-- ::: {.column width="55%"} -->
+<!-- ::: {.center} -->
+<!-- ![](../../../assets/chapter_14_assets/figure_14_6.png){fig-alt="Figure 14-6, Global Terrorism Index world map, shaded from no impact of terrorism to the highest impact. The darkest shading, highest impact, marks Afghanistan, Iraq, and Nigeria. Much of North America, Europe, and Australia shows a low or moderate impact. Greenland is not included. Source: Institute for Economics and Peace 2019b." style="max-height: 760px !important;"} -->
+<!-- ::: -->
+<!-- ::: -->
+<!-- :::: -->
+
+<!-- <!-- Accuracy check, two likely errors in Schaefer's text. (1) The text names the top three as "Afghanistan, Iran, and Nigeria." The Global Terrorism Index 2019 ranks Afghanistan 1st, Iraq 2nd, and Nigeria 3rd; Iran ranked 39th. Figure 14-6 also shades Iraq, not Iran, at the highest level. The slide says Iraq. (2) The text says the United States ranked 22nd, "just below Kenya and just ahead of Nigeria." In the index, Kenya is 21st and Niger, not Nigeria, is 23rd; Nigeria is 3rd. The slide gives only the rank. If the department exam repeats Schaefer's wording, tell students about both discrepancies. -->
+<!-- Instructor enrichment: Kuwait ranked 75th, score 2.487; the report notes that "Kuwait has not recorded a single terrorist attack in the past two years" (Institute for Economics and Peace, Global Terrorism Index 2019, pp. 1–2 ranking table and the Middle East and North Africa section). -->
+
+<!-- ## Terrorism as Theater and the Power of a Label {.smaller} -->
+
+<!-- - **Media:** terrorists may keep their identities secret, but they want their **political messages** to receive as much publicity as possible -->
+<!-- - Drawing on **Erving Goffman's** dramaturgical approach, sociologist **Alfred McClung Lee** (1983) likened terrorism to **theater**, where certain scenes play out in predictable fashion. Through calls to the media, anonymous manifestos, and other means, terrorists typically **admit responsibility** for and defend their violent acts -->
+<!-- - **Labeling:** sociologists study how behavior comes to be regarded as "terrorism." Social media lets groups labeled terrorist, such as **Boko Haram, ISIS, the Taliban, and Al-Qaeda**, define their own acts as justified and nation-states' actions against them as unlawful. As **labeling theory** shows (Chapter 7), the label depends on one's point of view -->
+<!-- - The term has expanded to include **domestic terrorism**: actions by a nation's own citizens, without necessarily any inspiration from outside. Only recently have **white supremacist groups** in the United States been labeled terrorist (Watts 2019) -->
+
+<!-- ## Fighting Terrorism: Surveillance, Civil Liberties, and Cyberattacks {.smaller} -->
+
+<!-- - Since **September 11, 2001**, governments worldwide have renewed their efforts to fight terrorism. The public generally regards increased **surveillance and social control** as a necessary evil, but these measures raise governance issues: -->
+<!--     - some U.S. citizens and others have asked whether measures such as the **USA Patriot Act** of 2001 threaten **civil liberties** -->
+<!--     - citizens complain of heightened anxiety from the government's **vague alerts** -->
+<!--     - worldwide, immigration and refugee processing have **slowed to a crawl**, separating families and keeping employers from filling jobs -->
+<!-- - **Cyberattacks:** computer viruses can spread worldwide through the Internet. An attack could make a nation's computer systems useless or even **shut down its power plants**. Once pulp fiction, this is now the subject of contingency planning throughout the world -->
+<!-- - **Nation-states** now use hacking techniques once used only by criminal groups. **Russia** has targeted key elections in the United States and Europe, and **North Korea** carries out **ransomware** attacks (Gidwani 2017) -->
+
+<!-- ::: {.question-box} -->
+<!-- You are in charge of Kuwait's cybersecurity. Which systems would you protect first: electricity, desalinated water, oil exports, banks, or hospitals? Defend your ranking. -->
+<!-- ::: -->
+
+<!-- Instructor enrichment: the Kuwait question. Schaefer's Thinking Critically question: "What is the greatest threat to world peace, and how would you counter it?" Use it if you prefer. -->
+
+# Changing Economies {background-color="#1B2A4A"}
+
+::: {.takeaway}
+A plant closing, a part-time contract, or a job moved overseas feels like one person's bad luck. Sociologists see five connected trends, all tied to the concentration of ownership in giant corporations. Schaefer's evidence comes mostly from the United States, but the same trends can be traced in other economies.
+:::
+
+## Five Trends in Changing Economies
+
+::: {.center}
+![](../../../assets/chapter_14_assets/changing_economy.svg){fig-alt="Five cards. The changing face of the workforce: who works, and with whom, keeps changing. Deindustrialization: investment pulled out of factories and plants. The sharing economy: owners of underused assets rent them to strangers. The temporary workforce: more part-time, insecure, and precarious jobs. Offshoring: work transferred to contractors in other countries. A banner reads: all five grow out of one trend, ownership concentrated in giant corporations, especially multinationals; every change in the economy has social and political effects." style="max-height: 560px !important;"}
+:::
+
+- As advocates of the **power elite model** point out, capitalist societies have trended toward concentrated ownership by giant corporations, especially **multinationals**
+
+## The Changing Face of the Workforce {.smaller}
+
+- The workforce is **constantly changing**, and large events reshape who works. Schaefer's U.S. example: during **World War II**, when men were mobilized to fight abroad, women entered the workforce in large numbers
+- Sociologists and labor specialists foresee a workforce that increasingly **reflects the diversity of the population**, as newcomers move from marginal jobs or the informal economy into positions of greater visibility and responsibility
+- **Interactionists** note that the impact is not merely statistical: people will increasingly **supervise, and be supervised by, people very different from themselves**
+
+::: {.question-box}
+Think of a hospital, an engineering firm, or a software team. How might working beside people from very different backgrounds change how a team communicates and makes decisions?
+:::
+
+<!-- Omitted as U.S.-centric and to reduce the emphasis on race and gender: the civil rights movement, affirmative action (Box 14-3 is not in the OCR text; the summary, item 13, mentions it), Toossi's U.S. labor force rates by sex (1950: 86 percent of men, 34 percent of women; 2025 projected: 66 and 55 percent), and Figure 14-7 on the U.S. labor force by race and ethnicity. If an exam item uses Figure 14-7: the text gives white non-Hispanic workers as about 75 percent (1996) falling to 58 percent (2028); the figure shows 70 percent (2008) and 60 percent (2028). -->
+
+
+## Predict: Employed Kuwaitis by Sex and by Sector, 2021 Census
+
+::: {.question-box}
+In Kuwait's 2021 census, were there more employed Kuwaiti women or employed Kuwaiti men? And what share of employed Kuwaitis work for the government?
+:::
+
+::: {.fragment}
+::: {.center}
+![](../../../assets/chapter_14_assets/kuwait_employed_by_sex.svg){fig-alt="Two bars. Employed Kuwaiti women: 224,988, of whom 82 percent work in government. Employed Kuwaiti men: 219,786, of whom 79 percent work in government. A banner reads: about 8 in 10 employed Kuwaitis, women and men alike, work for the government; employed Kuwaiti women outnumbered employed Kuwaiti men by about 5,200." style="max-height: 470px !important;"}
+:::
+:::
+
+::: {.fragment .question-box}
+What changed over two generations to make this possible? And if 8 in 10 employed citizens work for the state, what does that say about whether Kuwait's economy is capitalist or socialist?
+:::
+
+<!-- Instructor enrichment: the whole slide. Source: 2021 census, Table 93, "Kuwaiti employed persons (15 years and over) by work status, institutional sector, nationality and gender" (census.csb.gov.kw, st_id=1089), the same table used in the Chapter 12 deck. Women: 224,988 employed, 185,446 in government (82.4 percent), 37,065 in the private sector. Men: 219,786 employed, 174,633 in government (79.5 percent).
+These are counts of employed citizens, not labor force participation rates, so they do not compare directly with Schaefer's 34 and 86 percent. The table covers Kuwaiti citizens only. Discussion prompts, not established by these data: expansion of education after the oil era, women's university enrollment, government hiring, working hours in the public sector. -->
+
+## Deindustrialization: When the Factory Leaves Town {.smaller}
+
+:::: {.columns}
+::: {.column width="60%"}
+::: {.question-box}
+A company decides it is more profitable to move its operations out of a long-established community. What happens to that community?
+:::
+
+- People lose jobs; stores lose customers; the local government's **tax base** declines, and it cuts services. This devastating process has occurred again and again
+- **Deindustrialization** — the systematic, widespread **withdrawal of investment** in basic aspects of productivity, such as factories and plants
+- Corporations that deindustrialize are not necessarily refusing to invest. The **targets and locations** of investment change, and the need for labor falls as technology automates production
+- Relocation often happens in steps:
+    1. from **central cities** to the **suburbs**
+    2. to regions where labor laws place more restrictions on **unions**
+    3. to **another country** with lower prevailing wages. General Motors decided to build a multibillion-dollar plant in **China** rather than in Kansas City or even Mexico (Lynn 2003)
+:::
+
+::: {.column width="40%"}
+::: {.center}
+![](../../../assets/chapter_14_assets/s63_packard_plant_detroit.jpg){fig-alt="A huge abandoned concrete factory with every window gone, overgrown with weeds." style="max-height: 440px !important;"}
+:::
+
+::: {.small}
+The abandoned Packard Automotive Plant, Detroit, Michigan, 2009. Albert Duce, CC BY-SA 3.0, via Wikimedia Commons.
+:::
+:::
+::::
+
+<!-- Schaefer's U.S. steps, generalized on the slide: central cities to suburbs; suburbs of the Northeast and Midwest to the South; then outside the United States. -->
+
+## Restructuring and Downsizing: The Conflict View {.smaller}
+
+- Deindustrialization sometimes takes the form of **corporate restructuring**, as companies cut costs to face growing worldwide competition. A corporation may sell off or abandon less productive divisions and eliminate layers of management. Wages and salaries may be frozen and benefits cut. **Automation** also deeply affects the workforce (Chapter 16)
+- **Downsizing** — reductions in a company's workforce as part of deindustrialization. The term was introduced in **1987**
+- **Conflict view:** job loss had long been a feature of deindustrialization among **blue-collar** workers. Only when large numbers of middle-class managers and other **white-collar** employees were laid off in the mid-1990s did the media express great concern. The attention reflected the continuing importance of **social class**
+- **Politics:** deindustrialization can become an election issue. Many analysts link the result of the 2016 U.S. presidential election to regions where manufacturing jobs had declined sharply (Pacewicz 2016)
+
+<!-- Schaefer's detail, shortened on the slide: candidate Donald Trump made deindustrialization a major issue, and analysts credit his victory to former Democratic strongholds in Iowa, Michigan, and Wisconsin. -->
+
+## The Social Costs of Plant Closings
+
+- Plant closings lead to substantial **unemployment** in a community, with devastating effects at both the **micro** and **macro** levels
+- **Micro level:** the unemployed person and his or her family must adjust to a loss of spending power
+    - painting the house, saving for retirement, even thinking about having another child must be put aside
+    - **marital happiness** and **family cohesion** may suffer
+- Many dismissed workers eventually find new jobs, but often in **less desirable** positions with lower salaries and fewer benefits
+- Unemployment and **underemployment** are tied to many social problems discussed in this textbook, among them the need for **child care** and debates over **public assistance**
+
+::: {.question-box}
+Schaefer asks: what evidence of deindustrialization or downsizing do you see in your community? What broad economic shifts brought it about?
+:::
+
+## Puzzle: What Happened When Kuwait's Pearling Industry Collapsed? {.smaller}
+
+:::: {.columns}
+::: {.column width="44%"}
+::: {.question-box}
+Before oil, pearling was Kuwait's most important trade. In 1932, the town owned about 700 pearling boats. How many do you think put to sea that season?
+:::
+
+::: {.center}
+![](../../../assets/chapter_14_assets/s66_kuwait_pearling_boat_1939_villiers.jpg){fig-alt="A crowded wooden Kuwaiti pearling boat at anchor on the open sea, its crew resting on deck between dives." style="max-height: 300px !important;"}
+:::
+
+::: {.small}
+Alan Villiers, *A crowded Kuwaiti pearling shu'i during a break from diving*, 1938–39. © National Maritime Museum, Greenwich, London (N83263).
+:::
+
+::: {.fragment .question-box fragment-index=2}
+Is this deindustrialization in Schaefer's sense? Which social costs of plant closings appeared in Kuwait in the 1930s?
+:::
+:::
+
+::: {.column width="56%"}
+::: {.fragment fragment-index=1}
+::: {.center}
+![](../../../assets/chapter_14_assets/kuwait_pearling_1932.svg){fig-alt="Two bars. Kuwait owned 700 pearling boats in 1932; only 250 were able to put to sea. A banner reads: the Great Depression cut demand for luxuries, and Japanese cultured pearls flooded the market; merchants could not pay even the small wages owed to crews." style="max-height: 330px !important;"}
+:::
+
+- Oil was discovered at **Burgan** on 22 February 1938, and Kuwait's first crude oil export left on 30 June 1946
+
+::: {.center}
+![](../../../assets/chapter_14_assets/s66_first_kuwaiti_oil_export_1946.jpg){fig-alt="Sheikh Ahmad Al-Jaber Al-Sabah turns a large valve wheel, watched by men in ghutras." style="max-height: 250px !important;"}
+:::
+
+::: {.small}
+Sheikh Ahmad Al-Jaber Al-Sabah opens the valve for Kuwait's first oil export, 30 June 1946. Kuwait Oil Company. Public domain, via Wikimedia Commons.
+:::
+:::
+:::
+::::
+
+<!-- Villiers photographed Kuwait in 1938–39, six years after the 1932 figures and after oil was found at Burgan. His photo shows the industry in decline, not the 1932 season itself. -->
+
+<!-- Instructor enrichment: the whole slide. Sources: British administration report for Kuwait, 1932, in "Administration Reports 1931–1935": "Out of 700 pearling boats possessed by Kuwait only 250 were able to put to sea" (Qatar Digital Library, qdl.qa/en/archive/81055/vdc_100030356104.0x000098); "Persian Gulf, Kuwait: Trade Reports," report for 1932–33: merchants "with safes full of pearls" could not pay "even the small wages due to the pearling crew" (Qatar Digital Library, qdl.qa/en/archive/81055/vdc_100056073950.0x000058). The quotations come from the library's automatic transcriptions; check them against the page images. Kuwait Petroleum Corporation, "Kuwait Oil History" (Burgan, 22 February 1938; first export, 30 June 1946). Historians attribute the collapse to the Great Depression and to Japanese cultured pearls.
+Answer, for discussion: not exactly. Schaefer defines deindustrialization as the withdrawal of investment from factories and plants; pearling was not an industry in that sense, and investors did not move it elsewhere. The parallel lies in the consequences: a community's main source of work disappears because of a change in the world economy, and families lose income, as on the previous slide. -->
+
+## The Sharing Economy: Renting from Strangers {.smaller}
+
+- Why pay a high retail price when you can rent or buy more cheaply from a stranger? Online services let people share **cars** (Uber, Lyft), **accommodations** (Airbnb), pet care, bicycles, household appliances, and other items
+- **Sharing economy** — connecting owners of **underused assets** with others willing to pay to use them
+- **Critics:**
+    - it is just an extension of the **temporary workforce**. Most sharing-economy entrepreneurs would prefer a firm with better wages, legal protection, guaranteed weekly hours, and fringe benefits (Chapter 10)
+    - it is no coincidence that many peer-to-peer rental firms were founded between **2008 and 2010**, during the Great Recession, when conventional jobs disappeared
+    - it **commodifies** services that people might once have given away for free, such as a ride or a place to sleep for a friend
+- **Consumers** like saving money, and **workers** like the income and flexible hours. **Established businesses**, such as taxi companies and hotel chains, question the quality of the services and the nature of the competition
+- **Governments** are beginning to regulate these services, especially when they do not pay the taxes that competing businesses pay (DuPuis and Rainwater 2014; White 2015)
+
+## The Temporary Workforce and Precarious Work {.smaller}
+
+- Businesses once kept workers through good times and bad, protecting them from economic ups and downs. In many industries, that is no longer the case
+- Employers rely more and more on **part-time** workers. Schaefer's U.S. evidence: the trend began in 1970, and in **March 2020** about **25 million** of **156 million** employed people worked part-time, many because they could not find full-time work. Many held **more than one job** (Bureau of Labor Statistics 2020d)
+- **Precarious work** — employment that is **poorly paid** and, from the worker's perspective, **insecure and unprotected** (Chapter 8). These workers often cannot support a household, risk falling into poverty, and typically lack health insurance, paid sick leave, and unemployment compensation
+- Some workers, such as college students, welcome the flexibility. For most, part-time work is **not a first choice**. More workers now adopt a **"free agent mentality,"** seeking work wherever and whenever they can find it
+
+::: {.question-box}
+Think of freelance designers, private tutors, and graduates on short project contracts. Which of them chose flexibility, and which had no other option?
+:::
+
+<!-- Ambiguity: the OCR text says the part-time workers were part-time "mostly because of noneconomic reasons—slack work, unfavorable business conditions, or inability to find full-time work." The Bureau of Labor Statistics classifies exactly those three as economic reasons, so the sentence contradicts itself. The slide gives the reasons without the label. -->
+
+## Offshoring: Sending Work to Other Countries {.smaller}
+
+- Firms have **outsourced** certain work for generations. Furniture stores and commercial laundries, for example, have long relied on outside trucking firms to make deliveries
+- **Offshoring** — transferring work to **foreign contractors**. Even large companies now turn to overseas firms, many in developing countries. It is the latest tactic in the old strategy of **raising profits by reducing costs**
+- Offshoring is no longer limited to manufacturing. Thanks to advanced telecommunications, **office and professional jobs** are being exported too (Table 14-2)
+- **Apple:** the company once manufactured its computers in the United States. It now employs about **43,000** full-time workers there and **20,000** abroad, and contracts short-term with another **700,000** workers who engineer and build its products overseas
+- In 2012, complaints about working conditions in Apple's factories in **China** showed that its success rested on outsourced labor (China Labor Watch 2015; Duhigg and Bradsher 2012)
+
+<!-- Cut from the slide: economists' estimate that another 375,000 well-paid U.S. jobs in information technology, human resources, finance, and merchandising would be lost to overseas competition within four years. -->
+
+## Reshoring, and Functionalist and Conflict Views of Offshoring {.smaller}
+
+- **Reshoring** — a recent countertrend in which companies bring manufacturing jobs and service centers **back home**. Schaefer's case is the United States, where it became a major policy under President Donald Trump
+- Its success was limited. During the pandemic, much of the **personal protective equipment** used by U.S. health care workers and first responders turned out to be made in **China**. Most experts agree that reshoring has **not offset** continued offshoring (Tankersley 2020)
+- **Functionalist view:** like outsourcing in general, offshoring improves the **efficiency** of business operations, so it can be viewed as functional. It also increases **economic interdependence**, across town and around the globe
+- **Conflict view:** offshoring furthers **social inequality**. It lowers a company's costs, but its impact on technical and service workers at home is devastating, and middle-class workers are alarmed
+- **Economists** oppose efforts to block offshoring, because it increases efficiency. They recommend **assistance to displaced workers** instead
+- **For developing nations:** outsourcing is a significant source of jobs for the **upper-middle class**, yet hundreds of millions of other workers have seen little or no benefit. The long-term effect is difficult to predict
+
+## Predict: Table 14-2, Which Occupations Are Most Vulnerable to Offshoring?
+
+:::: {.columns}
+::: {.column width="45%"}
+::: {.question-box}
+Schaefer writes that office and professional jobs can now be exported through advanced telecommunications. Which occupation do you think ranks **first** on the list of those most vulnerable to offshoring?
+:::
+
+::: {.fragment .question-box}
+Look at the top ten. What do these jobs have in common? Which tasks in your own field could never be offshored?
+:::
+:::
+
+::: {.column width="55%"}
+::: {.fragment}
+| Rank | Occupation |
+|---|---|
+| 1 | **Computer programming** |
+| 2 | Data entry |
+| 3 | Electrical and electronics drafting |
+| 4 | Mechanical drafting |
+| 5 | Computer and information science, research |
+| 6 | Actuarial science |
+| 7 | Mathematics |
+| 8 | Statistics |
+| 9 | Mathematical science (all other) |
+| 10 | Film and video editing |
+:::
+:::
+::::
+
+<!-- Table 14-2 is typed from table_14_2.png; the screenshot shows no source line or date. Possible answers to the second question: the top ten jobs can be done entirely on a computer and sent over the Internet, and the output can be checked from a distance. Tasks that resist offshoring require physical presence, a local license, face-to-face trust, or knowledge of the local setting, such as examining a patient or inspecting a building site. Instructor enrichment: the second question. -->
+
+
+## Classify: Which Economic Trend Is This?
+
+::: {.board}
+Sharing economy, temporary workforce, offshoring, or deindustrialization?
+:::
+
+1. A family rents its Khiran chalet to strangers through an app on weekends it does not use
+2. A bank moves its customer-service call center to another country
+3. A graduate holds three part-time contracts, with no health insurance or sick leave
+4. A car maker closes a plant and builds a new one abroad, where wages are lower
+5. A company eliminates two layers of middle managers to cut costs
+6. A student rents out her camera, for a fee, through a peer-to-peer app
+
+<!-- Answers: 1 sharing economy; 2 offshoring; 3 temporary workforce (precarious work); 4 deindustrialization, through relocation, like General Motors' plant in China; 5 deindustrialization, through restructuring and downsizing; 6 sharing economy. Instructor enrichment: the scenes. -->
+
+# Social Policy: Government Response to the Coronavirus Pandemic {background-color="#1B2A4A"}
+
+::: {.takeaway}
+The pandemic showed, more dramatically than any recent event, how closely government and the economy are tied to people's livelihoods and safety.
+:::
+
+## How the Pandemic Reached the United States and the World {.smaller}
+
+- On **January 19, 2020**, a 35-year-old man arrived at an urgent care clinic in Snohomish County, Washington, with four days of cough and fever. The next day, the **Centers for Disease Control** confirmed that he had tested positive for the novel coronavirus, Covid-19. Eleven days later, the case appeared on the website of the *New England Journal of Medicine* (Holshue et al. 2020)
+- The public largely ignored the case, and later research showed that many earlier cases had gone undetected. Yet the pandemic became a **life-altering event** throughout the world:
+    - "social isolation," "shelter in place," and "PPE" became household terms
+    - colleges and universities sent students home. Millions were **laid off**; millions more **worked remotely**
+    - dining out, entertainment venues, and tourism shut down globally. Religious services were **canceled or moved online**
+    - consumers could not find essentials such as toilet paper and hand sanitizer
+- By the end of summer 2020, there were **26 million** reported cases and **900,000** reported deaths worldwide, about **one-fifth** of them in the United States (World Health Organization 2020)
+
+::: {.question-box}
+Which of these changes did you live through in Kuwait in 2020?
+:::
+
+## Governments Used Their Power: Obedience and Social Control {.smaller}
+
+- With varying success and transparency, governments used their **power** to protect citizens. A common step was to issue **guidelines**: stay at home, keep a safe distance in public, wear a face covering
+- On a massive scale, efforts to contain the virus became a study of **obedience**: compliance with higher authorities in a hierarchical structure (Chapter 5)
+- Authorities **did not agree** on the proper steps, across nations or even within one country. U.S. governors differed on whether large religious services and burial ceremonies could continue
+- **Social control** varied widely. **Sweden** gave its citizens great latitude. **Hungary** used the situation to give the government massive control over citizens' activity, and kept that control long after the pandemic passed
+- Some citizens **protested** shutdown orders and face-covering mandates they considered excessive
+
+## Tracking and Surveillance: Taiwan's Electronic Fences and Kuwait's Shlonik {.smaller}
+
+:::: {.columns}
+::: {.column width="62%"}
+- **Traditional contact tracing:** public health officials interview patients to find out whom they met, then quarantine those contacts. Its success is limited by people's memories and their willingness to name contacts
+- In 2020, **location-tracking technology** let governments identify contacts far more precisely
+- **Taiwan** created **"electronic fences,"** monitoring phone signals to alert police if people in home quarantine left their address or turned off their phones. Authorities contacted the person, sometimes in person, **within 15 minutes**
+- Many applauded such tools as a reasonable health care step; others decried them as an **invasion of privacy** (Hinshaw and Panyui 2020; Lee 2020)
+- **Kuwait:** in April 2020, the Ministry of Health launched **Shlonik**, an app built with the Central Agency for Information Technology and Zain. Travelers received a **smart bracelet** at the airport, paired with the app, for 14 days of home quarantine. In June 2020, **Amnesty International** ranked Shlonik among the most invasive contact-tracing apps it reviewed
+:::
+
+::: {.column width="38%"}
+::: {.center}
+![](../../../assets/chapter_14_assets/s76_shlonik_app_store.jpg){fig-alt="App Store listing for Shlonik, with the Kuwaiti state emblem as its icon and screenshots of a COVID-19 assessment agent and a list of health centres." style="max-height: 340px !important;"}
+:::
+
+::: {.small}
+The Shlonik app's App Store listing, April 2020. Reproduced from *Arab Times*, 19 April 2020.
+:::
+:::
+::::
+
+::: {.question-box}
+Was Shlonik a reasonable health care step or an invasion of privacy? Which source of power did it rely on: force, influence, or authority?
+:::
+
+<!-- Instructor enrichment: the Kuwait bullet. Sources: Law Library of Congress, Global Legal Monitor, "Saudi Arabia; Oman; Kuwait: Ministries of Health Begin Using Mobile Apps to Combat COVID-19," 18 June 2020 (launch reported 18 April 2020; barcoded bracelet given at the airport; 14-day quarantine; more than 30,000 returnees required to download it; breach penalties of up to KD 5,000 or three months' imprisonment); Xinhua, 11 May 2020 (developed by the Ministry of Health, the Central Agency for Information Technology, and Zain; twice-daily symptom questions and random selfie requests); Amnesty International, "Bahrain, Kuwait and Norway contact tracing apps among most dangerous for privacy," 16 June 2020 (live or near-live GPS tracking uploaded to a central server; registration with a national ID). Students who returned from abroad in 2020 may have worn the bracelet; let them volunteer that, do not ask. -->
+
+## Interactionist, Conflict, and Feminist Views of the Pandemic {.smaller}
+
+- **Interactionists:** households sheltering in place reached out for comfort by **phone and social media**, and people reconnected with others they had not contacted for some time. Negative reactions occurred too: **hostility and public shaming** toward those who ignored the virus and kept gathering in public (Etzioni 2020)
+- **Conflict theorists:** the pandemic **worsened persistent inequality**
+    - the poor were less likely to receive life-saving health care or **paid sick leave**. They often lived in the most densely populated areas and worked jobs that **could not be done online**, so they were more exposed to the virus
+    - at the other extreme, some of the wealthiest moved swiftly to **shield their fortunes** as the world economy deteriorated (Eligon et al. 2020)
+    - racial minorities were **stigmatized**: Asian Americans, and Chinese Americans in particular, were **scapegoated** as responsible for the virus, which originated in Wuhan, China
+- **Feminist theorists:** the pandemic affected **women more severely** than men. Women were more likely to be engaged in **precarious work**
+
+<!-- Omitted per course content rules: Schaefer's account of masked Black men being handcuffed, including a Miami physician (De La Garza 2020; Tavernise and Oppel 2020), and the feminist paragraph on states that used the pandemic to restrict access to abortion (Turret et al. 2020). The exam-relevant feminist point, that women were more likely to be in precarious work, stays on the slide. -->
+
+## Predict: How Much Did Governments Spend in the Pandemic's First Month? {.smaller}
+
+::: {.question-box}
+Within a month after the crisis began, industrial nations launched new spending programs. How large were they, compared with each nation's annual economy?
+:::
+
+::: {.fragment}
+- Up to **one-fifth** of their annual **gross domestic products** (Economist 2020a). Even nations at war do not transform the relationship between government and the economy in a month or two
+- **Gross domestic product (GDP)** — the sum total of all goods and services produced in a nation in an entire year
+- In the United States, the **CARES Act** (Coronavirus Aid, Relief, and Economic Security Act) provided **$2 trillion** in relief:
+    - the **Paycheck Protection Program** helped small businesses cover payroll when demand fell or employees had to shelter at home
+    - **direct cash** went to anyone who earned less than **$99,000** in 2019
+- Yet the response revealed **holes in the safety net**. Agency offices closed, so would-be recipients had to apply **online**, an option closed to the truly disadvantaged (DeParle 2020)
+:::
+
+## After the Pandemic: Which Changes Might Last?
+
+- Some see reason for **optimism**. Changes made quickly, such as **paid sick leave** for low-wage workers and a closer look at **dangerous working conditions**, may persist
+- Sociologist **Sherry Turkle** (2020) sees electronic devices becoming a new source of **inspiration**. During the crisis, people went online for social contact, inspirational messages, and artistic performances
+- **Online learning** at every level, from preschool through university, along with **online religious services** and **telemedicine**, expanded or began as emergency stopgaps
+- Eventually these platforms may bring needed services to a broader population, **if** the barriers to accessing new technology can be overcome (Pawel 2020)
+
+::: {.question-box}
+Schaefer asks: why were politicians so quick to respond to the pandemic with new social programs? What obstacles might keep poor people from improving their lives through new online services, and does government have a role in removing them?
+:::
+
+# Concluding the Chapter {background-color="#1B2A4A"}
+
+::: {.takeaway}
+Whether you vote, which job you find, and whether that job stays in your country look like personal matters. Each also depends on who holds power over the economy.
+:::
+
+## Evaluating Domhoff's Claim with the Chapter's Concepts {.smaller}
+
+::: {.board}
+Domhoff argues that unless you belong to the corporate elite, you have no real power. Use the chapter to evaluate his claim.
+:::
+
+- **Weber:** which source of power do the corporate rich use: force, influence, or authority? Is structural power any of the three?
+- **Elite model:** Mills's pyramid and Domhoff's overlapping circles; *Citizens United*; a global elite of perhaps fewer than 200 people
+- **Pluralist model:** Dahl found different actors winning on different issues. Critics answer that elites keep some issues off the agenda
+- **Political behavior:** low turnout, especially among the poor and the young, lets power brokers ignore them
+- **Changing economies:** deindustrialization, offshoring, and precarious work follow from decisions about where to invest
+
+::: {.question-box}
+Which evidence from this chapter supports Domhoff, and which challenges him?
+:::
+
+## Before You Leave {.smaller}
+
+- **Economic system** and **political system**; **industrial society**. **Capitalism** (laissez-faire, Adam Smith; regulation; **monopoly**), **socialism** (Marx and Engels), and **communism** are ideal types; real economies mix them. The **informal economy** escapes government reporting
+- **Politics:** "who gets what, when, and how" (Lasswell). **Power** (Weber); three sources: **force**, **influence**, **authority**. Weber's **traditional**, **rational-legal**, and **charismatic** authority
+- **Types of government:** **monarchy**, **oligarchy**, **dictatorship**, **totalitarianism**, **democracy**, and **representative democracy**
+- **Political participation:** turnout ranges from 91.9 percent in Australia to 49.7 percent in Lebanon; the poor and the young vote least. Women remain underrepresented in legislatures; 86 countries use **quotas**
+- **Power structure:** the **elite model** (Marx; Mills's **power elite**; Domhoff) and the **pluralist model** (Dahl). Both agree that power is unequally distributed
+- **War** (Caplow and Hicks), **peace**, **NGOs**, the Global Peace Index
+- **Changing economies:** the changing workforce; **deindustrialization** and **downsizing**; the **sharing economy**; the temporary workforce and **precarious work**; **offshoring** and **reshoring**
+- **Pandemic policy:** obedience, surveillance, inequality, and spending of up to one-fifth of GDP
+
+::: {.small}
+Next: Health, Population, and the Environment.
+:::

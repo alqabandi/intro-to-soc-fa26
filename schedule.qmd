@@ -28,7 +28,7 @@ To add a course file later, replace a coming-soon label with a Markdown link:
 | **9** | Nov. 9 & 11 | Midterm review; midterm | Midterm review: [HTML](slides/midterm-review.html){.material-link} [PDF](slides/midterm-review.pdf){.material-link} | **Midterm examination, Nov. 11 — 25%** |
 | **10** | Nov. 16 & 18 | Stratification and Social Mobility; Global Inequality | Stratification: [HTML](slides/ch08-stratification.html){.material-link} [PDF](slides/ch08-stratification.pdf){.material-link}<br>Global inequality: [HTML](slides/ch09-global-inequality.html){.material-link} [PDF](slides/ch09-global-inequality.pdf){.material-link} | — |
 | **11** | Nov. 23 & 25 | The Family and Household Diversity | [HTML](slides/ch12-family.html){.material-link} [PDF](slides/ch12-family.pdf){.material-link} | — |
-| **12** | Nov. 30 & Dec. 2 | Government and the Economy | [Slides coming soon]{.status-coming-soon} | — |
+| **12** | Nov. 30 & Dec. 2 | Government and the Economy | [HTML](slides/ch14-government-economy.html){.material-link} [PDF](slides/ch14-government-economy.pdf){.material-link} | — |
 | **13** | Dec. 7 & 9 | Health, Population, and the Environment | [Slides coming soon]{.status-coming-soon} | — |
 | **14** | Dec. 14 & 16 | Social Change in the Global Community (Dec. 14); synthesis and final-exam guidance (Dec. 16) | [Slides coming soon]{.status-coming-soon} | Final-exam preparation |
 | **15** | Dec. 21 | Synthesis and final-exam guidance | [Slides coming soon]{.status-coming-soon} | Final-exam preparation |
