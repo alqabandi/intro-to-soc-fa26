@@ -999,9 +999,9 @@ The Global Peace Index ranks 163 nations on **23 indicators**, including organiz
     - By sharing news of local conditions and clarifying local issues, they often keep conflicts from escalating into war. Some have initiated cease-fires, reached settlements, and even ended wars
 - **Mutual security agreements:** many analysts argue that nations cannot stay secure by threatening violence. Strong agreements between potential adversaries maintain peace best (Etzioni 1965; Shostak 2002)
 
-::: {.question-box}
-Many Kuwait University students join exchange programs or study abroad. By Schaefer's argument, how could a semester abroad make war less likely?
-:::
+<!-- ::: {.question-box} -->
+<!-- Many Kuwait University students join exchange programs or study abroad. By Schaefer's argument, how could a semester abroad make war less likely? -->
+<!-- ::: -->
 
 <!-- ## Terrorism: Violence Against Random or Symbolic Targets -->
 
@@ -1150,9 +1150,9 @@ The abandoned Packard Automotive Plant, Detroit, Michigan, 2009. Albert Duce, CC
 - Many dismissed workers eventually find new jobs, but often in **less desirable** positions with lower salaries and fewer benefits
 - Unemployment and **underemployment** are tied to many social problems discussed in this textbook, among them the need for **child care** and debates over **public assistance**
 
-::: {.question-box}
-Schaefer asks: what evidence of deindustrialization or downsizing do you see in your community? What broad economic shifts brought it about?
-:::
+<!-- ::: {.question-box} -->
+<!-- Schaefer asks: what evidence of deindustrialization or downsizing do you see in your community? What broad economic shifts brought it about? -->
+<!-- ::: -->
 
 ## Puzzle: What Happened When Kuwait's Pearling Industry Collapsed? {.smaller}
 
@@ -1327,7 +1327,7 @@ Which of these changes did you live through in Kuwait in 2020?
 - In 2020, **location-tracking technology** let governments identify contacts far more precisely
 - **Taiwan** created **"electronic fences,"** monitoring phone signals to alert police if people in home quarantine left their address or turned off their phones. Authorities contacted the person, sometimes in person, **within 15 minutes**
 - Many applauded such tools as a reasonable health care step; others decried them as an **invasion of privacy** (Hinshaw and Panyui 2020; Lee 2020)
-- **Kuwait:** in April 2020, the Ministry of Health launched **Shlonik**, an app built with the Central Agency for Information Technology and Zain. Travelers received a **smart bracelet** at the airport, paired with the app, for 14 days of home quarantine. In June 2020, **Amnesty International** ranked Shlonik among the most invasive contact-tracing apps it reviewed
+- **Kuwait:** in April 2020, the Ministry of Health launched **Shlonik**, an app built with the Central Agency for Information Technology and Zain. Travelers received a **smart bracelet** at the airport, paired with the app, for 14 days of home quarantine. 
 :::
 
 ::: {.column width="38%"}
@@ -1341,37 +1341,37 @@ The Shlonik app's App Store listing, April 2020. Reproduced from *Arab Times*, 1
 :::
 ::::
 
-::: {.question-box}
-Was Shlonik a reasonable health care step or an invasion of privacy? Which source of power did it rely on: force, influence, or authority?
-:::
+<!-- ::: {.question-box} -->
+<!-- Was Shlonik a reasonable health care step or an invasion of privacy? Which source of power did it rely on: force, influence, or authority? -->
+<!-- ::: -->
 
 <!-- Instructor enrichment: the Kuwait bullet. Sources: Law Library of Congress, Global Legal Monitor, "Saudi Arabia; Oman; Kuwait: Ministries of Health Begin Using Mobile Apps to Combat COVID-19," 18 June 2020 (launch reported 18 April 2020; barcoded bracelet given at the airport; 14-day quarantine; more than 30,000 returnees required to download it; breach penalties of up to KD 5,000 or three months' imprisonment); Xinhua, 11 May 2020 (developed by the Ministry of Health, the Central Agency for Information Technology, and Zain; twice-daily symptom questions and random selfie requests); Amnesty International, "Bahrain, Kuwait and Norway contact tracing apps among most dangerous for privacy," 16 June 2020 (live or near-live GPS tracking uploaded to a central server; registration with a national ID). Students who returned from abroad in 2020 may have worn the bracelet; let them volunteer that, do not ask. -->
 
-## Interactionist, Conflict, and Feminist Views of the Pandemic {.smaller}
+<!-- ## Interactionist, Conflict, and Feminist Views of the Pandemic {.smaller} -->
 
-- **Interactionists:** households sheltering in place reached out for comfort by **phone and social media**, and people reconnected with others they had not contacted for some time. Negative reactions occurred too: **hostility and public shaming** toward those who ignored the virus and kept gathering in public (Etzioni 2020)
-- **Conflict theorists:** the pandemic **worsened persistent inequality**
-    - the poor were less likely to receive life-saving health care or **paid sick leave**. They often lived in the most densely populated areas and worked jobs that **could not be done online**, so they were more exposed to the virus
-    - at the other extreme, some of the wealthiest moved swiftly to **shield their fortunes** as the world economy deteriorated (Eligon et al. 2020)
-    - racial minorities were **stigmatized**: Asian Americans, and Chinese Americans in particular, were **scapegoated** as responsible for the virus, which originated in Wuhan, China
-- **Feminist theorists:** the pandemic affected **women more severely** than men. Women were more likely to be engaged in **precarious work**
+<!-- - **Interactionists:** households sheltering in place reached out for comfort by **phone and social media**, and people reconnected with others they had not contacted for some time. Negative reactions occurred too: **hostility and public shaming** toward those who ignored the virus and kept gathering in public (Etzioni 2020) -->
+<!-- - **Conflict theorists:** the pandemic **worsened persistent inequality** -->
+<!--     - the poor were less likely to receive life-saving health care or **paid sick leave**. They often lived in the most densely populated areas and worked jobs that **could not be done online**, so they were more exposed to the virus -->
+<!--     - at the other extreme, some of the wealthiest moved swiftly to **shield their fortunes** as the world economy deteriorated (Eligon et al. 2020) -->
+<!--     - racial minorities were **stigmatized**: Asian Americans, and Chinese Americans in particular, were **scapegoated** as responsible for the virus, which originated in Wuhan, China -->
+<!-- - **Feminist theorists:** the pandemic affected **women more severely** than men. Women were more likely to be engaged in **precarious work** -->
 
 <!-- Omitted per course content rules: Schaefer's account of masked Black men being handcuffed, including a Miami physician (De La Garza 2020; Tavernise and Oppel 2020), and the feminist paragraph on states that used the pandemic to restrict access to abortion (Turret et al. 2020). The exam-relevant feminist point, that women were more likely to be in precarious work, stays on the slide. -->
 
-## Predict: How Much Did Governments Spend in the Pandemic's First Month? {.smaller}
+<!-- ## Predict: How Much Did Governments Spend in the Pandemic's First Month? {.smaller} -->
 
-::: {.question-box}
-Within a month after the crisis began, industrial nations launched new spending programs. How large were they, compared with each nation's annual economy?
-:::
+<!-- ::: {.question-box} -->
+<!-- Within a month after the crisis began, industrial nations launched new spending programs. How large were they, compared with each nation's annual economy? -->
+<!-- ::: -->
 
-::: {.fragment}
-- Up to **one-fifth** of their annual **gross domestic products** (Economist 2020a). Even nations at war do not transform the relationship between government and the economy in a month or two
-- **Gross domestic product (GDP)** — the sum total of all goods and services produced in a nation in an entire year
-- In the United States, the **CARES Act** (Coronavirus Aid, Relief, and Economic Security Act) provided **$2 trillion** in relief:
-    - the **Paycheck Protection Program** helped small businesses cover payroll when demand fell or employees had to shelter at home
-    - **direct cash** went to anyone who earned less than **$99,000** in 2019
-- Yet the response revealed **holes in the safety net**. Agency offices closed, so would-be recipients had to apply **online**, an option closed to the truly disadvantaged (DeParle 2020)
-:::
+<!-- ::: {.fragment} -->
+<!-- - Up to **one-fifth** of their annual **gross domestic products** (Economist 2020a). Even nations at war do not transform the relationship between government and the economy in a month or two -->
+<!-- - **Gross domestic product (GDP)** — the sum total of all goods and services produced in a nation in an entire year -->
+<!-- - In the United States, the **CARES Act** (Coronavirus Aid, Relief, and Economic Security Act) provided **$2 trillion** in relief: -->
+<!--     - the **Paycheck Protection Program** helped small businesses cover payroll when demand fell or employees had to shelter at home -->
+<!--     - **direct cash** went to anyone who earned less than **$99,000** in 2019 -->
+<!-- - Yet the response revealed **holes in the safety net**. Agency offices closed, so would-be recipients had to apply **online**, an option closed to the truly disadvantaged (DeParle 2020) -->
+<!-- ::: -->
 
 ## After the Pandemic: Which Changes Might Last?
 
@@ -1380,9 +1380,9 @@ Within a month after the crisis began, industrial nations launched new spending 
 - **Online learning** at every level, from preschool through university, along with **online religious services** and **telemedicine**, expanded or began as emergency stopgaps
 - Eventually these platforms may bring needed services to a broader population, **if** the barriers to accessing new technology can be overcome (Pawel 2020)
 
-::: {.question-box}
-Schaefer asks: why were politicians so quick to respond to the pandemic with new social programs? What obstacles might keep poor people from improving their lives through new online services, and does government have a role in removing them?
-:::
+<!-- ::: {.question-box} -->
+<!-- Schaefer asks: why were politicians so quick to respond to the pandemic with new social programs? What obstacles might keep poor people from improving their lives through new online services, and does government have a role in removing them? -->
+<!-- ::: -->
 
 # Concluding the Chapter {background-color="#1B2A4A"}
 
