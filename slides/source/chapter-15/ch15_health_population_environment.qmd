@@ -1,0 +1,1444 @@
+---
+title: "Health, Population, and the Environment"
+subtitle: "Dr. Fatima Alqabandi · Kuwait University"
+author: "Chapter 15 · Based on Richard T. Schaefer, *Sociology: A Brief Introduction*, 14th ed."
+output-file: ch15-health-population-environment.html
+format:
+  revealjs:
+    theme: [default, ch15_ku_sociology_style.scss]
+    embed-resources: true
+    slide-number: true
+    center-title-slide: true
+    transition: fade
+    controls: false
+    progress: true
+    width: 1500
+    height: 1000
+    title-slide-attributes:
+      data-background-color: "#1B2A4A"
+---
+
+
+
+# Greta Thunberg and the School Strike for Climate {background-color="#1B2A4A"}
+
+::: {.takeaway}
+In 2018, a Swedish schoolgirl skipped school to sit outside her country's parliament. Within a year, students around the world had joined her. Her protest raises this chapter's questions: what defines a healthy environment, how is the environment connected to our health, and why do health and health care differ so much between social classes and between nations?
+:::
+
+## Greta Thunberg at the 2019 UN Climate Action Summit {.smaller}
+
+:::: {.columns}
+::: {.column width="62%"}
+- In 2018, Thunberg began skipping school to sit outside **Sweden's Parliament** with a sign reading "SKOLSTREJK FÖR KLIMATET" ("School strike for climate"). Her protest became the **"Fridays for the Future"** movement
+- She began **unfunded**, with few followers. Students across Europe, and then the world, joined her strikes
+- In 2019, aged **16**, she told world leaders at the United Nations: "I shouldn't be up here. I should be back in school on the other side of the ocean. Yet you all come to us young people for hope. How dare you!"
+- Her demand: cut **carbon emissions** significantly within the next decade. Carbon emissions come from burning fossil fuels (**coal, petroleum, and natural gas**) (Thunberg 2019; Alter et al. 2019)
+:::
+
+::: {.column width="38%"}
+::: {.center}
+![](../../../assets/chapter_15_assets/thunberg_2018_school_strike.jpg){fig-alt="Greta Thunberg, aged 15, stands outside the Swedish Parliament in August 2018 holding a hand-painted sign reading SKOLSTREJK FÖR KLIMATET." style="max-height: 600px !important;"}
+:::
+
+::: {.small .center}
+Outside the Swedish Parliament, August 2018. Photo: Anders Hellberg, CC BY-SA 4.0, via Wikimedia Commons.
+:::
+:::
+::::
+
+::: {.question-box}
+Thunberg's first strike was one student's decision. What turned it into a pattern that millions of students followed?
+:::
+
+<!-- Schaefer's spelling is "Fridays for the Future"; the movement's own name is "Fridays for Future." The slide keeps Schaefer's wording for the exam.
+Image: commons.wikimedia.org/wiki/File:Greta_Thunberg_4.jpg (Anders Hellberg, 27 August 2018, CC BY-SA 4.0). -->
+
+# Sociological Perspectives on Health and Illness {background-color="#1B2A4A"}
+
+::: {.takeaway}
+Health looks like a fact about bodies. Sociologists show that it is also a social judgment: someone has to decide who counts as sick, and that decision has consequences for work, family, and how people see themselves.
+:::
+
+<!-- Summary points 1–3: Parsons's sick role, medicalization, and labeling. -->
+
+## Health and Illness Are Socially Constructed {.smaller}
+
+- The **World Health Organization** (1946) defines health as "a state of complete physical, mental, and social well-being, and not merely the absence of disease and infirmity." Picture a continuum from health to death: the healthy end is an **ideal**, not a precise condition (Leavell and Clark 1965:14)
+- People place themselves along that continuum using criteria set by themselves, their families, friends, co-workers, and doctors. So health and illness are **socially constructed**. **Claims makers** define them: people who describe themselves as healthy or ill, and interested parties such as health care providers, drug companies, and even food companies (Conrad and Barker 2010)
+
+::: {.board}
+Would each person stay home? Would the family, a professor, or an employer accept the reason?
+:::
+
+:::: {.columns}
+::: {.column width="50%"}
+1. A student wakes up with a mild cold on the morning of a midterm
+2. A footballer has a swollen ankle the day before a final
+3. A grandmother with arthritis still hosts the family's Friday lunch
+:::
+
+::: {.column width="50%"}
+4. A new graduate feels exhausted and anxious every Sunday morning before work
+5. A surgeon has a fever and a full operating list
+:::
+::::
+
+::: {.fragment .question-box}
+Did your answer change with the person's age or job? Hold on to that answer for the next slide.
+:::
+
+<!-- Instructor enrichment: the scenes. No single correct answer. They set up the sick role and its criticisms on the next slide: the footballer is Schaefer's athlete who calls an ailment a "sports injury"; the grandmother and the student illustrate age; the surgeon illustrates occupation. Sunday is the first working day of the week in Kuwait. -->
+
+## Parsons's Sick Role and the Physician as Gatekeeper {.smaller}
+
+- **Functionalists:** illness interrupts work and family life. Society must therefore **control** how many people are excused at once; too broad a definition of illness would disrupt society
+- **Sick role** — societal expectations about the attitudes and behavior of a person viewed as being ill (Talcott **Parsons** 1951, 1975)
+    - **Exempted:** the sick are excused from normal responsibilities and are generally not blamed for their condition
+    - **Obligated:** they must try to get well, which includes seeking **competent professional care**
+- **Physicians as gatekeepers:** doctors certify a person as "ill" or "recovered," and they control valued rewards, such as **excused absences** from work and school. Parsons likened the relationship to that of **parent and child**
+
+::: {.fragment}
+**Three criticisms of the sick role**
+
+1. Judgments about one's own health vary with **gender, age, social class, and ethnic group**. Young people may miss warning signs; elderly people may worry over the slightest ailment
+2. It fits **short-term** illness better than recurring, **long-term** illness
+3. **Work and socialization** matter. From childhood, athletes learn to call ailments "**sports injuries**," so they do not see themselves as sick
+:::
+
+<!-- VISUAL: a two-column card, "Exempted from" (normal responsibilities; blame) and "Obligated to" (try to get well; seek competent professional care), with the physician as gatekeeper between "illness" and "recovered." -->
+
+## Predict: What Happened to Clinic Visits When Kuwait Moved Sick Leave to an App? {.smaller}
+
+::: {.question-box}
+In September 2023, Kuwait's Civil Service Council let government employees obtain a one-day sick leave through the Ministry of Health app or the **Sahel** app, without visiting a health center. What do you predict happened to visits to primary care centers?
+:::
+
+::: {.fragment}
+- Visits **fell by about 2.1 million** between October 2023 and June 2024, compared with the same months a year earlier: about **232,000** fewer visits a month (Arab Times 2024)
+- The rules still ration the sick role. An employee may take electronic sick leave for **up to three days a month**; beyond that, he or she must see a doctor (Civil Service Council Resolution No. 29 of 2023)
+:::
+
+::: {.fragment .question-box}
+If millions of visits disappeared once a sick note no longer required one, what were many of those visits for? In Parsons's terms, who is the gatekeeper now: the doctor, the app, or the Civil Service rules?
+:::
+
+<!-- Instructor enrichment: the whole slide.
+Rules: Civil Service Council Resolution No. 29 of 2023 (issued 18 September 2023; published in Kuwait Al-Youm, 22 October 2023), amending Resolution No. 39 of 2006 on sick leave. It allows sick leave "through electronic means approved by the Ministry of Health, without the employee visiting" a health center, up to three days a month. Text: lawskw.com.
+Visits: Arab Times, "New e-sick leave system boosts productivity, cuts healthcare center visits," 9 September 2024, reporting Ministry of Health data: 2,095,797 fewer visits from October 2023 to June 2024 than a year earlier (232,644 a month); April to June 2024 down 17.7 percent. The same article gives a limit of 15 electronic days a year; the resolution text sets only the three-days-a-month limit. Check before class.
+These are the ministry's figures as reported; other causes may have contributed to the fall. Answer for discussion: many visits existed to obtain the note, which is Parsons's gatekeeping rather than treatment. -->
+
+## Conflict View: Freidson and the Medicalization of Society {.smaller}
+
+:::: {.columns}
+::: {.column width="52%"}
+- Sociologist **Eliot Freidson** (1970:5) says medicine holds an officially approved **monopoly** on the right to define and treat illness
+- **Medicalization of society** — the growing role of medicine as a major institution of **social control**
+- **Medicine expands its domain:** old age, anxiety, obesity, child development, alcoholism, and drug addiction. Once a problem is medical, ordinary people have less say, and its **social causes** become harder to see (Conrad and Bergey 2015; Zola 1972, 1983)
+- **Medicine guards its jurisdiction:** physicians have kept **chiropractors** and **nurse-midwives** outside or beneath "legitimate" medicine, though midwives first brought professionalism to childbirth
+:::
+
+::: {.column width="48%"}
+::: {.board}
+Which of these do doctors now diagnose and treat? Which would your grandparents have handled at home?
+:::
+
+1. Trouble sleeping during finals week
+2. A child who cannot sit still in class
+3. Snoring
+4. Grief that lasts months after a parent's death
+5. Nervousness before public speaking
+6. Wrinkles and aging skin
+:::
+::::
+
+::: {.fragment .takeaway}
+Medicalization is not a claim that doctors are wrong. It describes a shift in **who has the authority** to define and manage a problem.
+:::
+
+<!-- Instructor enrichment: the items. They map onto Schaefer's list of new medical domains: anxiety (1, 5), child development and hyperactivity (2), old age (6), and bereavement in the DSM (4, which returns in the mental illness section). Optional Kuwait question: who delivered babies before the oil era (students may know the traditional midwife as al-dāya or al-qābila), and who delivers them now? Keep the discussion general; no one discusses his or her own diagnosis. Schaefer's list of medicine's new domains begins with "sexuality"; omitted for the classroom. -->
+
+## Conflict View: Infant Mortality and Unequal Health Care Across Nations {.smaller}
+
+:::: {.columns}
+::: {.column width="45%"}
+::: {.question-box}
+The United States is one of the richest nations in the world. How many nations do you think have a lower infant mortality rate?
+:::
+
+::: {.fragment}
+- **At least 54**
+- **Infant mortality rate** — the number of deaths of infants under 1 year old per 1,000 live births in a given year. It reflects **prenatal nutrition, delivery procedures, and infant screening**, so it is a key indicator of a society's health care
+- Conflict theorists ask who benefits and who suffers. Unlike the United States, these countries offer some form of **government-supported health care for all citizens**, so more women receive **prenatal care**
+:::
+
+::: {.fragment .question-box}
+Kuwait's rate is about **7** per 1,000. Where would Kuwait sit on Figure 15-1?
+:::
+:::
+
+::: {.column width="55%"}
+::: {.fragment}
+::: {.center}
+![](../../../assets/chapter_15_assets/figure_15_1.png){fig-alt="Figure 15-1, infant mortality rates in selected countries, infant deaths per 1,000 live births: Central African Republic 83, Pakistan 62, Haiti 59, Afghanistan 53, world 31, India 19, Mexico 13, China 10, United States 6, Canada 5, Czech Republic 3, Sweden 2, Japan 2. A note reads: poor nations have higher-than-average infant mortality rates." style="max-height: 760px !important;"}
+:::
+:::
+:::
+::::
+
+<!-- Instructor enrichment: the Kuwait question. World Bank, series SP.DYN.IMRT.IN: Kuwait 7.2 per 1,000 in 2023, between the United States (6) and China (10). The figure's data year is not shown, so the comparison is approximate.
+Textbook error: in Figure 15-1 the flags for Pakistan and Afghanistan are swapped.
+Cut: Schaefer's brain-drain paragraph (doctors and nurses moving from India, Pakistan, and Africa to the United States). In Kuwait it leads quickly to nationality; raise it only if students do. -->
+
+## Interactionist View: How Doctors Learn Their Role and Dominate the Visit {.smaller}
+
+- Interactionists study the **micro-level** roles of doctors and patients. Patients are **not passive**; they actively seek care
+- **Howard Becker:** medical school socializes students into the **role of a doctor** as much as it teaches medicine (H. Becker et al. 1961)
+- **Dominance:** physicians have traditionally dominated their dealings with patients. Interactionists agree with Parsons that the relationship is **asymmetrical**, and they study how doctor and patient negotiate **compliance**
+- Dr. **Lori Alvord**, a Navajo surgeon: the relationship is "central to the development of trust. It is a time when patients have voluntarily given control over their bodies to others, and this can be frightening" (Alvord 2009)
+- **The screen:** more than three-quarters of physicians read and type into the electronic record during the visit, and face-to-face interaction has fallen by **one-third**. Doctors are now advised to read the record first and **share the screen** with the patient (Duke et al. 2013; Reddy 2015)
+
+::: {.question-box}
+A patient arrives having asked a search engine or an AI chatbot about her symptoms. Which part of the doctor's dominance does that challenge: medical knowledge, or control over the sick role? Computer science students: how would you design a record system that keeps the doctor looking at the patient?
+:::
+
+<!-- This slide carries summary point 7 (physicians' dominance over patients), which Schaefer places in his U.S. health care section. The AI chatbot prompt is instructor enrichment; Schaefer's own question asks whether a patient should research symptoms online and whether a doctor would want that. -->
+
+## Labeling View: The Power to Call Someone Sick {.smaller}
+
+- **Labeling theory** (Chapter 7) asks why some people are labeled deviant while others who behave the same way are not. Being called "healthy" or "ill" also depends on **social definition by others**
+- Physicians can label people sick, just as judges can label them criminal. Illness labels **change how others treat us and how we see ourselves**
+- **A historical extreme:** as slavery came under attack in the 19th-century United States, noted physicians classified enslaved people's attempts to escape as a disease, "**drapetomania**." They would not consider that fleeing slavery was healthy and sane (T. Szasz 2010)
+- **Labels in electronic records:** as records are digitized, people worry that labels from **cancer survivor** to **diabetic** could lead to discrimination if records are shared improperly (Stablen et al. 2015)
+- Labeling theorists question whether some recognized disorders are illnesses at all, citing **premenstrual syndrome, post-traumatic stress disorder, and hyperactivity**
+
+<!-- Omitted per course content rules: Schaefer's "most noteworthy medical example of labeling," the American Psychiatric Association's 1974 vote on homosexuality. If a department exam item asks about it, tell students the example exists. -->
+
+## Table 15-1: Sociological Perspectives on Health and Illness
+
+| | **Functionalist** | **Conflict** | **Interactionist** | **Labeling** |
+|---|---|---|---|---|
+| **Major emphasis** | Control of the number of people who are considered sick | Overmedicalization; gross inequities in health care | Doctor–patient relationship; interaction of medical staff | Definition of illness and health |
+| **Controlling factors** | Physician as gatekeeper | Medical profession; social inequities | Medical profession | Medical profession |
+| **Proponents** | Talcott Parsons | Thomas Szasz; Irving Zola | Howard Becker | Thomas Szasz |
+
+::: {.takeaway}
+Two themes unite the four views. Health and illness are **more than organic conditions**: culture, family, and the medical profession interpret them. And because a society shares one health care system, health is a **group concern** (Cockerham 2017).
+:::
+
+<!-- Table 15-1 is typed from ../../../assets/chapter_15_assets/table_15_1.png in Schaefer's wording. Exam note: the table names Szasz and Zola as conflict proponents, though the conflict slide quotes Freidson, who does not appear in the table. Szasz appears under both conflict and labeling. -->
+
+## Classify: Functionalist, Conflict, Interactionist, or Labeling?
+
+::: {.board}
+Which perspective on health would make each claim?
+:::
+
+1. "Once the clinic wrote 'diabetic' in her file, her manager began treating her as fragile."
+2. "Specialists settle in wealthy districts, so patients elsewhere wait months for an appointment."
+3. "A sick note excuses you from work, as long as you are trying to get better."
+4. "The doctor typed through the whole consultation and barely looked up."
+5. "Babies in the poorest countries die at many times the rate of babies in rich ones."
+6. "In medical school, students learned to act like doctors before they knew much medicine."
+
+<!-- Answers: 1 labeling (electronic records); 2 conflict (inequities in health care); 3 functionalist (the sick role); 4 interactionist (the computer screen); 5 conflict (Figure 15-1); 6 interactionist (Becker). Instructor enrichment: the statements. -->
+
+# Social Epidemiology and Health {background-color="#1B2A4A"}
+
+::: {.takeaway}
+Disease does not strike at random. Social epidemiologists track who gets sick and who dies, and they find that social class, race and ethnicity, gender, and age all shape the odds.
+:::
+
+<!-- Summary points 4–6. -->
+
+## Social Epidemiology, Morbidity, and Mortality: The Case of HIV {.smaller}
+
+:::: {.columns}
+::: {.column width="52%"}
+- **Social epidemiology** — the study of the distribution of disease, impairment, and general health status across a population
+- The field began with **epidemics**. It now also covers **nonepidemic diseases, injuries, drug addiction and alcoholism, suicide, and mental illness**
+- **Morbidity rates** — disease data presented as rates, such as cases per 100,000 people. **Mortality rate** — the rate of death in a population
+- Rates matter because they show when a disease strikes **one segment** of a population more than others
+- **HIV:** about **38 million** people were infected worldwide at the end of 2019. The burden falls hardest on the places **least equipped** to cope, the developing nations of **sub-Saharan Africa**, and there is still **no vaccine**
+:::
+
+::: {.column width="48%"}
+::: {.center}
+![](../../../assets/chapter_15_assets/figure_15_2.png){fig-alt="Figure 15-2, AIDS by the numbers worldwide, 2001 to 2018. New infections among children: 550,000 in 2001 and 2004, 480,000 in 2007, 360,000 in 2010, 250,000 in 2013, 160,000 in 2016 and 2018. New HIV infections in millions: 3.4, 3.0, 2.7, 2.5, 2.1, 1.8, 1.7. AIDS-related deaths in millions, from 2004: 2.3, 2.2, 1.9, 1.3, 1.0, 0.8. People receiving treatment in millions, from 2007: 2.9, 6.6, 13.0, 20.9, 23.3." style="max-height: 620px !important;"}
+:::
+:::
+::::
+
+::: {.question-box}
+Figure 15-2: new infections fell by half from 2001 to 2018, while people on treatment rose from 2.9 to 23.3 million. Schaefer asks: what factors might explain those changes?
+:::
+
+<!-- Schaefer's list of factors that affect morbidity includes "gender identity"; omitted per course content rules, along with the chapter's "Gender Identity" subsection. -->
+
+## Social Class: Why the Poor Get Sicker, and Why the Gap Grows {.smaller}
+
+- Studies in many countries show that people in the **lower classes** have higher rates of **mortality, morbidity, and long-term disability**
+- **Why?** Crowded living conditions, substandard housing, poor diet, and **stress**. Less education can mean less knowledge about staying healthy. Pharmacists report that poorer customers buy only the medicines they "**need the most**," sometimes **four pills at a time**
+- **The effect is cumulative.** Little health care in childhood means more illness in adulthood, and illness grows more **chronic and harder to treat** the longer it goes untreated
+- **Conflict view:** Marx and later conflict theorists argue that capitalist societies put profit ahead of workers' safety, so workers suffer **preventable** injuries. The poor are also more exposed to **pollution**, at work and at home
+- **Race and ethnicity:** Schaefer's U.S. data show the same pattern for racial and ethnic minorities. A few diseases, such as **sickle-cell anemia**, have a clear **genetic** basis, but in most instances **environmental factors** explain the gaps, along with unequal treatment and the stress of discrimination (Waitzkin 1986)
+
+::: {.question-box}
+Kuwaiti citizens receive government-funded health care, so cost rarely keeps them from a doctor. Which of Schaefer's other reasons for the class gap in health would still apply in Kuwait?
+:::
+
+<!-- Instructor enrichment: the Kuwait question. Possible answers: crowding, diet, stress, education and health awareness, workplace hazards, and the cumulative effect of disadvantage. Keep the discussion on patterns, not on any student's household. Non-Kuwaiti residents pay into a separate health-insurance system; raise this only if students do, and keep it descriptive.
+Cut to reduce U.S. material: health insurance and the Affordable Care Act (Figure 15-3, not supplied); the U.S. race and ethnicity detail (Black–white infant mortality, hypertension rates, curanderismo); and Box 15-1, "The Color of COVID-19." The race bullet above keeps the summary point for the exam. -->
+
+## Predict: Where Does Kuwait Rank in the World for Diabetes? {.smaller}
+
+:::: {.columns}
+::: {.column width="55%"}
+::: {.question-box}
+The International Diabetes Federation compared diabetes among adults in more than 200 countries and territories in 2021. Where do you think Kuwait ranked?
+:::
+
+::: {.fragment}
+- **Third** in the world: about **1 in 4** adults (**24.9 percent**). The WHO estimates that **40.5 percent** of Kuwait's adults were obese in 2021 (IDF Diabetes Atlas 2021; WHO)
+- Schaefer's human ecologists link changes in **food and diet** to obesity and diabetes. No germ spreads either one; both follow **how a society eats, moves, and works**
+- **Comorbidity** — the presence of more than one disorder in the same person. Among Kuwait's first **417** hospitalized COVID-19 patients in 2020, those in intensive care were more likely to have **diabetes** (35 versus 20 percent) or **hypertension** (40 versus 27 percent) (Alshukry et al. 2020)
+:::
+:::
+
+::: {.column width="45%"}
+::: {.fragment}
+### Inherited conditions are different
+
+- Since **2009**, Kuwait's **premarital screening law** has required couples to be tested for inherited blood disorders such as **thalassemia** and **sickle-cell disease**
+- Of about **276,000** people screened from 2009 to 2020, about **2 percent** carried each trait (AlDeen et al. 2021)
+:::
+:::
+::::
+
+::: {.fragment .question-box}
+A gene explains why one person carries a blood disorder. What explains why one in four adults in a whole country has diabetes?
+:::
+
+<!-- Instructor enrichment: the whole slide; it restores Schaefer's genetic-versus-environmental point without the U.S. race material, and teaches his term "comorbidity" from Box 15-1.
+Diabetes: IDF Diabetes Atlas, 10th edition (2021), Table 3.5, age-adjusted comparative prevalence, ages 20–79: Pakistan 30.8, French Polynesia 25.2, Kuwait 24.9; Kuwait projected second by 2045. Covers all residents.
+Obesity: WHO Global Health Observatory, age-standardized adult obesity (BMI 30 or more), 2021: Kuwait 40.5 percent.
+Comorbidity: Abdullah Alshukry et al., "Clinical Characteristics of Coronavirus Disease 2019 (COVID-19) Patients in Kuwait," PLOS ONE 15, no. 11 (2020): e0242768. All 417 patients admitted to Jaber Al-Ahmad Hospital, 24 February to 24 May 2020; ICU versus non-ICU: diabetes 35.4 and 20.3 percent, hypertension 40.2 and 26.9 percent. Single hospital, early in the pandemic.
+Screening: Law No. 31 of 2008; the program began on 2 August 2009 (KUNA). Najat Rouh AlDeen et al., Journal of Personalized Medicine 11, no. 10 (2021): 980: 275,819 screened; beta-thalassemia trait 2.12 percent; sickle-cell trait 1.81 percent.
+Answer for discussion: diet, car travel, heat that keeps people indoors, sedentary work, and family food customs. Discuss at the level of the population. Do not comment on anyone's weight or health. Do not ask about relatives who were ill with COVID-19. -->
+
+## Puzzle: Why Do Women Report More Illness but Live Longer? {.smaller}
+
+::: {.question-box}
+Compared with men, women report a higher occurrence of many illnesses. So who lives longer?
+:::
+
+::: {.fragment}
+- **Women.** As a group, women appear to be in **poorer health**, yet they **live longer**
+- About **one-third** of the gap comes from three differences: women **smoke** less, drink less **alcohol**, and work less often in **dangerous occupations**
+- The illness gap may be **smaller than the data show**. Women are more likely to **seek treatment**, be diagnosed, and so appear in the statistics
+- **Conflict view:** women have been especially exposed to **medicalization**, from birth to beauty, yet researchers have often **excluded women from clinical studies** (Kapoor et al. 2019)
+:::
+
+::: {.fragment}
+- **Kuwait:** in the national STEPS survey, **39.2 percent of men** smoked tobacco, compared with **3.3 percent of women** (Ministry of Health and WHO 2014). Life expectancy at birth is **83.7** for women and **82.7** for men (World Bank 2023)
+:::
+
+::: {.fragment .question-box}
+If men avoid doctors, what happens to the illness statistics? Which of Schaefer's three explanations would you test first in Kuwait?
+:::
+
+<!-- Instructor enrichment: the Kuwait fragment. Sources: Kuwait STEPS Survey 2014 fact sheet (Ministry of Health with WHO; 4,391 adults aged 18–69): current tobacco smoking 39.2 percent of men, 3.3 percent of women. World Bank, World Development Indicators, 2023: female 83.7, male 82.7. Both cover all residents. The survey is from 2014; check for a newer one.
+Ambiguity: the one-year gap is small by world standards despite the large smoking gap. Kuwait's resident population includes many working-age men living without their families, which can affect national figures; present it as a puzzle. -->
+
+## Age: Chronic Illness, Dementia, and the Cost of Care
+
+- Health is the **overriding concern** of the elderly. Most older people report at least one **chronic illness**, such as arthritis or impaired vision or hearing
+- Older people are especially vulnerable to **Alzheimer's disease**, the leading cause of **dementia**
+- They also use health services far more. In Schaefer's U.S. data, annual costs at **65** are **nearly triple** those of people in their 20s and 30s
+- **Kuwait:** in the 2021 census, only **4.6 percent** of Kuwaiti citizens were **65 or older** (Central Statistical Bureau 2021)
+
+::: {.question-box}
+What will happen to Kuwait's hospitals, and to its families, when today's young Kuwaitis reach 65?
+:::
+
+<!-- Kuwait figure: 2021 census, Table 65 (68,965 of 1,487,580 Kuwaiti citizens aged 65 and over). The question sets up the population pyramid slide. -->
+
+## Classify: An Individual Choice or a Social Pattern? {.smaller}
+
+::: {.board}
+Each sentence describes one person's health decision. Which social pattern from this section does it belong to?
+:::
+
+1. "He waited until the pain was unbearable before seeing a doctor."
+2. "She bought four pills at a time, because that was all she could afford."
+3. "He kept playing on a torn ligament and called it a sports injury."
+4. "At 70, he visits a clinic every month; his 20-year-old grandson has not seen a doctor in two years."
+5. "His job could not be done from home, so he kept taking the bus to work during the pandemic."
+6. "She grew up in a crowded, damp flat and has had breathing problems since childhood."
+
+::: {.fragment .takeaway}
+Each decision belongs to one person. The pattern across thousands of such decisions is what social epidemiologists measure.
+:::
+
+<!-- Answers: 1 gender (men are less likely to seek treatment); 2 social class (Schaefer's pharmacists); 3 occupational socialization (a criticism of the sick role); 4 age (older people use far more health services); 5 social class (work that exposes people to contagion); 6 social class (substandard housing; the cumulative effect). Instructor enrichment: the sentences. -->
+
+# Alternatives to Traditional Health Care {background-color="#1B2A4A"}
+
+::: {.takeaway}
+Most people treat illness through doctors and hospitals. Many also turn to herbs, cupping, or prayer. Sociologists ask what changes when a practice moves from the margins into the official health system.
+:::
+
+<!-- Summary point 8.
+Cut from Schaefer's section "Health Care in the United States": Figure 15-4 (U.S. health spending); the popular health movement, the AMA, and how U.S. physicians gained authority; the U.S. survey of complementary and alternative medicine; and the role of government (Hill-Burton, Medicare, Medicaid, wallet biopsies, and the Affordable Care Act). Also cut: the Kuwait slides on who pays for health care, the American Mission Hospital, and treatment abroad under Article 15. Summary point 7, physicians' dominance, now sits on the interactionist slide. All of these slides, with sources, are in the BACKUP file. -->
+
+## Complementary, Alternative, and Holistic Medicine {.smaller}
+
+:::: {.columns}
+::: {.column width="50%"}
+- **Complementary** — a nonmainstream practice used **together with** conventional medicine
+- **Alternative** — a nonmainstream practice used **in place of** conventional medicine
+- **Holistic medicine** — therapies in which the practitioner considers the person's **physical, mental, emotional, and spiritual** characteristics, treating the person as a whole rather than as a set of organ systems. Its principles were first developed in **China**
+- Over **80 percent** of the world's population depends on **herbal medicines** (World Health Organization 2019)
+:::
+
+::: {.column width="50%"}
+::: {.board}
+Complementary or alternative?
+:::
+
+1. A patient takes her diabetes medication and also drinks an herbal mixture from an attar shop
+2. A man stops his blood-pressure pills and relies on herbs instead
+3. After a back injury, a student combines physiotherapy with **hijama** (cupping)
+4. A family treats a child's fever with **kay** (cautery) instead of going to a clinic
+5. A patient prays for recovery the night before surgery
+:::
+::::
+
+::: {.fragment .question-box}
+Which of these would worry a physician most? Is that worry medical, social, or both?
+:::
+
+<!-- Answers: 1 complementary; 2 alternative; 3 complementary; 4 alternative; 5 complementary (Schaefer counts prayer: when it is included, the share of U.S. adults using complementary or alternative medicine rises from one in four to over 62 percent). Instructor enrichment: the scenes. Treat every practice respectfully; the exercise is about the definitions, not about judging religious or traditional practice. Do not ask students what their own families do. -->
+
+## Kuwait's Islamic Medicine Center: Herbal Treatment Inside the Ministry of Health {.smaller}
+
+- The Amir, Sheikh **Jaber Al-Ahmad Al-Sabah**, opened the Islamic Medicine Center on **21 February 1987**, built with a donation from the family of **Khalid Yousuf Al-Marzouq** (KUNA 2002; Al-Anba 2011)
+- It is a **Ministry of Health** facility, with its own laboratories and a factory that makes herbal tablets, syrups, and ointments
+- In 2002, the WHO described its division of labor: **doctors diagnose**, and then **traditional practitioners prescribe** herbal treatment. The state paid, and the center treated about **15,000 patients a year** (World Health Organization 2002)
+
+::: {.question-box}
+By Schaefer's definitions, is the center's treatment complementary or alternative? Does the answer depend on the patient? What does a traditional practice gain, and what does it give up, when it moves inside the official health system?
+:::
+
+<!-- Instructor enrichment: the whole slide.
+Sources: KUNA, "15 years since the opening of the Islamic Medicine Center," 20 February 2002 (opened 21 February 1987 by Sheikh Jaber Al-Ahmad; recognized by the WHO as a regional training center). Al-Anba, "The Islamic Medicine Center provides herbal treatment," 27 August 2011 (the Al-Marzouq family donation; the center's factory). WHO Regional Committee for the Eastern Mediterranean, "The WHO Strategy for Traditional Medicine," EM/RC49/13, August 2002 (doctors diagnose and traditional practitioners prescribe; covered by the state; about 15,000 patients a year).
+Ambiguity: the WHO document says the center "was established in 1985"; KUNA and Al-Anba give the 1987 opening. The 15,000 figure is from 2002; check current activity before class.
+Answer for discussion: complementary when a patient also follows conventional treatment; alternative if a patient uses it instead. Inside the system, a practice gains state funding and legitimacy, and comes under physicians' diagnosis and laboratory testing, which is medicalization's "jurisdiction" point seen from the other side. -->
+
+# What Is Mental Illness? {background-color="#1B2A4A"}
+
+::: {.takeaway}
+Mental illness shows the sociology of health at its sharpest. The same behavior can be treated as a disease, a gift, or normal grief, depending on who defines it and where.
+:::
+
+<!-- Summary point 9. -->
+
+## Predict: How Much Violent Crime Can Be Attributed to Mental Illness? {.smaller}
+
+- **Mental disorder** — a condition in which a person is "so disturbed that coping with routine, everyday life is difficult or impossible"
+- **Mental illness** — a term reserved for a **disorder of the brain** that disrupts a person's thinking, feeling, and ability to interact with others (J. Coleman and Cressey 1980:315; McLean 2017)
+
+::: {.question-box}
+After a mass shooting, people often blame mental illness. In Schaefer's U.S. data, what share of violent crime can be attributed to mental illness?
+:::
+
+::: {.fragment}
+- Only **3 to 4 percent**. People with mental illnesses are **10 times more likely to be victims** of violent crime than the general population (Gass and Mendoza 2017)
+- Yet since 1950, the public has become **more likely** to link "violence" with "mental illness." Films and television portray mentally ill characters as "psychos" or "criminally insane." **Interactionists** see the media shaping fear by manipulating symbols (Diefenbach and West 2007)
+- **Stigma** — Erving **Goffman's** (1963) term for the labels society uses to devalue members of certain groups (Chapter 7)
+:::
+
+::: {.fragment .question-box}
+Where do your own images of mental illness come from: people you know, or films and series?
+:::
+
+<!-- No humour on this slide. Schaefer's case is the 2012 shooting at an elementary school in Newtown, Connecticut, after which some argued for a focus on mental health rather than gun control; the slide keeps the general point. -->
+
+## Unequal Access and Stigma: Who Seeks Help at Kuwait University? {.smaller}
+
+- Mental health care, like physical health care, is **unequally available**. Schaefer finds that therapists often do not share the culture or language of poorer and minority patients: "The therapist just couldn't understand my cultural background because it wasn't her own" (Weber 2019)
+
+::: {.question-box}
+In a 2020 survey, **478** Kuwait University undergraduates rated the **stigma** attached to seeking psychological help. Predict: did they see more stigma in **society's eyes** or in **their own**?
+:::
+
+::: {.fragment}
+- **Society's.** Students saw a **slightly high** level of **public stigma** but reported **low self-stigma**, and held **positive attitudes** toward seeking professional help (Al-Muasab and Al-Khuraij 2020)
+- The authors note that many Arab families raise children to keep **family matters private** and to turn to relatives rather than a stranger
+:::
+
+::: {.fragment .question-box}
+If most students would see a counselor themselves but believe others would judge them, what keeps the stigma alive? Schaefer asks: how could it be eliminated?
+:::
+
+<!-- Instructor enrichment: the survey. Source: هند باتل المعصب وأنوار فارس الخرينج, "The Effect of Stigma on Attitudes towards Seeking Help from Social Workers," Journal of the Gulf and Arabian Peninsula Studies 46, no. 178 (2020), doi:10.34120/jgaps.v46i178.2695. Convenience sample of 478 KU undergraduates (72.4 percent women). The English spelling of the authors' names is a transliteration; check it. The self-stigma mean (3.68 on a 1–5 scale) is described by the authors as low, which may reflect reverse-scored items; present their conclusion.
+Do not ask anyone about his or her own or a relative's mental health. -->
+
+## The Medical Model and Labeling Theory of Mental Illness {.smaller}
+
+:::: {.columns}
+::: {.column width="50%"}
+### Medical model
+
+- Mental illness has **biological causes**, such as problems in brain structure or biochemistry, from injury or genetic inheritance, and medicine can treat it
+- The ***DSM*** (*Diagnostic and Statistical Manual of Mental Disorders*), introduced by the American Psychiatric Association in **1952**, sets standard criteria for diagnosis. The **DSM-5** appeared in **2013**
+- The DSM keeps changing. DSM-5 **added** binge eating and some forms of hoarding, and **removed bereavement** as a symptom of depression
+- Its categories become the basis for **insurance coverage**, school services, prescriptions, and **disability benefits**
+:::
+
+::: {.column width="50%"}
+### Labeling theory
+
+- Some behaviors called mental illnesses may **not be illnesses at all**
+- Psychiatrist **Thomas Szasz** (pronounced "Sahz"), in ***The Myth of Mental Illness***, argued that many personality disorders are patterns of conduct that **significant others** have labeled as disorders. A state official demanded his dismissal from his university
+- Culture shapes the label. Mainstream U.S. culture treats **hallucinations** as highly abnormal; many traditional cultures see them as a sign of **divine favor**
+:::
+::::
+
+::: {.takeaway}
+Sociologists favor an approach that **integrates** both: the medical model explains causes and offers treatment, and labeling theory shows that mental illness is also a **social process** (Horwitz 2002; Scheid 2013).
+:::
+
+::: {.fragment .question-box}
+Kuwait's first mental health law (2019) defines mental illness as a disorder of mental functions "to a degree that limits the individual's adaptation to his or her social environment." Is that the medical model, labeling theory, or both?
+:::
+
+<!-- Instructor enrichment: the Kuwait law. Source: Law No. 14 of 2019 on Mental Health, Article 1(2) (Arabic text at lawhub.info/kw/?p=931): "حالة الاضطراب النفسي أو العقلي نتيجة اختلال أي من الوظائف النفسية أو العقلية لدرجة تحد من تكيف الفرد مع بيئته الاجتماعية." The English is a translation; check it. Answer: both; it names a disorder of mental functions (medical model) but measures it by social adaptation (a social definition).
+Omitted per course content rules: Schaefer's example of the 1987 DSM revision on "sexual orientation disturbance." -->
+
+## Discuss: How Long Can Grief Last Before It Counts as a Disorder?
+
+::: {.board}
+The U.S. Surgeon General's report says bereavement symptoms lasting **less than two months** are not a mental disorder; after that, they may be redefined. Who should decide how long grief may last: the grieving person, the family, religious tradition, or the DSM?
+:::
+
+:::: {.columns}
+::: {.column width="50%"}
+### Medical model
+
+- What would a psychiatrist look for?
+- What would a diagnosis make possible: treatment, sick leave, insurance coverage?
+:::
+
+::: {.column width="50%"}
+### Labeling theory
+
+- Who holds the power to attach the label?
+- How might it change the way family and colleagues treat the person?
+:::
+::::
+
+::: {.fragment .question-box}
+Islamic tradition sets a widow's mourning period at four months and ten days. Which definition of normal grief should a psychiatrist in Kuwait use?
+:::
+
+<!-- Instructor enrichment: the mourning period ('idda of a widow, Qur'an 2:234). Schaefer: sociologists see the two-month line as labeling by those with the power to attach labels, not as recognition of a biological condition. The point is that cultures define normal grief; do not suggest that religious practice is a symptom. Do not ask students about their own losses. No humour.
+Cut: patterns of care (confinement in 1600s Europe, the U.S. Community Mental Health Centers Act of 1963, people with mental illness in U.S. jails, and the 2008 parity act), and the Kuwait slides on the Sharq asylum, the Kuwait Centre for Mental Health, and the details of the 2019 law. They are not among the chapter's summary points. Full slides in the BACKUP file. -->
+
+# Population {background-color="#1B2A4A"}
+
+::: {.takeaway}
+When to marry, how many children to have, where to live: each feels like a private decision. Added up across a society, these decisions determine whether a population grows, shrinks, or ages.
+:::
+
+<!-- Summary points 10–11. -->
+
+## Demography: Fertility, Mortality, and Migration Follow Social Norms {.smaller}
+
+- **Demography** — the scientific study of population: its size, composition, and territorial distribution, and the social consequences of change
+- A society's norms and values shape all three components of population:
+    - **Fertility** — the level of reproduction in a society. It depends on the age at which people marry and their use of contraception, both shaped by **social and religious values**
+    - **Mortality** — the death rate. It depends on **nutrition, immunization, sanitation**, and health care
+    - **Migration** — it depends on kinship ties, religious and racial **tolerance**, and **job** opportunities
+- Demographers count people through the **census**, an enumeration of a population, and through **vital statistics**, records of births, deaths, marriages, and divorces. Kuwait's first census, in **1957**, counted **206,473** people. The **2021** census counted **4,385,717**, and for the first time it was built from **government administrative records** rather than a door-to-door count
+
+::: {.question-box}
+If the average age at marriage in a society rises by five years, which of the three components changes first? What else follows?
+:::
+
+<!-- Instructor enrichment: the Kuwait census figures. Sources: Central Statistical Bureau, "Historical overview of the census" (census.csb.gov.kw/Census_History): 1957, about 206,473 residents. Kuwait Government Online, "Population of Kuwait": the 2021 census counted 4,385,717 people, "based on administrative records," carried out by the Central Statistical Bureau and the Public Authority for Civil Information.
+Schaefer's wording is "people's age of entry into sexual unions"; reworded for the classroom. -->
+
+## Malthus: Population Grows Faster Than Food {.smaller}
+
+:::: {.columns}
+::: {.column width="55%"}
+- The Reverend **Thomas Robert Malthus** (1766–1834) published his still-controversial ***Essays on the Principle of Population*** in **1798**
+- He argued that the world's population grows **faster than its food supply**:
+    - food grows by **arithmetic progression**: 1, 2, 3, 4 …
+    - population grows by **geometric progression**: 1, 2, 4, 8 …
+- His remedy was **population control**, but not artificial birth control, which religion did not sanction. Couples should **postpone marriage**; otherwise the world would face hunger, poverty, and misery (Mayhew 2014)
+
+::: {.center}
+![](../../../assets/chapter_15_assets/malthus_portrait_linnell_1834.jpg){fig-alt="Engraved portrait of Thomas Robert Malthus, seated in a dark academic gown and holding a book." style="max-height: 320px !important;"}
+:::
+
+::: {.small .center}
+Thomas Robert Malthus, after a portrait by John Linnell, 1834. Wellcome Collection, CC BY 4.0.
+:::
+:::
+
+::: {.column width="45%"}
+::: {.question-box}
+Start food and population at 1. Food adds 1 at each step; population doubles. How far apart are they by step 10?
+:::
+
+::: {.fragment}
+| Step | 1 | 2 | 3 | 4 | 5 | 10 |
+|---|---|---|---|---|---|---|
+| **Food** | 1 | 2 | 3 | 4 | 5 | **10** |
+| **People** | 1 | 2 | 4 | 8 | 16 | **512** |
+:::
+
+::: {.fragment .question-box}
+Engineers and programmers know this curve. What did Malthus's model leave out?
+:::
+:::
+::::
+
+<!-- VISUAL: two lines from the same starting point, food rising in a straight line and population curving upward, with the gap labelled. -->
+
+<!-- Instructor enrichment: the exercise; the numbers are arithmetic, not data. For discussion: Marx's answer on the next slide (distribution, not population, causes hunger); students may also name advances in food production, which Schaefer does not discuss. Schaefer's title is Essays on the Principle of Population; the 1798 work is usually cited as An Essay on the Principle of Population.
+Image: commons.wikimedia.org/wiki/File:Thomas_Robert_Malthus_Wellcome_L0069037_-crop.jpg (after John Linnell, 1834; Wellcome Collection, CC BY 4.0). -->
+
+<!-- Alternative image, not inserted: ../../../assets/chapter_15_assets/population_bomb_1968_cover.jpg, the 1968 Sierra Club–Ballantine cover of Ehrlich's The Population Bomb ("While you are reading these words four people will have died from starvation. Most of them children."). Scan from Open Library (openlibrary.org/works/OL46717657W); cover © Ballantine Books, used for teaching. It pairs with the malnutrition question on the next slide. -->
+
+## Marx's Response and the Neo-Malthusian View {.smaller}
+
+:::: {.columns}
+::: {.column width="50%"}
+### Marx
+
+- **Karl Marx** rejected the idea that rising population, rather than **capitalism**, caused social ills
+- In a well-ordered society, more people would produce **more wealth**, not hunger
+- Capitalism spent resources on buildings and tools instead of sharing food and housing fairly. Marx linked overpopulation to the **unequal distribution of resources**
+:::
+
+::: {.column width="50%"}
+### Neo-Malthusians
+
+- **Paul Ehrlich**, author of ***The Population Bomb*** (1968), combined the two views
+- Like Malthus, neo-Malthusians say population growth is **outstripping** the world's resources
+- Unlike Malthus, they call for **birth control**
+- Like Marx, they condemn the **developed nations**, which have low birthrates but consume a disproportionate share of the world's resources
+:::
+::::
+
+::: {.question-box}
+Malnutrition accounts for **45 percent** of the 6 million annual deaths of children in developing countries, and wars in Syria, Afghanistan, the Congo, and Iraq have disrupted food supplies (World Health Organization 2018). How would Malthus explain these deaths? How would Marx?
+:::
+
+## Elements of Demography: Five Measures of Birth, Death, and Life {.smaller}
+
+| Measure | Definition | Schaefer's examples | **Kuwait** |
+|---|---|---|---|
+| **Birthrate** (crude birthrate) | Live births per 1,000 population in a given year | United States, 2019: **12.4** | All residents, 2022: **10.9**; Kuwaiti citizens, 2020: **23.0** |
+| **Total fertility rate (TFR)** | The average number of children born alive to any woman, assuming she conforms to current fertility rates | United States, 2020: **1.87**; Niger: more than **7** | All residents, 2020: **2.1**; Kuwaiti citizens: **3.0** |
+| **Death rate** (crude death rate) | Deaths per 1,000 population in a given year | United States, 2017: **8.0** | All residents, 2022: **1.8** |
+| **Infant mortality rate** | Deaths of infants under 1 year old per 1,000 live births in a given year | Also predicts future growth, since surviving infants will have children | 2023: **7** |
+| **Life expectancy** | The median number of years a person can be expected to live under current mortality conditions, usually at birth | Japan **86**; United States **79**; Zambia **53** | 2023: **83** |
+
+::: {.fragment .question-box}
+Americans do not live longer than people in Kuwait, yet the U.S. death rate is more than four times Kuwait's. How can that be? Read the definition again: deaths per 1,000 **of the whole population**.
+:::
+
+<!-- Instructor enrichment: the Kuwait column. Births, deaths, and crude rates for all residents in 2022 (49,793 births and 8,041 deaths), from the Central Statistical Bureau's vital statistics as tabulated on Wikipedia, "Demographics of Kuwait"; check against the CSB's Annual Bulletin for Vital Statistics 2022. Kuwaiti citizens' crude birthrate (23.0) and TFR (3.0) in 2020, and the World Bank's 2.1 for all residents: Onn Winckler, Middle East Policy 30, no. 4 (2023). Infant mortality 7.2 and life expectancy 83.2 (World Bank, 2023).
+Answer: a crude death rate depends on the age structure. A third of Kuwaiti citizens are under 15, and many residents are working-age adults, so few people are at the ages when most deaths occur. Demographers use age-standardized rates to compare countries fairly. -->
+
+## Growth Rate: How Kuwait's Population Fell in 2020 Despite More Births Than Deaths {.smaller}
+
+- **Growth rate** — the difference between births and deaths, plus the difference between **immigrants** (those who enter a country to live permanently) and **emigrants** (those who leave permanently), per 1,000 population
+- For the **world as a whole**, the growth rate is simply births minus deaths, since worldwide immigration and emigration must be equal
+
+::: {.question-box}
+In 2020, Kuwait registered about **52,000** births and **11,000** deaths. Yet the population at the end of the year was **smaller** than at the start. Use the formula: what happened?
+:::
+
+::: {.fragment}
+- **More people left than arrived.** The Public Authority for Civil Information recorded a fall of **2.2 percent**, the largest drop in almost **30 years** (NBK 2021)
+- The number of **citizens** kept rising, by about **2 percent**. The fall came from residents who **left** as the pandemic cut jobs
+- Births minus deaths was strongly **positive**; immigrants minus emigrants was more strongly **negative**
+:::
+
+::: {.fragment .question-box}
+Migration is one of the three factors that change a population. In a country where most residents came from abroad, which of the three matters most from year to year?
+:::
+
+<!-- Instructor enrichment: the puzzle. Births and deaths in 2020 (52,463 and 10,569): Central Statistical Bureau, as tabulated on Wikipedia, "Demographics of Kuwait"; check against the CSB bulletin. National Bank of Kuwait, Economic Update, "Population and Labor," 22 February 2021, using PACI data: population down 2.2 percent in 2020 to 4.67 million, "the biggest annual drop recorded in almost 30 years"; Kuwaitis +2.0 percent; non-Kuwaitis −4.0 percent. The CSB's estimates differ from PACI's, a reminder that two official sources can count the same population differently.
+Keep the discussion on the demographic mechanism. Do not ask students about their own families' residency, and do not evaluate residency policy.
+Cut: Figure 15-5 (growth rates in nine countries). To restore it, add ../../../assets/chapter_15_assets/figure_15_5.png in a 45% column. -->
+
+## Predict: Table 15-2, How Long Did It Take the World to Add Each Billion People? {.smaller}
+
+:::: {.columns}
+::: {.column width="45%"}
+- Before 1850, official censuses were rare, so researchers use **burial sites, baptismal and tax records**, and **oral history**
+- One estimate puts the world's population a million years ago at only **125,000**
+- On **October 30, 2011**, **Danica May Camacho** was born in Manila. The United Nations chose her to represent the **7 billionth** person on earth
+
+::: {.question-box}
+How many years did the world take to go from 1 billion people to 2 billion? From 6 billion to 7 billion?
+:::
+:::
+
+::: {.column width="55%"}
+::: {.fragment}
+| Population level | Time taken | Year reached |
+|---|---|---|
+| First billion | Human history before 1800 | 1804 |
+| Second billion | **123 years** | 1927 |
+| Third billion | 32 years | 1959 |
+| Fourth billion | 15 years | 1974 |
+| Fifth billion | 13 years | 1987 |
+| Sixth billion | 12 years | 1999 |
+| Seventh billion | **12 years** | 2011 |
+| Eighth billion | 15 years | 2026 |
+| Ninth billion | 16 years | 2042 |
+
+::: {.small}
+Table 15-2. Sources: Bureau of the Census 2013; Kunzig 2011:40.
+:::
+:::
+:::
+::::
+
+::: {.fragment .question-box}
+The gap between billions shrank from 123 years to 12, then began to lengthen. The next slide explains both halves of that pattern.
+:::
+
+<!-- Table 15-2 is typed from ../../../assets/chapter_15_assets/table_15_2_b.png. Ambiguity: the table projects the eighth billion for 2026; the United Nations marked 15 November 2022 as the day world population reached 8 billion. If the exam uses the table, 2026 is Schaefer's answer. -->
+
+## The Demographic Transition: Three Stages {.smaller}
+
+:::: {.columns}
+::: {.column width="55%"}
+- **Demographic transition** — changes in birthrates and death rates that occur during a nation's development, resulting in new patterns of vital statistics
+    1. **Pretransition:** high birthrates and death rates; little growth
+    2. **Transition:** death rates fall, mainly because fewer **infants die**, while fertility stays high: **rapid growth**
+    3. **Posttransition:** low birthrates and death rates; little growth
+- Europe went through it over about a century, from the late 1700s, as **food production, sanitation, nutrition, and public health** improved
+- The transition is a **generalization** from the history of industrial nations, not a law
+- About **two-thirds** of the world's nations have not yet passed fully through **stage 2**. Their populations will keep growing, because so many people are about to reach childbearing age
+:::
+
+::: {.column width="45%"}
+::: {.center}
+![](../../../assets/chapter_15_assets/figure_15_6_a.png){fig-alt="Figure 15-6, the demographic transition. Rates per 1,000 population over time. In stage I, pretransition, births stay near 45 and deaths fluctuate near 40. In stage II, transition, deaths fall steeply to about 16 while births stay near 45, a gap labelled the period of rapid population growth. In stage III, posttransition, births fall to about 20 and deaths level off near 15." style="max-height: 700px !important;"}
+:::
+:::
+::::
+
+<!-- Figure 15-6 is ../../../assets/chapter_15_assets/figure_15_6_a.png; ../../../assets/chapter_15_assets/figure_15_6_b.png is the caption: the graph shows the pattern in developing nations, many of which have yet to enter the last stage. -->
+
+## Puzzle: Kuwait's Demographic Transition, Infant Mortality and Fertility Since 1960 {.smaller}
+
+:::: {.columns}
+::: {.column width="45%"}
+- In developing nations after World War II, imported **antibiotics, immunization, and insecticides** compressed Europe's century-long fall in death rates into **two decades**
+- **Birthrates had little time to adjust.** Couples who once had eight or more children, expecting only two or three to survive, kept the family size that **tradition** taught them (Haub 2013)
+
+::: {.question-box}
+In **1960**, 117 of every 1,000 babies born in Kuwait died before their first birthday. By **1980**, 31 did. Predict how many children the average Kuwaiti woman had in 1965, and in 1980.
+:::
+:::
+
+::: {.column width="55%"}
+::: {.fragment}
+| Year | Infant deaths per 1,000 births | Children per Kuwaiti woman (TFR) |
+|---|---|---|
+| 1960 | 117 | — |
+| 1965 | 82 | **7.5** |
+| 1970 | 59 | **7.3** |
+| 1975 | 43 | **7.2** |
+| 1980 | 31 | **6.6** |
+| 2006 | 10 | **4.0** |
+| 2020 | 8 | **3.0** |
+
+::: {.small}
+Infant deaths: all residents (World Bank). Fertility: Kuwaiti citizens (Shah and Fargues 2019; Winckler 2023).
+:::
+:::
+
+::: {.fragment .question-box}
+Which stage describes Kuwaiti citizens today?
+:::
+:::
+::::
+
+<!-- VISUAL: two lines on one chart, 1960–2020: infant mortality falling from 117 to 31 within twenty years, and Kuwaiti women's TFR staying above 6.5 until 1980 before falling to 3.0. -->
+
+<!-- Instructor enrichment: the Kuwait table.
+Infant mortality: World Bank, series SP.DYN.IMRT.IN, via FRED: 1960, 117.0; 1965, 82.2; 1970, 58.9; 1975, 43.2; 1980, 30.5; 2006, 9.8; 2020, 7.6.
+Fertility: Nasra M. Shah and Philippe Fargues, Fertility Levels, Trends, and Differentials Among Kuwaiti Nationals, Gulf Labour Markets, Migration and Population Programme, 2019, Table 1.1: 1965, 7.5; 1970, 7.3; 1975, 7.2; 1980, 6.6; 2006, 4.0. The 1965–1980 values were read from a text extraction in which the table's columns are merged; check them against the printed table. 2020: Winckler, Middle East Policy 30, no. 4 (2023): 3.0 among nationals.
+The two columns describe different populations; do not compute anything across them.
+Answer: Kuwaiti citizens look like the transition stage moving toward posttransition: low death rates, fertility still above replacement but falling. As in Schaefer's account, death control arrived quickly; unlike most developing nations, Kuwait could pay for it, and Shah and Fargues link continued high fertility partly to a "subsidised economy of the family." -->
+
+## Population Pyramids and Built-In Momentum: Figure 15-7 and Kuwaiti Citizens {.smaller}
+
+:::: {.columns}
+::: {.column width="48%"}
+- **Population pyramid** — a special type of bar chart that shows the distribution of a population by **gender and age**
+- **Syria's** pyramid has a broad base of **children under 15**, whose childbearing years are still ahead. That is **built-in momentum**: the population will keep growing even if each family has fewer children
+- **Italy's** pyramid is narrowest at the base. **India's** age structure means a huge increase in the coming decades, even if its birthrate falls sharply. **Japan**, with very low fertility, now **encourages** growth
+
+::: {.question-box}
+Which pyramid would Kuwaiti citizens most resemble: Syria's, Italy's, or that of the United States?
+:::
+
+::: {.fragment}
+- In the 2021 census, about **1 in 3** Kuwaiti citizens was **under 15**, and fewer than **1 in 20** was **65 or older** (Central Statistical Bureau 2021)
+:::
+:::
+
+::: {.column width="52%"}
+::: {.center}
+![](../../../assets/chapter_15_assets/figure_15_7.png){fig-alt="Figure 15-7, population structure of Syria, Italy, and the United States, 2021, as three pyramids of males and females by five-year age group. Syria's pyramid is a true pyramid, widest among children under 15 and narrowing steadily with age; projected annual growth 5.3 percent, life expectancy 74. Italy's is narrow at the base and widest at ages 45 to 59; growth 0.1 percent, life expectancy 83. The United States' is nearly straight-sided from birth to about age 60; growth 0.7 percent, life expectancy 80." style="max-height: 800px !important;"}
+:::
+:::
+::::
+
+<!-- VISUAL: a population pyramid of Kuwaiti citizens by five-year age group and sex, from the 2021 census, Table 65. -->
+
+<!-- Instructor enrichment: the Kuwait question. Source: 2021 census, Table 65 (census.csb.gov.kw, st_id=85). Kuwaiti citizens: 1,487,580; aged 0–14: 494,472 (33.2 percent); aged 65 and over: 68,965 (4.6 percent). These figures cover citizens only; the pyramid for all residents has a large bulge of working-age men. Mention it only if students raise it, and keep it descriptive.
+The text's sentence about Afghanistan does not match the figure, which shows Syria; the slide follows the figure. Check before class: the United Nations estimated that India's population passed China's in April 2023, earlier than Schaefer's "around 2026." -->
+
+## Box 15-2: China's One-Child Policy and the Problems of Population Decline {.smaller}
+
+- In **1979**, China imposed a rule of **one child per family**, at times enforced with **sterilization**. In **2015** it moved to a **two-child** allowance. Today, in Shanghai, a family-planning official knocks on a childless couple's door to ask why they have **not** started a family
+- **The sex ratio:** many couples wanted their only child to be a son. By 2015, children aged 1 to 4 numbered about **116 boys for every 100 girls**, against a normal **105**. Almost one-fifth of young men may be unable to find brides
+- **Care for the elderly:** a generation of fewer births left more dependent elders for each working adult, and barely **one in four** elders receives a pension (Qi and Wang 2018; Zhang 2020)
+- **Zero population growth (ZPG)** — births plus immigrants equal deaths plus emigrants. Projections show **55 countries**, 30 of them in **Europe**, with **shrinking** populations by 2060 (United Nations 2019)
+
+::: {.board}
+Compare a country with rapid population growth (Afghanistan, India) and one with a shrinking population (Italy, Japan). What problems does each face: schools, jobs, housing, pensions, care for the elderly?
+:::
+
+<!-- Omitted per course content rules: the box's sentence that couples "chose to abort female fetuses or quietly allowed female infants to die of neglect." The slide says only that many couples wanted their one child to be a son. Not used: the box's question on whether a government may sterilize women. Check before class: China moved to a three-child policy in 2021.
+Schaefer on a stable population: roughly equal numbers in each age group, a pyramid shaped like a rectangle, a larger share of people over 75, a less volatile labor market, and fewer years of women's lives devoted to child rearing. Use these for the board discussion.
+Cut: the U.S. baby boom, the "demographic echo," and U.S. immigration projections. Full slides in the BACKUP file. -->
+
+# Migration {background-color="#1B2A4A"}
+
+::: {.takeaway}
+Along with births and deaths, migration is the third force that changes a population. People rarely move for one reason: some forces push them out of one place, and others pull them toward another.
+:::
+
+<!-- Summary point 12. -->
+
+## Push and Pull Factors: The Utub Migration from Najd to Kuwait {.smaller}
+
+- **Migration** — the relatively **permanent** movement of people to change their place of residence, usually over a **sizable distance**
+- The most important causes tend to be **economic**. Others include religious and racial bigotry, a disliked political regime, and the wish to **reunite a family**. These forces **push** people out of one place and **pull** them toward another
+
+::: {.question-box}
+Kuwait itself began with a migration. What pushed its founding families out of central Arabia, and what pulled them to the bay?
+:::
+
+::: {.fragment}
+- **Push:** a wave of **severe drought and famine** struck the Arabian Peninsula. A group of families known as the **Utub** left **Najd** (Amiri Diwan; Al-Nakib 2016)
+- **Along the way:** they spent years at **Al-Zubara** in Qatar, where they learned **seafaring**
+- **Pull:** around **1716**, they found a spacious **bay** with **fresh water** nearby and a small fort, or *kut*. "Kuwait" means the **small fort**. Within a century, the town was a thriving port of **pearling, shipbuilding, and trade** (Al-Nakib 2016)
+:::
+
+::: {.fragment .question-box}
+Was the Utub migration economic, environmental, or both?
+:::
+
+<!-- Instructor enrichment: the Utub case. Sources: Amiri Diwan, "Al-Sabah and Kuwait" (da.gov.kw): drought and famine; families including Al Sabah, Al Khalifah, and Al Jalahma left Najd; at Al-Zubara "for a period of no less than 50 years acquiring the maritime skills." Farah Al-Nakib, Kuwait Transformed (Stanford University Press, 2016), chapter 1: the Bani 'Utub migrated "to escape severe drought and famine"; around 1716 they "found a spacious bay with a nearby freshwater supply" and the Bani Khalid kut.
+Ambiguity: accounts differ on the century of the drought, the route, and the date, which is traditionally 1716; a 1709 traveler already mentions a coastal settlement called al-Kuwayt (Hindelang 2022). Present it as tradition supported by historians.
+Answer: both. Drought is an environmental push; the bay, water, and trade were economic pulls. The question previews environmental refugees later in the chapter. -->
+
+## Classify: Migration or Not? Name the Push and the Pull
+
+::: {.board}
+Use Schaefer's definition: a relatively permanent move, over a sizable distance, to change one's residence. Which cases count? For those that do, name the push and the pull.
+:::
+
+1. A family moves from Salmiya to a new house in Sabah Al-Ahmad City
+2. A student spends four years at a university in Britain, then comes home
+3. A nurse leaves her country for a hospital job abroad that pays three times her salary
+4. A family flees a war and settles in a neighboring country
+5. In the past, a Bedouin family moved its herds to wherever the rain had fallen
+6. A software engineer leaves a small town for a tech job in the capital
+
+<!-- Answers for discussion: 1 probably not, since Schaefer excludes moves "from one side of a city to another"; 2 not permanent; 3 international migration (push: low pay; pull: higher pay); 4 forced displacement, a refugee (next slide); 5 migration as a way of life in a traditional society; 6 internal migration in an industrial society (pull: employment). Instructor enrichment: the scenes. Keep the cases impersonal; do not ask students about their own families' migration or nationality. -->
+
+## International Migration, Refugees, and Internal Migration {.smaller}
+
+- **International migration** — changes of residence across national boundaries. In the past decade, refugees from **Syria, Iraq, Afghanistan, and Myanmar** arrived in Western Europe during unemployment and housing shortages, and **anti-foreign** sentiment rose in Germany, France, and the Netherlands
+
+::: {.question-box}
+By mid-2019, how many people worldwide had been forced from their homes by conflict and persecution?
+:::
+
+::: {.fragment}
+- **More than 70 million.** About half were **refugees** who fled their countries; the other half were **internally displaced**, uprooted within their own homelands (UNHCR 2020)
+:::
+
+- **Internal migration:** in traditional societies, moving is often a **way of life**, following fertile soil and game. In industrial societies, people move for **jobs** or a better **climate**
+- Residents are usually **free to move** within their country. Historically, **South Africa** restricted the movement of Blacks and other nonwhites under **apartheid**
+
+<!-- Not used: Schaefer's question about what would happen if migration patterns reversed and how one's hometown would change. In Kuwait it leads straight to nationality; use it only if you want that discussion, and keep it descriptive. -->
+
+# Sociological Perspectives on the Environment {background-color="#1B2A4A"}
+
+::: {.takeaway}
+People shape their environment, and their environment shapes their health. Environmental problems are easy to see; acceptable solutions are much harder. Sociologists ask who pays when economic growth damages the air, water, and land.
+:::
+
+<!-- Summary points 13–15. -->
+
+## Human Ecology: "Everything Is Connected to Everything Else" {.smaller}
+
+:::: {.columns}
+::: {.column width="66%"}
+- **Human ecology** — the study of the interrelationships between people and their environment. Environmentalist **Barry Commoner** (1971:39): "**Everything is connected to everything else**"
+- People who live in stressful, overcrowded places suffer more disease. In turn, population growth and economic development damage air, water, and land
+- Researchers have tied rising rates of **asthma, lead poisoning, and cancer** to human changes in the environment, and changes in **food and diet** to early **obesity and diabetes**
+- So every environmental decision involves **trade-offs**: how to meet human needs for food, clothing, and shelter while preserving the environment
+:::
+
+::: {.column width="34%"}
+::: {.center}
+![](../../../assets/chapter_15_assets/commoner_time_1970_cover.jpg){fig-alt="Time magazine cover, 2 February 1970: a painted portrait of Barry Commoner, his face split between a clean green landscape on one side and a polluted industrial scene on the other. Captions read Ecologist Barry Commoner, The Emerging Science of Survival, and Environment: Nixon's New Issue." style="max-height: 480px !important;"}
+:::
+
+::: {.small .center}
+*Time*, 2 February 1970. Cover art: Mati Klarwein.
+:::
+:::
+::::
+
+::: {.question-box}
+Trace one chain of connections in Kuwait, starting with air conditioning in July. Where does it lead?
+:::
+
+<!-- Image: Time magazine cover, 2 February 1970 (vol. 95, no. 5), from content.time.com/time/covers/0,16641,19700202,00.html. © Time; used for teaching. Commoner, a biologist, reappears in "Four Explanations of the Environmental Crisis." -->
+
+<!-- Instructor enrichment: the Kuwait question. One possible chain: air conditioning, electricity demand, fuel burned in power plants, emissions, air quality and health, and back to more time indoors. Present it as a prompt, not a documented finding. -->
+
+## Conflict View: The "Food-Hungry" Poor or the "Energy-Hungry" Rich? {.smaller}
+
+::: {.question-box}
+North America and Europe hold what share of the world's population? What share of its consumption?
+:::
+
+::: {.fragment}
+- **12 percent** of the population and **60 percent** of consumption
+:::
+
+- **World systems analysis** (Chapter 9): poorer nations, pressed by **debt**, exploit their forests, minerals, and fisheries for the **core** nations. In **Brazil**, more than **5.7 million acres** of forest are cleared each year
+- Conflict theorists call it **ethnocentric** to blame developing countries: through most of history, **developed** nations emitted most greenhouse gases
+- What residents of rich countries spend on **ocean cruises** each year could provide clean drinking water for everyone on earth. So the most serious threat to the environment comes from the **global consumer class** (Pellow and Brehm 2013)
+
+## Predict: How Much Carbon Dioxide Does Kuwait Emit per Person?
+
+::: {.question-box}
+In 2023, the world emitted about **4.7 tonnes** of carbon dioxide per person, and the United States about **14.3**. Guess Kuwait's figure.
+:::
+
+::: {.fragment}
+- **22.1 tonnes** per person: about **4.7 times** the world average and about one and a half times the U.S. figure
+- **Qatar** (32.8) and **Bahrain** (25.0) emit more per person; the **UAE** (21.1) and **Saudi Arabia** (18.4) are close (Global Carbon Budget 2026, via Our World in Data)
+:::
+
+<!-- VISUAL: horizontal bars, CO2 per person in 2023: Qatar 32.8, Bahrain 25.0, Kuwait 22.1, UAE 21.1, Saudi Arabia 18.4, United States 14.3, China 8.7, world 4.7. -->
+
+::: {.fragment .question-box}
+By the conflict theorists' argument, does Kuwait belong to the "energy-hungry" global consumer class? Which everyday routines here use the most energy?
+:::
+
+<!-- Instructor enrichment: the whole slide. Source: Our World in Data, "CO2 emissions per capita," data from the Global Carbon Budget (2026): 2023 values, Kuwait 22.09, Qatar 32.84, Bahrain 24.95, UAE 21.11, Saudi Arabia 18.43, United States 14.34, China 8.65, world 4.71 tonnes. These are territorial emissions: they include emissions from producing oil and goods for export and exclude emissions embodied in imports. Per-person figures divide by all residents. World Bank figures differ slightly (Kuwait 22.7 tonnes in 2023).
+Discussion prompts, not established by these data: air conditioning, car travel, desalinated water, and oil and gas production. Students may point out that much of the oil Kuwait produces is burned elsewhere; that is a good world-systems point. -->
+
+## Schnaiberg's Treadmill of Production and Ecological Modernization {.smaller}
+
+:::: {.columns}
+::: {.column width="50%"}
+### Treadmill of production
+
+- **Allan Schnaiberg** (1994) blames the **capitalist system** itself, not just affluent consumers
+- Capitalism needs ever-growing **profits**, so it must:
+    - create ever-growing **demand**
+    - buy **natural resources** as cheaply as possible
+    - make products **quickly and cheaply**, whatever the long-term damage
+- **Max Weber** predicted that industrialism would continue until "**the last ton of fossil fuel has burnt to ashes**"
+:::
+
+::: {.column width="50%"}
+### Ecological modernization
+
+- Critics say the conflict and human ecology views are **too rooted in the past**
+- **Ecological modernization** — aligning environmentally friendly practices with **economic self-interest** through constant adaptation (Gould and Lewis 2015)
+    - **Macro level:** feed **industrial waste** back into production
+    - **Micro level:** change individual **consumption**
+- Being green does not mean "going back to nature." Even modest changes help (Adua et al. 2016)
+:::
+::::
+
+::: {.question-box}
+Think of the phone upgraded every year. Who keeps the treadmill turning: consumers, companies, or the system? Engineers and business students: name a process in your field where the greener option is also the cheaper one.
+:::
+
+<!-- ## Ecological Modernization in Kuwait: 42 Million Tyres and the Shagaya Energy Park {.smaller} -->
+
+## Ecological Modernization in Kuwait {.smaller}
+
+:::: {.columns}
+::: {.column width="50%"}
+### Waste back into production
+
+::: {.question-box}
+For 17 years, old tyres were dumped in the desert at Al-Rheyya, near Jahra. How many had piled up by 2021?
+:::
+
+::: {.fragment}
+- About **42.65 million**. The dump lay about 7 km from homes, and its **fires** sent black smoke over them (Reuters 2021)
+- In 2021, they were moved to **Salmi**, where a plant shreds them into rubber granules and floor tiles. The cleared site was handed over for **housing** (Arab Times 2021)
+
+::: {.center}
+![](../../../assets/chapter_15_assets/tyre_graveyard_fire_2021.jpg){fig-alt="A bulldozer works beside a burning heap of old tyres in the Kuwaiti desert, under a towering column of black smoke." style="max-height: 230px !important;"}
+:::
+
+<!-- ::: {.small .center} -->
+<!-- Fire at the tyre graveyard, January 2021. Photo: SsoudQ8, CC BY-SA 4.0, via Wikimedia Commons. -->
+<!-- ::: -->
+:::
+:::
+
+::: {.column width="50%"}
+### Renewable energy
+
+- The **Shagaya Renewable Energy Park**, opened in **2019**, began with **70 megawatts** of solar and wind power. Kuwait aims to produce **15 percent** of its energy from renewables by **2030** (KISR)
+
+::: {.center}
+![](../../../assets/chapter_15_assets/shagaya_pv_wind.jpg){fig-alt="Rows of solar panels on flat yellow sand at the Shagaya Renewable Energy Park, with five wind turbines on the horizon." style="max-height: 270px !important;"}
+:::
+
+<!-- ::: {.small .center} -->
+<!-- Shagaya's photovoltaic plant and wind turbines. Photo: NCAR Research Applications Laboratory. -->
+<!-- ::: -->
+
+::: {.fragment}
+- Kuwait's peak electricity demand reached **16,810 megawatts** in June 2024. Shagaya's first phase equals about **0.4 percent** of that peak
+:::
+:::
+::::
+
+::: {.fragment .question-box}
+Is this ecological modernization? Or would Schnaiberg say the treadmill keeps turning, only with greener parts?
+:::
+
+<!-- Instructor enrichment: the whole slide.
+Tyres: Reuters, "Kuwait starts to recycle massive tyre graveyard," 7 September 2021 (more than 42 million tyres; "a mere 7 km (4 miles) from a residential suburb"; periodic large fires). Arab Times, "Nod for Kuwaitis to build houses on tire dump site; 42m tires shifted to Salmi," 30 August 2021 (Environment Public Authority: 42.65 million tyres, about 507,000 tons, moved by about 44,000 trucks; 17 years at the site; handed to the Public Authority for Housing Welfare).
+Shagaya: Kuwait Institute for Scientific Research project pages and shagaya.net: Phase 1 comprises a 50 MW concentrated solar plant, a 10 MW wind farm, and a 10 MW photovoltaic plant; grand opening February 2019; the 15 percent by 2030 target.
+Peak load: Arab Times, 21 June 2024: a record 16,810 MW. The 0.4 percent is my calculation (70 ÷ 16,810) and compares installed capacity with peak demand, so it is only rough.
+Images: commons.wikimedia.org/wiki/File:A_fire_in_tire_graveyard,_Kuwait_3.jpg (SsoudQ8, 12 January 2021, CC BY-SA 4.0); a companion photo of camels walking past the smoke is in ../../../assets/chapter_15_assets/tyre_graveyard_camels_2021.jpg (commons.wikimedia.org/wiki/File:Camels_in_a_tire_graveyard,_Kuwait.jpg, same photographer and license). Shagaya: NCAR Research Applications Laboratory, "Renewable Energy Forecasting for Kuwait," ral.ucar.edu/solutions/products/renewable-energy-forecasting-for-kuwait; © UCAR, used for teaching. -->
+
+## Environmental Justice: Schaefer's Case of Flint, Michigan {.smaller}
+
+- **Environmental justice** — a legal strategy based on claims that the poor and minorities are subjected disproportionately to environmental hazards
+- **Flint**, a struggling U.S. city whose residents are mostly minorities and mostly poor, switched to cheaper **river water** in **2014** to save money. The water made old pipes **leach lead**, risking permanent harm to young children's **brain development**. At about the same time, the state gave a **tax break** to a company bottling pure spring water for sale (Michigan Civil Rights Commission 2017)
+- The pattern is wider: **poor people** are more likely to live near **expressways, incinerators, and toxic sites** (Pais et al. 2014)
+<!-- - The movement has gone **global**: the growth of industrial nations has raised temperatures that damage crops, health, and work in poorer nations (Diffenbaugh and Burke 2019) -->
+
+<!-- ::: {.question-box} -->
+<!-- Set aside the U.S. setting. Which part of Flint's story could happen in any city: a government saving money, a hazard landing on those with the least power, or a company profiting from the same resource? -->
+<!-- ::: -->
+
+<!-- Shortened to reduce U.S. race detail. Cut from the slide: Flint's population figures ("two-thirds Black and Hispanic"), the state takeover of the city government, and the national study finding a racial gap in drinking-water quality after controlling for income. Restore them if the exam uses them. -->
+
+## Umm Al-Hayman: Who Decides Whether a Neighborhood Is Polluted? {.smaller}
+
+- **Ali Sabah Al-Salem**, still called **Umm Al-Hayman**, lies south of the Shuaiba industrial area, near refineries, factories, and the Burgan oil field
+- **Residents** have complained for years of **fumes** at night and of breathing and skin problems (The National 2010; Arab Times 2022)
+- **An official study:** in 2014, the Environment Public Authority said a Kuwait Institute for Scientific Research study found **no alarming pollution** (KUNA 2014)
+- **The courts:** in 2022, *Arab Times*, citing *Al-Qabas*, reported that the **Court of Cassation** had found the area unsuitable for housing because of pollution (Arab Times 2022)
+- **The monitors:** nitrogen dioxide readings were above the national standard from 2013 to 2017 and within it afterward. In 2024, the authority blamed spikes in fine particles mainly on **desert dust** (Environment Public Authority 2024)
+
+<!-- ::: {.question-box} -->
+<!-- Schaefer defines environmental justice by race. Which parts of the argument still apply here: who lives near the hazard, who can move away, or whose evidence gets heard? Who are the claims makers? -->
+<!-- ::: -->
+
+<!-- Instructor enrichment: the whole slide. Present every side; the deck takes none.
+Sources: James Calderwood, "The wind blows, the coughing starts," The National, 10 February 2010. KUNA, "No alarming pollution in Umm Al-Haiman—official," 19 June 2014. Arab Times, "'Umm Al-Haiman' residents seek damages, new homes," 20 July 2022, citing Al-Qabas (the Court of Cassation ruling; EPA readings of nitrogen dioxide, 0.053 in 2017 against a national standard of 0.030, within range afterward). Environment Public Authority, response of 11 June 2024 (epa.gov.kw, news archive item 3503).
+Ambiguity: the ruling is reported as Arab Times described it; the ruling itself was not checked. Studies disagree; do not present any health effect as established. Do not identify residents by tribe or family. If a student lives in the area, let him or her decide whether to speak. -->
+
+## Environmental Refugees: Displaced by Disasters and Climate Change {.smaller}
+
+::: {.question-box}
+Between 2008 and 2017, how many people a year were displaced by weather-related events such as floods and storms?
+:::
+
+::: {.fragment}
+- More than **21 million** a year: **41 people every minute**
+- Three years after the sea swallowed his home on the Bangladeshi coast, farmer **Ajmad Miyah** still had no land: "My house will always be temporary now, like me on this Earth."
+:::
+
+::: {.fragment}
+- **Environmental refugees** — people forced to leave their communities because of **natural disasters** or the effects of **climate change and global warming**
+- Most are **poor**, and most move to **developing countries** unprepared to receive them. The Red Cross estimates that more people flee natural disasters than flee war
+- Earlier environmental refugees mostly stayed within their own countries. Increasingly, they must **cross international borders** (Environmental Justice Foundation 2017; UNHCR 2020)
+:::
+
+<!-- Cut from Box 15-3: the Dust Bowl and Hurricane Katrina examples, the 2018 disasters in Afghanistan, Samoa, and the Philippines, and the five-to-one comparison of disaster and conflict displacement. -->
+
+<!-- ## Classify: Human Ecology, Conflict, Ecological Modernization, or Environmental Justice? -->
+
+<!-- ::: {.board} -->
+<!-- Which view of the environment does each statement express? -->
+<!-- ::: -->
+
+<!-- 1. "A factory captures its waste heat and sells it back as electricity." -->
+<!-- 2. "Shoppers in rich countries drive the clearing of forests in poor ones." -->
+<!-- 3. "Dust, heat, traffic, and health are all part of one connected system." -->
+<!-- 4. "The poorest neighborhoods sit closest to the highway and the incinerator." -->
+<!-- 5. "Companies must sell more every year, whatever it costs the planet." -->
+<!-- 6. "A city switched to cheaper water, and its children were poisoned by lead." -->
+
+<!-- Answers: 1 ecological modernization; 2 conflict (world systems); 3 human ecology; 4 environmental justice; 5 conflict (Schnaiberg's treadmill); 6 environmental justice (Flint). Instructor enrichment: the statements. -->
+
+# Environmental Issues {background-color="#1B2A4A"}
+
+::: {.takeaway}
+Air pollution, water pollution, and global warming are connected. Some water pollution starts as air pollution, and both are thought to contribute to global warming.
+:::
+
+<!-- Summary point 16. -->
+
+## Air Pollution: 4.2 Million Early Deaths a Year, and Kuwait's Dust {.smaller}
+
+:::: {.columns}
+::: {.column width="48%"}
+::: {.question-box}
+How many premature deaths does air pollution cause worldwide each year? What share occur in developing countries?
+:::
+
+::: {.fragment}
+- **4.2 million**, and about **91 percent** in developing countries, mostly from tiny particles that cause heart and lung disease (World Health Organization 2018)
+- The main sources are **cars**, then **power plants** and heavy industry. In many places, people have come to accept smog as **normal**
+:::
+
+::: {.fragment .question-box}
+The WHO guideline for fine particles (PM2.5) is **5** micrograms per cubic meter. Kuwait's average was **29.7** in 2021 and **55.8** in 2022. What could nearly double a country's air pollution in one year?
+:::
+:::
+
+::: {.column width="52%"}
+::: {.fragment}
+| Year | Kuwait PM2.5 (µg/m³) |
+|---|---|
+| 2018 | 56.0 |
+| 2019 | 38.3 |
+| 2020 | 34.0 |
+| 2021 | 29.7 |
+| 2022 | 55.8 |
+| 2023 | 39.9 |
+| 2024 | 30.2 |
+| 2025 | 45.7 |
+
+::: {.small}
+IQAir, World Air Quality Reports 2024 and 2025.
+:::
+
+- Kuwait's **Environment Public Authority** links the spikes to **desert dust** carried by strong winds, and it has disputed **commercial rankings** (Environment Public Authority 2024; Arab Times 2024)
+:::
+:::
+::::
+
+::: {.fragment .question-box}
+Who should define "polluted air": the WHO, IQAir, or Kuwait's EPA? 
+:::
+
+<!-- VISUAL: bars of Kuwait's annual PM2.5, 2018–2025, against a line at the WHO guideline of 5. -->
+
+<!-- Instructor enrichment: the Kuwait column. Sources: IQAir, "World's most polluted countries and regions," 2025 World Air Quality Report table: Kuwait 7th in 2025 with 45.7; 2024, 30.2 (22nd of 138); 2023, 39.9; 2022, 55.8; 2021, 29.7; 2020, 34.0; 2019, 38.3; 2018, 56.0. Values are population-weighted averages from regulatory monitors and low-cost sensors. Environment Public Authority, statement of 11 June 2024 (epa.gov.kw, news archive item 3503): PM2.5 rises with winds above 32 km/h and regional dust storms; gaseous pollutants below national standards. Arab Times, March 2024: the authority urged the public to rely on national standards "as opposed to commercial websites' classifications."
+Answer: dust storms vary from year to year, so a dusty year raises the average sharply. Dust is natural, but it still harms health, and the WHO guideline does not distinguish its source.
+Cut: Schaefer's U.S. air-quality paragraph (more than 150 million Americans in counties with unhealthy pollution; 12th best of 98 nations). -->
+
+## Dust in Salmiya: The Same Street at 4 p.m. on Two Days in June 2025 {.smaller}
+
+:::: {.columns}
+::: {.column width="50%"}
+::: {.center}
+![](../../../assets/chapter_15_assets/salmiya_dust_storm_2025.jpg){fig-alt="View from a high window over a Salmiya intersection during a dust storm: the sky is beige, distant buildings fade into haze, and the street is in flat, dim light." style="max-height: 590px !important;"}
+:::
+
+::: {.small .center}
+18 June 2025, during a dust storm
+:::
+:::
+
+::: {.column width="50%"}
+::: {.center}
+![](../../../assets/chapter_15_assets/salmiya_no_dust_2025.jpg){fig-alt="The same view over the Salmiya intersection the next day: clear blue sky, sharp shadows, and distant towers plainly visible." style="max-height: 590px !important;"}
+:::
+
+::: {.small .center}
+19 June 2025, a clear afternoon
+:::
+:::
+::::
+
+::: {.small .center}
+Old Souq area, Salmiya. Photos: Zos4711, CC BY-SA 4.0, via Wikimedia Commons.
+:::
+
+::: {.question-box}
+The dust in the left photo is natural. Does that make the air any less harmful to breathe?
+:::
+
+<!-- Instructor enrichment: the whole slide. Images: commons.wikimedia.org/wiki/File:Dust_storm_at_4_pm_in_Old_Souq,_Salmiya.jpg (18 June 2025) and commons.wikimedia.org/wiki/File:No_dust_storm_4_pm_Old_Souq,_Salmiya.jpg (19 June 2025), both by Zos4711, CC BY-SA 4.0. The dates are the photographer's.
+Answer: no; fine particles harm the lungs and heart whatever their source, which is why the WHO guideline does not distinguish dust from exhaust (see the previous slide's notes).
+Alternative image, not inserted: ../../../assets/chapter_15_assets/dust_storm_modis_2022.jpg, a NASA MODIS satellite view of the 16 May 2022 dust storm sweeping across Iraq toward Kuwait (commons.wikimedia.org/wiki/File:Massive_Middle_East_Dust_Storm_(MODIS_2022-05-17).jpg; public domain). 2022 is the year Kuwait's PM2.5 average jumped to 55.8. -->
+
+## Water Pollution: Kuwait's 1991 Oil Spill and Oil Fires {.smaller}
+
+:::: {.columns}
+::: {.column width="52%"}
+- Water pollution comes from **dumping** by industry and local governments, from shipping, and from **oil spills**. About **80 percent** comes from the **land**, as **runoff** from cars, septic tanks, and farms. Some starts as **air pollution** that settles into the sea (NOAA 2018)
+- Schaefer's example: in **1989**, the tanker ***Exxon Valdez*** spilled more than **11 million gallons** (about 260,000 barrels) of crude oil in Alaska, fouling **1,285 miles** of shoreline
+
+::: {.question-box}
+In January 1991, Iraqi forces opened the valves at Kuwait's **Sea Island** terminal and released oil into the Gulf. How large was that spill compared with the *Exxon Valdez*?
+:::
+
+::: {.fragment}
+- An estimated **4 to 8 million barrels**: roughly **15 to 30 times** larger, "the largest oil spill in history" (IAEA 1993; Roberts 1992)
+:::
+:::
+
+::: {.column width="48%"}
+::: {.fragment}
+### The oil fires
+
+- At liberation, about **610** wells were burning. The last was capped on **6 November 1991**
+- The damaged wells released an estimated **4 to 6 million barrels of oil a day**
+
+::: {.center}
+![](../../../assets/chapter_15_assets/kuwait_oil_fires_from_space_1991.jpg){fig-alt="Photograph from the Space Shuttle Atlantis, April 1991: Kuwait Bay and the northern Gulf in blue-green, with long black plumes of smoke from the burning oil fields streaming across the tan desert south and west of Kuwait City." style="max-height: 330px !important;"}
+:::
+
+::: {.small .center}
+Smoke from the oil fires seen from the Space Shuttle *Atlantis*, 7 April 1991. Photo: NASA (STS-37), public domain.
+:::
+:::
+:::
+::::
+
+::: {.fragment .question-box}
+Use human ecology: trace the connections from the spill and the fires to the sea, the air, the desert, and people's health. Which effects could people see at once, and which took years to measure?
+:::
+
+<!-- Instructor enrichment: the 1991 spill and fires.
+Spill: Fowler, "Pollution in the Gulf: Monitoring the Marine Environment," IAEA Bulletin (about 1993; check the issue and the author's initials): "an estimated four to eight million barrels of crude oil were directly released into the Persian Gulf from the Sea Island terminal in Kuwait. Such amounts clearly made it the largest oil spill in history." Adam Roberts, "Environmental Destruction in the 1991 Gulf War," International Review of the Red Cross (1992): the Exxon Valdez spill was "around 250,000 barrels." The 15-to-30-times range is my calculation from the IAEA's 4–8 million barrels and Schaefer's 11 million gallons (about 260,000 barrels).
+Fires: Statement by Press Secretary Fitzwater, 6 November 1991 (George H. W. Bush Presidential Library): 752 wells damaged and 610 burning. U.S. Department of Defense, GulfLINK, Environmental Exposure Report: Oil Well Fires: estimates of wells set afire range from 605 to 732; last well capped 6 November 1991; 4–6 million barrels of crude oil released a day.
+Many students' families lived through the occupation. Let students share only if they choose. No humour.
+Image: NASA photograph STS037-152-91, via commons.wikimedia.org/wiki/File:KuwaitiOilFires-STS037-152-91-(2).jpg (public domain). Kuwait Bay, Bubiyan Island, and Kuwait City are visible; students can find the plumes before the fragment's numbers appear.
+Alternative image, not inserted: ../../../assets/chapter_15_assets/kuwait_oil_lake_bird_2008.jpg, the remains of a bird encased in the dried crust of one of the oil lakes the fires left in Kuwait's desert, photographed in 2008 (Aljawad, commons.wikimedia.org/wiki/File:Mummified_Bird.jpg, CC BY-SA 3.0). It suits the "which effects took years to measure" question. Not used: the widely reproduced photo of an oil-covered cormorant; it was taken near Khafji, and its link to the Sea Island spill has been disputed since 1991.
+Cut: the Kuwait Bay fish kill of 2001 and the Mishref sewage discharge of 2009 (both in the BACKUP file, with sources). -->
+
+## Climate Change, Global Warming, and Asia's Hottest Recorded Temperature {.smaller}
+
+:::: {.columns}
+::: {.column width="52%"}
+- **Climate change** — an observable alteration of the global atmosphere that affects natural weather patterns over several decades or longer
+- **Global warming** — the significant rise in the earth's surface temperatures that occurs when industrial gases like **carbon dioxide** turn the atmosphere into a virtual **greenhouse**
+- **Greenhouse gases** also include **methane, nitrous oxide, and ozone**. Even **one degree** of warming raises the risk of wildfires, shrinking lakes, expanding **deserts**, and violent storms
+- Schaefer's example: of 19 past Winter Olympic host cities, as few as **6** may be cold enough to host in 2100 (Fox 2014)
+:::
+
+::: {.column width="48%"}
+::: {.question-box}
+Where and when was the highest temperature ever recorded in Asia?
+:::
+
+::: {.fragment}
+- **53.9 °C** at **Mitribah, Kuwait**, on **21 July 2016**, verified by the World Meteorological Organization in 2019 (WMO 2019)
+- **June 2024:** as temperatures neared **50 °C**, demand hit a record, and the government scheduled **power cuts** of one to two hours in dozens of areas (Arab Times 2024)
+:::
+:::
+::::
+
+::: {.fragment .question-box}
+What is Kuwait's version of "the end of snow"? Think of outdoor work, sport, electricity, and water.
+:::
+
+<!-- Instructor enrichment: the Kuwait column. Sources: World Meteorological Organization, "WMO verifies 3rd and 4th hottest temperature recorded on Earth," 18 June 2019: Mitribah, 53.9 °C, the highest temperature recorded for Asia. Arab Times, "Kuwait adopts scheduled power cuts," 21–22 June 2024 (record load of 16,810 MW; cuts of one to two hours between 11 a.m. and 5 p.m.); The National, 21 June 2024 (forecast highs of 47–50 °C).
+Ambiguity: Schaefer writes that greenhouse emissions are "highest" in Germany, Russia, and Japan, while emissions in China and India have greatly increased. By total emissions, China and the United States are the largest emitters; per person, the Gulf states are among the highest. If an exam item uses Schaefer's sentence, tell students it exists.
+Answer to the last question: the elderly, the sick, young children, outdoor workers, and anyone who cannot reach an air-conditioned place. Keep it general. -->
+
+## Why Climate Policy Stalls: The Paris Agreement and World Systems {.smaller}
+
+- Climate change stays **low** on policymakers' lists. The problem seems **abstract**, and each country's action seems pointless unless **other nations** act too
+- The **2015 Paris Agreement** commits **196 nations** to keep warming within **2 °C** of preindustrial levels, but each nation **sets its own targets**. Some, such as **Canada and Norway**, cut emissions at home while **selling more fossil fuels abroad**
+- **World systems view:** the **core** nations emitted most of the gases in the past; now manufacturing has moved to the **semiperiphery and periphery**, and its emissions have moved with it. Schaefer: "We want our **hamburgers**, but we decry the destruction of the **rain forests** to create grazing land for cattle"
+- **Kuwait** ratified the agreement in **2018** and announced a goal of **net zero** emissions by **2060** (United Nations Treaty Collection; Argus 2022)
+
+::: {.question-box}
+Why is it harder to act on climate change than on an immediate threat such as a pandemic?
+:::
+
+<!-- Instructor enrichment: the Kuwait bullet. Sources: United Nations Treaty Collection, Paris Agreement status (Kuwait: signature 22 April 2016, ratification 23 April 2018); Argus Media, "Cop 27: Kuwait pledges net zero emissions by 2060," 8 November 2022 (2050 for the oil and gas sector).
+Cut: Schaefer's sentence on President Trump's withdrawal from the agreement. Check before class if students raise it: the United States rejoined in 2021 and announced a second withdrawal in January 2025. -->
+
+## Four Explanations of the Environmental Crisis {.smaller}
+
+| Explanation | Who | The central cause |
+|---|---|---|
+| **Population growth** | Paul and Anne **Ehrlich** | The pressure of world population growth; population control is essential |
+| **Technology** | Barry **Commoner**, a biologist | Destructive technologies: **plastics, detergents, synthetic fibers, pesticides, herbicides, and chemical fertilizers** |
+| **World systems** | **Conflict** theorists | The core nations' exploitation of the periphery |
+| **Individual choices** | **Interactionists** | Informed people reducing their **carbon footprint**, their daily or lifetime production of greenhouse gases, through what they buy |
+
+<!-- ::: {.question-box} -->
+<!-- Which explanation would each person favor: a demographer, a chemical engineer, a development economist, and an influencer who posts about sustainable shopping? -->
+<!-- ::: -->
+
+<!-- Sources in the text: Carbon Trust 2015; Commoner 1990, 2007; Ehrlich and Ellison 2002. -->
+
+# Social Policy and the Environment: Environmentalism {background-color="#1B2A4A"}
+
+::: {.takeaway}
+Environmentalism grew from scattered conservation groups into what Manuel Castells calls "the most comprehensive, influential movement of our time." Sociologists ask who joins it, who leads it, and whose concerns it leaves out.
+:::
+
+<!-- Summary point 17. -->
+
+## Why Environmentalism Grew, and Two Kuwaiti Environmental Groups {.smaller}
+
+:::: {.columns}
+::: {.column width="52%"}
+- Sociologist **Manuel Castells** (2010a:72) calls environmentalism "**the most comprehensive, influential movement of our time**"
+- Three trends mobilized it (Dunlap and Mertig 1991):
+    1. the **activist** youth culture of the 1960s and early 1970s
+    2. the spread of **scientific knowledge** about oil spills and air pollution
+    3. the growing popularity of **outdoor recreation**
+- Today environmentalists hold two beliefs: the environment needs **protection**, and **government** must act strongly
+:::
+
+::: {.column width="48%"}
+### In Kuwait
+
+- The **Kuwait Environment Protection Society (KEPS)**, founded in **1974** after the 1972 UN conference on the environment in Stockholm, calls itself Kuwait's **first** environmental NGO (Kuwait Government Online; KEPS)
+- The volunteer **Kuwait Dive Team** removes abandoned **fishing nets** and **sunken boats** from reefs. In 2024–2025 it removed **120 tons** of nets and debris (KUNA 2025)
+
+::: {.center}
+![](../../../assets/chapter_15_assets/kuwait_dive_team_nets_2026b.jpg){fig-alt="Kuwait Dive Team divers in the water push a large mass of tangled, algae-covered fishing nets up the side of a boat while three volunteers on deck haul it aboard." style="max-height: 360px !important;"}
+:::
+
+::: {.small .center}
+Lifting "ghost nets" from the Arifjan reefs, September 2026. Photo: KUNA, via *Kuwait Times*.
+:::
+:::
+::::
+
+<!-- ::: {.question-box} -->
+<!-- Which of Schaefer's three trends best explains KEPS in 1974? Which explains the Dive Team? -->
+<!-- ::: -->
+
+<!-- Instructor enrichment: the Kuwait column. Sources: Kuwait Government Online, "Environment in Kuwait": KEPS "was founded on March 31, 1974. The start was upon the First UN Conference on the Human Environment (Stockholm, Sweden 1972)." KEPS website (keps.org.kw): "Kuwait's first environmental non-governmental organization." KUNA, "UN West Asia office praises Kuwait Dive Team's environmental footprint," 8 May 2025: 130 missions in 2024–2025; 120 tons of abandoned nets and waste; 12 sunken vessels.
+Answer: KEPS fits the spread of scientific knowledge and international concern after Stockholm; the Dive Team fits outdoor recreation (diving) turned into conservation.
+Image: Kuwait Times, "Kuwait Dive Team removes quarter-ton of 'ghost nets,'" 26 September 2026 (kuwaittimes.com/article/50463), KUNA photos; © KUNA, used for teaching. The article reports about a quarter-ton of nets lifted from 12 metres at Arifjan. A second photo from the same article, a diver freeing a blue swimming crab from a net, is in ../../../assets/chapter_15_assets/kuwait_dive_team_nets_2026.jpg.
+Cut: Earth Day 2020 and the pandemic pause; Schaefer's line about porpoises in Venice's canals was based on viral reports widely shown to be false. -->
+
+## Szasz's *Shopping Our Way to Safety*  
+
+:::: {.columns}
+::: {.column width="62%"}
+- Sociologist **Andrew Szasz** (2007), ***Shopping Our Way to Safety***: affluent households protect themselves with **bottled water**, **air and water filters**, and **organic food**. These private purchases **weaken collective action**
+
+<!-- ::: {.small} -->
+<!-- Andrew Szasz, the sociologist, is not Thomas Szasz, the psychiatrist who wrote *The Myth of Mental Illness*. -->
+<!-- ::: -->
+
+::: {.question-box}
+Home air purifiers, bottled water, masks on dusty days: do households shop their way to safety? What collective action might those purchases replace?
+:::
+:::
+
+::: {.column width="38%"}
+::: {.center}
+![](../../../assets/chapter_15_assets/shopping_our_way_to_safety_cover.jpg){fig-alt="Book cover of Shopping Our Way to Safety by Andrew Szasz: a man hides inside a large white shopping bag, only the top of his head showing, against a green background. Subtitle: How We Changed from Protecting the Environment to Protecting Ourselves." style="max-height: 600px !important;"}
+:::
+
+::: {.small .center}
+University of Minnesota Press, 2007.
+:::
+:::
+::::
+
+<!-- Image: cover of Andrew Szasz, Shopping Our Way to Safety: How We Changed from Protecting the Environment to Protecting Ourselves (University of Minnesota Press, 2007), from Open Library (openlibrary.org/works/OL3937934W); © University of Minnesota Press, used for teaching. The subtitle states the argument; students can read it off the cover.
+Alternative image, not inserted: ../../../assets/chapter_15_assets/myth_of_mental_illness_cover.jpg (Thomas Szasz, The Myth of Mental Illness, revised edition; Open Library, openlibrary.org/works/OL277003W). If the two Szaszes confuse students, show both covers side by side. -->
+
+## Economy Versus Environment: Figure 15-8 {.smaller}
+
+:::: {.columns}
+::: {.column width="42%"}
+::: {.question-box}
+Since 1985, U.S. surveys have asked: should **protecting the environment** come first, even at the cost of economic growth, or should **economic growth** come first? Did the economy ever win?
+:::
+
+::: {.fragment}
+- **Once.** Around **2011**, in the years after the Great Recession, the economy won, **54 percent to 36**. By **2019**, the environment led again, **65 to 30**
+- Many people recognize a **trade-off** between growth and preserving the environment
+:::
+
+::: {.fragment}
+- After the 2015 Paris Agreement, **Greenpeace** applauded the steps forward. **Friends of the Earth** criticized governments for not doing more and urged followers to **work locally** (Bond 2015)
+:::
+:::
+
+::: {.column width="58%"}
+::: {.center}
+![](../../../assets/chapter_15_assets/figure_15_8.png){fig-alt="Figure 15-8, the environment versus economic growth, U.S. survey responses from 1985 to 2019 in percent. The share giving priority to the environment starts at 61 in 1985, rises to 71 around 1991 and 70 around 2000, falls to 47 in 2003, recovers to 55 around 2007, drops to 36 around 2011, and climbs to 50, 56, and 65 by 2019. The share giving priority to economic growth starts at 28, falls to 20 around 1991, rises to 42 in 2003 and 54 around 2011, then falls to 41, 37, and 30 by 2019. The lines cross only around 2009 to 2011." style="max-height: 640px !important;"}
+:::
+:::
+::::
+
+<!-- ::: {.fragment .question-box} -->
+<!-- Kuwait has pledged net zero emissions by 2060. If you led a Kuwaiti environmental group, would you applaud the pledge, like Greenpeace, or push for more and act locally, like Friends of the Earth? -->
+<!-- ::: -->
+
+<!-- The values and years are read from the figure's data labels and approximate x-axis positions; check them against the printed figure.
+Cut: the decline in U.S. first-year students' interest in the environment (45.9 percent in 1972 to 35.8 percent in 2018) and the 30-nation comparison of 15-year-olds' environmental knowledge. Also cut as a separate slide: Take the Issue with You; its questions appear in the conclusion. -->
+
+## Greta Thunberg's School Strike Explained with the Chapter's Concepts {.smaller}
+
+::: {.board}
+Return to the student outside Sweden's Parliament. Use the chapter's concepts to explain her protest and the response to it.
+:::
+
+- **Human ecology:** her demand rests on Commoner's principle that everything is connected: fossil fuels, the climate, and human health
+- **Conflict and world systems:** the core nations, historically the largest emitters, now ask developing nations to cut emissions. Conflict theorists point to the **global consumer class** and Schnaiberg's **treadmill of production**
+- **Population:** neo-Malthusians such as the Ehrlichs would blame population growth; Commoner would blame destructive technology
+- **Health:** air pollution causes **4.2 million** early deaths a year, and weather disasters displace more than **21 million** people a year
+- **Environmentalism:** she reached young people worldwide, yet Szasz warns that households may **shop their way to safety** instead of acting together
+
+::: {.question-box}
+Choose one environmental problem where you live: dust, heat, traffic, waste, or the sea. What would you do about it locally, and which perspective supports your plan?
+:::
+
+<!-- Instructor enrichment: the local problems. Engineering students can propose the technical fix, business students can cost it, medical students can name the health effects, and computer science students can design the measurement. -->
+
+## Before You Leave {.smaller}
+
+- **Health** is socially constructed by **claims makers**. Parsons's **sick role**: exemptions, obligations, and the physician as **gatekeeper** (Kuwait's e-sick leave). Conflict: Freidson's **medicalization of society** and the **infant mortality rate**. Interactionists: Becker and the doctor's **dominance**. Labeling: the power to call someone sick
+- **Social epidemiology:** **morbidity** and **mortality rates** differ by **social class** (and the gap is cumulative), race and ethnicity, **gender** (more illness, longer lives), and **age**. Most differences are environmental, a few genetic. **Comorbidity**
+- **Complementary**, **alternative**, and **holistic** medicine (Kuwait's Islamic Medicine Center)
+- **Mental disorder** and **mental illness**; **stigma** (Goffman); the **medical model** and the **DSM** versus **labeling theory** (Thomas Szasz)
+- **Population:** **demography**, **fertility**, **mortality**, **census**, **vital statistics**. **Malthus**, **Marx**, and the **neo-Malthusians**. **Birthrate**, **total fertility rate**, **death rate**, **life expectancy**, **growth rate**. The **demographic transition**, **population pyramids**, **zero population growth**
+- **Migration:** push and pull factors (the Utub); international and internal migration; refugees
+- **Environment:** **human ecology**; the conflict view and the global consumer class; Schnaiberg's **treadmill of production**; **ecological modernization**; **environmental justice** (Flint, Umm Al-Hayman); **environmental refugees**; **climate change**, **global warming**, **greenhouse gases**, the **carbon footprint**
+- **Environmentalism** (Castells, KEPS) and Andrew Szasz's *Shopping Our Way to Safety*
+
