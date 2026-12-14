@@ -1,0 +1,1200 @@
+---
+title: "Final Exam Review"
+subtitle: "Dr. Fatima Alqabandi · Kuwait University"
+author: "Chapters 8, 9, 12, 14, and 15 · Based on Richard T. Schaefer, *Sociology: A Brief Introduction*, 14th ed."
+output-file: final-review.html
+format:
+  revealjs:
+    theme: [default, ku_sociology_style.scss]
+    embed-resources: true
+    slide-number: true
+    center-title-slide: true
+    transition: fade
+    controls: false
+    progress: true
+    width: 1500
+    height: 1100
+    title-slide-attributes:
+      data-background-color: "#1B2A4A"
+---
+
+## What the Final Covers
+
+**The exam will be held in the College of Arts Building SOUTH, Room 3120, from 3:00 pm to 5:00 pm.**
+
+- **40 questions**, 1 point each: **8 from each chapter**, Chapters 8, 9, 12, 14, and 15
+- Multiple choice and true/false. Choose the **one best answer**
+- **5 bonus questions** connect ideas that appear in more than one chapter, including Chapters 5 and 7 from before the midterm. A wrong or blank bonus answer costs nothing
+- Most questions describe a short situation, often set in Kuwait, and ask which concept, theorist, or perspective it shows
+
+::: {.takeaway}
+Everything in this review appears on the exam. Learn each definition, then practise spotting it in an everyday case.
+:::
+
+## How to Answer a Scenario Question
+
+1. **Find the clue words.** "Later in his own career" points to a change within one working life. "Instead of" points to alternative medicine. "Written rules" points to rational-legal authority
+2. **Name the concept before you read the options.** Then look for it
+3. **Rule out options that belong to another chapter or another perspective**
+4. **Read true/false statements word by word.** A statement can sound familiar and still pin an idea on the wrong perspective
+
+::: {.question-box}
+Try it: "Functionalists see stratification as a source of tension and instability." True or false?
+:::
+
+::: {.fragment}
+**False.** That is the conflict view. Functionalists see stratification as a source of stability.
+:::
+
+## Concepts to Review in Each Chapter {.smaller}
+
+| Chapter | Review |
+|---|---|
+| **8** Stratification and Social Mobility | Income and wealth · slavery, castes, estates, and social classes · Marx's false consciousness and class consciousness · Weber's class, status, and power · prestige and esteem · conspicuous consumption · the functionalist view · absolute and relative poverty · intergenerational, intragenerational, and horizontal mobility |
+| **9** Global Inequality | Colonialism and neocolonialism · core, semiperiphery, and periphery · multinational corporations, seen by functionalists and by conflict theorists · globalization · modernization and its ethnocentric bias |
+| **12** The Family | Nuclear, extended, and accordion families · monogamy, serial monogamy, polygyny, and polyandry · bilateral, patrilineal, and matrilineal descent · familism · the second shift · endogamy, exogamy, and homogamy · later marriage · the "one in two" divorce figure |
+| **14** Government and the Economy | Capitalism, socialism, and communism · the informal economy · force, influence, and authority · traditional, rational-legal, and charismatic authority · monarchy, oligarchy, totalitarianism, and representative democracy · elite and pluralist models · deindustrialization, downsizing, offshoring, and the sharing economy |
+| **15** Health, Population, and the Environment | The sick role · medicalization · interactionist and labeling views · complementary, alternative, and holistic medicine · fertility, mortality, and migration · the demographic transition · the treadmill of production and other views of the environment |
+
+# Chapter 8: Stratification and Social Mobility {background-color="#1B2A4A"}
+
+::: {.takeaway}
+Every society ranks its members. Chapter 8 asks what the ranking rests on, how Marx, Weber, and the functionalists explain it, and how people move up or down.
+:::
+
+## Income and Wealth Are Not the Same Thing
+
+- **Income** — salaries and wages, interest on savings, stock dividends, and rental income: money that **comes in**
+- **Wealth** — all of a person's material assets, including land, stocks, and other property: what a person **owns**
+
+::: {.center}
+![](../../../assets/chapter_08_assets/income_and_wealth.svg){fig-alt="Four income sources on the left: salaries and wages, interest on savings, stock dividends, and rental income. Arrows lead to a large box labelled wealth, all of a person's material assets, containing land, stocks, and other property. A dashed arrow returns from wealth to income: wealth can produce income, as shares pay dividends and buildings pay rent." style="max-height: 360px !important;"}
+:::
+
+::: {.example-box}
+**From class:** a monthly ministry salary, the rent from an investment building, and the yearly dividend on bank shares are **income**. A chalet in Khiran, the bank shares themselves, and land inherited from a grandfather are **wealth**.
+:::
+
+## Four Systems of Stratification: Slavery, Castes, Estates, and Social Classes {.smaller}
+
+::: {.center}
+![](../../../assets/chapter_08_assets/four_systems_continuum.svg){fig-alt="Four cards arranged from closed to open. Slavery: people are owned by others and treated as property. Castes: hereditary ranks, usually religiously dictated, with marriage within the caste. Estates: in feudal Europe, nobles owned land and peasants worked it in exchange for protection. Social classes: a ranking based on economic position in which achievement can change one's place. An arrow runs from closed systems, where position is ascribed at birth, to open systems, where achieved status can bring mobility." style="max-height: 380px !important;"}
+:::
+
+| System | What the ranking rests on | Clue words |
+|---|---|---|
+| **Slavery** | People are **owned** by others and treated as property | "owned," "property" |
+| **Castes** | **Hereditary** ranks, usually set by **religion**. Children take their parents' rank and marry within their caste | "born into," "religion," "marry within the group" |
+| **Estates** | The feudal system: nobles **own the land**; peasants work it in exchange for protection | "nobles," "peasants," "land" |
+| **Social classes** | **Economic position**. Achievement can change a person's place | "can move up through work or education" |
+
+::: {.small}
+Example from class: the caste system is associated with Hinduism in India, with four major castes, the **varnas**.
+:::
+
+## Marx: False Consciousness and Class Consciousness {.smaller}
+
+:::: {.columns}
+::: {.column width="78%"}
+- **Bourgeoisie** — the capitalist class, which owns the factories and machinery. **Proletariat** — the working class
+- **False consciousness** — an attitude held by members of a class that does **not** reflect their objective position. A worker accepts the owners' view of the world
+- **Class consciousness** — an awareness that all workers share common interests, and of the need for **collective** action
+:::
+
+::: {.column width="22%"}
+::: {.center}
+![](../../../assets/chapter_08_assets/marx.jpg){fig-alt="Portrait photograph of Karl Marx with a full white beard." style="max-height: 280px !important;"}
+:::
+
+::: {.small .center}
+Karl Marx (1818–1883). Public domain.
+:::
+:::
+::::
+
+::: {.center}
+![](../../../assets/chapter_08_assets/false_vs_class_consciousness.svg){fig-alt="Two panels. False consciousness: a single worker says, I am being exploited by my boss, and thinks as an individual. Class consciousness: a group of workers say, we are all exploited by the bourgeoisie, and see a shared interest and act together." style="max-height: 300px !important;"}
+:::
+
+::: {.takeaway}
+Listen for "I" and "we." A worker who trusts that hard work alone will lift him above the others, or who defends the owners' profits, shows false consciousness. Workers who see a shared interest and act together show class consciousness.
+:::
+
+## Practice from Class: False Consciousness or Class Consciousness?
+
+::: {.board}
+How would Marx classify each statement?
+:::
+
+1. "My manager is unfair. I'll move to a better company."
+2. "If I work harder than everyone else on the team, I'll make partner."
+3. "Every junior engineer here is paid less each year while the partners' bonuses grow. We should negotiate together."
+4. "The owner deserves the profits. He took the risk."
+5. "Every nurse on this ward is overworked. Let's write one letter, signed by all of us."
+
+::: {.fragment}
+**False consciousness:** 1, 2, and 4. Each treats the problem as individual, or accepts the owner's justification. **Class consciousness:** 3 and 5. Each sees a shared position and proposes collective action.
+:::
+
+## Weber: Class, Status, and Power Do Not Always Match
+
+:::: {.columns}
+::: {.column width="22%"}
+::: {.center}
+![](../../../assets/chapter_08_assets/weber.jpg){fig-alt="Portrait photograph of Max Weber in 1918." style="max-height: 340px !important;"}
+:::
+
+::: {.small .center}
+Max Weber (1864–1920). Public domain.
+:::
+:::
+
+::: {.column width="78%"}
+::: {.center}
+![](../../../assets/chapter_08_assets/weber_three_dimensions.svg){fig-alt="Three cards. Class: people with a similar level of wealth and income. Status group: people with the same prestige or lifestyle. Power: the ability to exercise one's will over others. A banner notes that the three rankings often coincide but not always: a successful pickpocket may share an income class with a college professor, yet the thief holds low status."}
+:::
+:::
+::::
+
+- No single characteristic, such as money, defines a person's position. Each of us holds **three rankings**, and they do not always match. A successful **pickpocket** may earn as much as a **professor**, yet the professor holds far more status
+
+## Prestige and Esteem
+
+- **Prestige** — the respect an **occupation** holds in a society. Prestige belongs to the **job**, not to the person who holds it
+- **Esteem** — the reputation a **specific person** has earned within an occupation
+- A hair stylist may have his clients' esteem but lacks the prestige of a corporate executive
+
+::: {.takeaway}
+Ask where the respect comes from. If anyone in that job would receive it, it is prestige. If this particular person earned it, it is esteem.
+:::
+
+## Veblen: Conspicuous Consumption
+
+:::: {.columns}
+::: {.column width="76%"}
+- **Conspicuous consumption** — Thorstein Veblen's term for buying goods not to survive but to **flaunt** wealth and social standing: more cars than a person can reasonably use, or a home with more rooms than anyone can occupy
+- Interactionists study how social class shows up in this kind of lifestyle display
+:::
+
+::: {.column width="24%"}
+::: {.center}
+![](../../../assets/chapter_08_assets/veblen.jpg){fig-alt="Portrait photograph of Thorstein Veblen, an older man with a moustache and goatee." style="max-height: 340px !important;"}
+:::
+
+::: {.small .center}
+Thorstein Veblen (1857–1929). Public domain.
+:::
+:::
+::::
+
+::: {.question-box}
+The key word is **display**. If an item is bought mainly so that others will see it, Veblen would call it conspicuous consumption.
+:::
+
+::: {.small}
+Another term you may see as an option: **dominant ideology** — beliefs that help the powerful keep their position. It is a conflict concept, not a form of buying.
+:::
+
+## The Functionalist View of Stratification: Davis and Moore {.smaller}
+
+- **Kingsley Davis and Wilbert Moore** (1945): society must fill its most important positions with talented people. Rewards, such as money and prestige, depend on a position's **importance** and the **scarcity** of qualified people
+- Their question: would anyone study for many years to become a physician if a street cleaner earned as much money and respect? Without bigger rewards, fewer people would train for difficult jobs
+- So inequality is **necessary** to motivate people to fill important positions
+
+| | **Functionalist** | **Conflict** | **Interactionist** |
+|---|---|---|---|
+| **Key thinkers** | Davis and Moore | Marx | Veblen |
+| **View of stratification** | Unequal rewards motivate people to fill important positions; a source of **stability** | The powerful control scarce resources and want to keep them; a source of **tension** | Class shows up in lifestyles that people display, such as conspicuous consumption |
+
+::: {.takeaway}
+If a statement says inequality is useful or necessary for society, it is functionalist.
+:::
+
+## Absolute Poverty and Relative Poverty
+
+- **Absolute poverty** — a minimum level of subsistence that no family should be expected to live below. The family cannot meet basic needs such as food and shelter
+- **Relative poverty** — a floating standard: people at the bottom are judged disadvantaged **in comparison with the nation as a whole**, even if they can meet basic needs
+
+::: {.takeaway}
+Absolute poverty asks, "Can this family survive?" Relative poverty asks, "How far behind everyone else is this family?"
+:::
+
+## Social Mobility: Horizontal and Vertical
+
+::: {.center}
+![](../../../assets/chapter_08_assets/mobility_ladder.svg){fig-alt="A vertical prestige scale. An elementary school teacher scores 60. Moving to police officer, also 60, is horizontal mobility. Moving to lawyer, 76, is upward vertical mobility. Moving to bank teller, 50, is downward vertical mobility." style="max-height: 480px !important;"}
+:::
+
+- **Horizontal mobility** — a move to a position of the **same rank**
+- **Vertical mobility** — a move to a **different rank**: **upward** or **downward**
+
+## Intergenerational and Intragenerational Mobility {.smaller}
+
+:::: {.columns}
+::: {.column width="66%"}
+| | Compares | Examples |
+|---|---|---|
+| **Intergenerational** | A child's position with the **parents'** | A plumber whose father was a physician: **downward**. A pearl diver's granddaughter who becomes a petroleum engineer: **upward** |
+| **Intragenerational** | Positions **within one adult's working life** | A teacher's aide who becomes superintendent: **upward**. An accountant who drives a taxi after his firm goes bankrupt: **downward** |
+:::
+
+::: {.column width="34%"}
+::: {.center}
+![](../../../assets/chapter_08_assets/kuwait_pearl_diver_villiers_1939.jpg){fig-alt="Black-and-white photograph of a pearl diver surfacing beside a dhow, gripping a rope as he draws breath." style="max-height: 340px !important;"}
+:::
+
+::: {.small .center}
+A diver with the Kuwaiti pearling fleet, 1939. Alan Villiers, © National Maritime Museum, Greenwich.
+:::
+:::
+::::
+
+::: {.takeaway}
+Ask who is being compared. *Inter-* means between generations: a person and a parent or grandparent. *Intra-* means within one life: a person and his or her younger self.
+:::
+
+## Chapter 8 Practice Questions {.smaller}
+
+:::: {.columns}
+::: {.column width="50%"}
+**1.** Ahmad's father drove a taxi. Ahmad is now a surgeon. This is:
+
+A. horizontal mobility\
+B. intragenerational mobility\
+C. upward intergenerational mobility\
+D. downward intergenerational mobility
+
+::: {.fragment}
+**Answer: C.** Ahmad is compared with his father, and he moved up.
+:::
+
+**2.** Families drive across the city to one trusted mechanic. In Weber's terms, he has earned high ______, though his occupation has modest ______.
+
+A. prestige; esteem\
+B. esteem; prestige\
+C. power; status\
+D. income; wealth
+
+::: {.fragment}
+**Answer: B.** Esteem belongs to the person; prestige belongs to the job.
+:::
+:::
+
+::: {.column width="50%"}
+**3.** A family cannot afford enough food or safe shelter. Which concept describes its situation?
+
+A. Relative poverty\
+B. Absolute poverty\
+C. False consciousness\
+D. Horizontal mobility
+
+::: {.fragment}
+**Answer: B.** The family is below a minimum level of subsistence.
+:::
+
+**4.** People are owned by others and treated as property. This system of stratification is:
+
+A. slavery\
+B. castes\
+C. estates\
+D. social classes
+
+::: {.fragment}
+**Answer: A.**
+:::
+:::
+::::
+
+# Chapter 9: Global Inequality {background-color="#1B2A4A"}
+
+::: {.takeaway}
+Why are some nations rich and others poor? Chapter 9 looks at colonial history, the world economic system, multinational corporations, and the idea of modernization.
+:::
+
+## Colonialism and Neocolonialism
+
+- **Colonialism** — a foreign power maintains **political, social, economic, and cultural domination** over a people for an extended period: **rule by outsiders**
+- **Neocolonialism** — **continuing dependence** on, and foreign domination by, more industrialized nations, including former colonial masters, **after independence**. Former colonies still depend on them for experts, investment money, and manufactured goods
+
+::: {.center}
+![](../../../assets/chapter_09_assets/colonialism_to_neocolonialism.svg){fig-alt="Three cards linked by arrows. Colonialism: rule by outsiders, in which a foreign power holds political, social, economic, and cultural domination for an extended period. Independence: by the 1980s most former colonies had their own governments. Neocolonialism: continuing dependence on industrialized nations for managerial and technical expertise, investment capital, and manufactured goods. A banner reads: political rule ended; economic dependence and foreign domination continued." style="max-height: 420px !important;"}
+:::
+
+::: {.takeaway}
+Colonialism is rule by outsiders. Neocolonialism is the dependence that continues after the outsiders' rule ends.
+:::
+
+## Wallerstein's World Systems Analysis: Core, Semiperiphery, and Periphery {.smaller}
+
+:::: {.columns}
+::: {.column width="55%"}
+- Immanuel Wallerstein divided the global economy into nations that **control wealth** and nations from which **resources are taken**
+- **Core:** rich industrialized nations such as the **United States, Japan, and Germany**
+- **Semiperiphery:** countries with marginal economic status, such as **Ireland and South Korea**
+- **Periphery:** the poor developing countries of **Asia, Africa, and Latin America**
+- **Colonies**, by contrast, are peoples under colonial rule, not a category in Wallerstein's system
+:::
+
+::: {.column width="45%"}
+::: {.center}
+![](../../../assets/chapter_09_assets/figure_9_2.png){fig-alt="Figure 9-2, world systems analysis, drawn as three nested zones. Core: Canada, France, Germany, Japan, United Kingdom, United States. Semiperiphery: China, India, Mexico, Pakistan, Panama, Russia, Turkey. Periphery: Afghanistan, Bolivia, Chad, Egypt, Haiti, Indonesia, Iran, Philippines, Vietnam." style="max-height: 640px !important;"}
+:::
+:::
+::::
+
+## Multinational Corporations and Globalization {.smaller}
+
+:::: {.columns}
+::: {.column width="60%"}
+- **Multinational corporations** — commercial organizations **headquartered in one country** that do business **throughout the world**
+- **Globalization** — the worldwide integration of government policies, cultures, social movements, and financial markets through **trade and the exchange of ideas**
+- **Modernization** — the process through which periphery nations move from traditional institutions to those of more developed societies
+- A **monopoly**, which sometimes appears as an option, is control of a market by a single business firm (Chapter 14)
+:::
+
+::: {.column width="40%"}
+::: {.center}
+![](../../../assets/chapter_09_assets/garment_factory_bangladesh.jpg){fig-alt="A large garment factory floor in Bangladesh, with rows of workers at sewing machines." style="max-height: 300px !important;"}
+:::
+
+::: {.small .center}
+A multinational's factory in Bangladesh, 2012. Fahad Faisal, CC BY-SA 3.0.
+:::
+:::
+::::
+
+::: {.takeaway}
+Globalization is about countries becoming **connected**. Modernization is about one country **changing** its institutions. Neocolonialism is about one country **depending** on another.
+:::
+
+## Functionalist and Conflict Views of Multinational Corporations
+
+::: {.center}
+![](../../../assets/chapter_09_assets/mnc_two_views.svg){fig-alt="Two panels. Functionalist view, multinationals can help developing nations: they bring jobs and industry where subsistence farming was the only means of survival; they spread inventions and innovations from industrialized nations; they make nations interdependent, which may keep disputes from becoming serious conflict. Conflict view, multinationals exploit workers for profit: they move factories to wherever labor is cheapest, as Nike moved from the United States to Korea to Indonesia to Vietnam; they benefit from weak unions and antilabor laws passed to create a climate for investment; they increase inequality within host nations and force out local businesses." style="max-height: 560px !important;"}
+:::
+
+::: {.small}
+Conflict theorists conclude that, on the whole, multinationals have a **negative** social impact on workers in **both** industrialized and developing nations. **Dependency theory**, another conflict approach, holds that developing nations stay weak and subservient to core nations.
+:::
+
+## Practice from Class: Functionalist or Conflict View of Multinationals?
+
+::: {.board}
+Which perspective would make each claim?
+:::
+
+1. "The new factory gave our village its first paid jobs."
+2. "The company left for a cheaper country as soon as workers asked for a raise."
+3. "Engineers trained by the foreign firm later started their own companies."
+4. "Two countries that trade this much will think twice before going to war."
+5. "The new beach hotels are booming, but farm incomes have not moved."
+6. "The government banned strikes to keep the investors happy."
+
+::: {.fragment}
+**Functionalist:** 1, 3, and 4 (jobs, the spread of new technology, interdependence). **Conflict:** 2, 5, and 6 (moving to cheap labor, inequality inside the host nation, antilabor laws).
+:::
+
+## Is "Modernization" an Ethnocentric Term?
+
+- Many sociologists note that *modernization* and even *development* carry an **ethnocentric bias** (Chapter 3)
+- The unstated assumption: "they," people in developing nations, want to become more like **"us,"** people in core industrialized nations
+
+::: {.center}
+![](../../../assets/chapter_09_assets/bell_modernization.svg){fig-alt="Six rows, each with an arrow from a traditional trait to a modern one: rural to urban; less literate to literate; agricultural to industrial; simple to sophisticated transportation and media; extended family to nuclear family; allegiance to parents and priests to allegiance to government officials." style="max-height: 460px !important;"}
+:::
+
+::: {.question-box}
+Who decides what counts as "modern"? Recall ethnocentrism from Chapter 3: judging another culture by the standards of your own.
+:::
+
+## Chapter 9 Practice Questions {.smaller}
+
+:::: {.columns}
+::: {.column width="50%"}
+**1.** In world systems analysis, Ireland and South Korea are:
+
+A. core nations\
+B. semiperiphery nations\
+C. periphery nations\
+D. colonies
+
+::: {.fragment}
+**Answer: B.** Marginal economic status, between core and periphery.
+:::
+
+**2.** In world systems analysis, the poor developing countries of Asia, Africa, and Latin America are:
+
+A. core nations\
+B. semiperiphery nations\
+C. periphery nations\
+D. multinational corporations
+
+::: {.fragment}
+**Answer: C.**
+:::
+:::
+
+::: {.column width="50%"}
+**3.** True or false: functionalists argue that multinational corporations bring jobs and new technology to developing nations.
+
+A. True\
+B. False
+
+::: {.fragment}
+**Answer: A.**
+:::
+
+**4.** A foreign power rules a people for a long time, then leaves. The people's own government takes over, but the country still depends on the former ruler's experts and investment. The second stage is:
+
+A. colonialism\
+B. neocolonialism\
+C. modernization\
+D. globalization
+
+::: {.fragment}
+**Answer: B.** Dependence continues after independence.
+:::
+:::
+::::
+
+# Chapter 12: The Family and Household Diversity {background-color="#1B2A4A"}
+
+::: {.takeaway}
+Living at home, marrying later, choosing a spouse: each feels like a private decision. Chapter 12 shows the social rules and patterns behind each one.
+:::
+
+::: {.center}
+![](../../../assets/chapter_12_assets/friday_lunch_ai.jpg){fig-alt="Three generations of a Kuwaiti family share Friday lunch around a platter of machboos at the grandparents' home." style="max-height: 400px !important;"}
+:::
+
+## Nuclear, Extended, and Accordion Families
+
+::: {.center}
+![](../../../assets/chapter_12_assets/family_types.svg){fig-alt="Two cards. Nuclear family: a married couple and their unmarried children living together. Extended family: relatives such as grandparents, aunts, or uncles live in the same home as parents and their children." style="max-height: 460px !important;"}
+:::
+
+- **Nuclear family** — a married couple and their unmarried children living together, with no other relatives
+- **Extended family** — relatives such as grandparents, aunts, or uncles live in the same home as parents and their children
+- **Accordion family** — a family that expands and contracts as adult children leave and return home
+- **Stepfamily** — a family formed when a parent remarries. Stepparents and stepchildren go through **resocialization** (Chapter 4), learning new roles
+
+## Monogamy, Serial Monogamy, Polygyny, and Polyandry
+
+:::: {.columns}
+::: {.column width="50%"}
+- **Monogamy** — one partner
+- **Serial monogamy** — several spouses in a lifetime, but only **one at a time**
+- **Polygamy** — several husbands or wives **at the same time**
+    - **Polygyny** — one man married to more than one woman
+    - **Polyandry** — one woman married to more than one man
+:::
+
+::: {.column width="50%"}
+::: {.center}
+![](../../../assets/chapter_12_assets/marriage_forms.svg){fig-alt="A tree. Monogamy, one partner, leads to serial monogamy. Polygamy, several husbands or wives at the same time, divides into polygyny, one man with several wives, and polyandry, one woman with several husbands." style="max-height: 400px !important;"}
+:::
+
+<!-- ::: {.example-box} -->
+<!-- **From class:** among **Tibetans**, a woman may marry several brothers: **polyandry**. Among the **Betsileo** of Madagascar, a man has a wife in each village where he grows rice: **polygyny**. -->
+<!-- ::: -->
+:::
+::::
+
+::: {.small}
+*Gyn-* is Greek for woman; *andr-* is Greek for man. Polygyny means many wives; polyandry means many husbands.
+:::
+
+## Bilateral, Patrilineal, and Matrilineal Descent
+
+::: {.center}
+![](../../../assets/chapter_12_assets/descent_patterns.svg){fig-alt="Three cards. Bilateral descent: both sides of the family count equally. Patrilineal descent, from the Latin pater, father: only the father's relatives count for property, inheritance, and emotional ties. Matrilineal descent, from the Latin mater, mother: only the mother's relatives count." style="max-height: 420px !important;"}
+:::
+
+<!-- :::: {.columns} -->
+<!-- ::: {.column width="58%"} -->
+- **Bilateral** — both sides of the family count equally
+- **Patrilineal** — only the **father's** relatives count for property, inheritance, and emotional ties
+- **Matrilineal** — only the **mother's** relatives count
+<!-- ::: -->
+
+<!-- ::: {.column width="42%"} -->
+<!-- <!-- ::: {.question-box} --> 
+<!-- <!-- From class: Arabic has two words for uncle, **ʿamm** (father's brother) and **khāl** (mother's brother). English has one. *Pater* means father; *mater* means mother. --> 
+<!-- <!-- ::: --> 
+<!-- ::: -->
+<!-- :::: -->
+
+## Familism
+
+:::: {.columns}
+::: {.column width="55%"}
+- **Familism** — pride in the **extended family**, expressed through close ties and strong obligations to kin outside the immediate family. Schaefer describes it among Mexican Americans
+- Two terms that sometimes appear as options:
+    - **Patriarchy** — men are expected to dominate all family decision making
+    - **Homogamy** — choosing a spouse similar to oneself
+:::
+
+::: {.column width="45%"}
+::: {.example-box}
+**Familism in Kuwait, from class**
+
+- Families gather every week at the grandparents' house
+- Relatives visit in Ramadan and Eid, attend each other's weddings and condolence gatherings, and help one another
+- When a match is proposed, families "ask about" each other's reputation
+:::
+:::
+::::
+
+## Hochschild's Second Shift
+
+:::: {.columns}
+::: {.column width="64%"}
+- Feminist sociologists study gender roles in child care and housework
+- Arlie **Hochschild** calls the child care and housework that employed women do **after their paid work** the **second shift**
+- For many women, the second shift now includes the care of **aging parents** too
+
+::: {.center}
+![](../../../assets/chapter_12_assets/second_shift.svg){fig-alt="A day runs from morning to night. The first shift is paid work. The second shift is unpaid work at home: child care, housework, and, for many women, the care of aging parents." style="max-height: 300px !important;"}
+:::
+:::
+
+::: {.column width="36%"}
+::: {.center}
+![](../../../assets/chapter_12_assets/hochschild.jpg){fig-alt="Portrait of sociologist Arlie Russell Hochschild." style="max-height: 340px !important;"}
+:::
+
+::: {.small .center}
+Arlie Russell Hochschild. Paul572, CC BY-SA 4.0.
+:::
+:::
+::::
+
+## Endogamy, Exogamy, and Homogamy
+
+::: {.center}
+![](../../../assets/chapter_12_assets/mate_selection_rules.svg){fig-alt="Three cards. Endogamy, from the Greek endon, within: marry within a group; marriage with others is prohibited. Exogamy, from the Greek exo, outside: marry outside certain groups, usually one's family or certain kin. Homogamy, like marries like: a conscious or unconscious tendency to choose a mate similar to oneself." style="max-height: 480px !important;"}
+:::
+
+- The **prohibition on marrying close relatives**, found in almost every society, is a rule of **exogamy**: it pushes marriage outside the family
+
+## Endogamy, Exogamy, and Homogamy: What Each Is and Is Not {.smaller}
+
+| | What it is | Example of what it **is** | Example of what it is **not** |
+|---|---|---|---|
+| **Endogamy** | A **rule**: marry **within** a group | A family expects their son to marry within the same religious community | The ban on marrying a brother or sister. That rule pushes marriage **outside** the family, so it is exogamy |
+| **Exogamy** | A **rule**: marry **outside** certain groups, usually your own family or certain kin | No one may marry a brother or sister. Among the Yanomami, the child of your mother's sister is forbidden | A student marries someone from another country she met while studying abroad. No rule required it, so this is a personal choice, not exogamy |
+| **Homogamy** | A **tendency**: choose someone **similar** to yourself, consciously or not | Two engineers with similar personalities who both love camping in the desert marry | A family requires their daughter to marry within the same religious community. A rule set by others is endogamy |
+
+::: {.takeaway}
+Endogamy and exogamy are **rules** that a group sets and enforces. Homogamy is a **pattern** in people's own choices.
+:::
+
+## People Now Marry Later, in the United States and in Kuwait
+
+:::: {.columns}
+::: {.column width="55%"}
+- In **1950**, U.S. men first married at about **23** and women at **20**. In **2019**, the averages were almost **30** for men and **28** for women. In most countries, people now marry in their late 20s or 30s
+- **Kuwaitis marry later too.** Kuwaiti women's average age at first marriage rose from **18.9** in **1965** to about **26** in **2021**
+:::
+
+::: {.column width="45%"}
+::: {.center}
+![](../../../assets/chapter_12_assets/marriage_age_1950_2019.svg){fig-alt="Two arrows on an age scale. Men: from 23 in 1950 to almost 30 in 2019. Women: from 20 in 1950 to 28 in 2019." style="max-height: 420px !important;"}
+:::
+:::
+::::
+
+## Why "One in Two Marriages Ends in Divorce" Is Misleading {.smaller}
+
+:::: {.columns}
+::: {.column width="50%"}
+- The figure divides **this year's divorces**, from couples who married in many different years, by **this year's marriages**. The two groups are mostly **different couples**
+- Following the same couples gives a different answer: about **70 percent** of U.S. marriages from the 1990s were still intact in late 2014
+- **Kuwait repeated the mistake.** In 2025, a newspaper headline said "Half of marriages end in divorce," based on six months of divorces and six months of marriage contracts
+:::
+
+::: {.column width="50%"}
+::: {.center}
+![](../../../assets/chapter_12_assets/divorce_rate_math.svg){fig-alt="Two boxes divided by each other. This year's divorces come from couples who married in many different decades. This year's marriages come only from couples who married this year. A banner reads: follow the same couples instead; about 70 percent of 1990s marriages were intact in late 2014." style="max-height: 560px !important;"}
+:::
+:::
+::::
+
+## Chapter 12 Practice Questions {.smaller}
+
+:::: {.columns}
+::: {.column width="50%"}
+**1.** Among Tibetans, a woman may be married to two or more brothers at the same time. This is:
+
+A. polygyny\
+B. polyandry\
+C. serial monogamy\
+D. bilateral descent
+
+::: {.fragment}
+**Answer: B.** One woman, several husbands.
+:::
+
+**2.** Two pharmacists with the same hobbies and similar personalities marry. No one required them to. This is:
+
+A. endogamy\
+B. exogamy\
+C. homogamy\
+D. familism
+
+::: {.fragment}
+**Answer: C.** A tendency, not a rule.
+:::
+:::
+
+::: {.column width="50%"}
+**3.** In this descent system, both the mother's and the father's relatives count equally. It is called:
+
+A. patrilineal descent\
+B. matrilineal descent\
+C. bilateral descent\
+D. patriarchy
+
+::: {.fragment}
+**Answer: C.**
+:::
+
+**4.** A divorced doctor marries again; he has had two wives in his life, but only one at a time. This is:
+
+A. polygyny\
+B. serial monogamy\
+C. polyandry\
+D. the accordion family
+
+::: {.fragment}
+**Answer: B.**
+:::
+:::
+::::
+
+# Chapter 14: Government and the Economy {background-color="#1B2A4A"}
+
+::: {.takeaway}
+Who decides how a society's resources are used, and why do people obey? Chapter 14 compares economic systems, sources of power, types of government, and theories of who really rules.
+:::
+
+## Capitalism, Socialism, and Communism
+
+::: {.center}
+![](../../../assets/chapter_14_assets/economic_systems.svg){fig-alt="Three cards. Capitalism: the means of production are held largely in private hands, and the main incentive is accumulating profits. Socialism: the means of production and distribution are owned collectively, and the goal is to meet people's needs rather than maximize profits. Communism: all property is communally owned, and no social distinctions are made on the basis of people's ability to produce." style="max-height: 520px !important;"}
+:::
+
+- **Capitalism** — **private owners** hold the means of production, and the main goal is **profit**
+- **Socialism** — the means of production are owned **collectively**, and the goal is to **meet people's needs**
+- **Communism** — **all property** is communally owned
+
+## The Informal Economy {.smaller}
+
+- **Informal economy** — transfers of money, goods, or services that take place but are **not reported to the government**. Participants avoid taxes and regulations
+- Examples: trading services, selling goods on the street, and off-the-books child care, housecleaning, and repairs
+- Do not confuse it with the **sharing economy** (renting an underused asset through a platform such as Uber or Airbnb) or with **offshoring** (sending work to foreign contractors)
+
+::: {.board}
+From class: formal or informal?
+:::
+
+:::: {.columns}
+::: {.column width="50%"}
+1. A tutor gives private physics lessons before finals for cash
+2. A pharmacist works shifts at a hospital pharmacy
+3. A home baker takes cake orders through Instagram, with no license
+:::
+
+::: {.column width="50%"}
+4. One student fixes another's laptop in exchange for statistics lessons
+5. A licensed café sells coffee through a delivery app
+6. A cousin repairs neighbors' cars on weekends for cash
+:::
+::::
+
+::: {.fragment}
+**Informal:** 1, 3, 4, and 6. **Formal:** 2 and 5. Any informal case becomes formal once it is licensed and reported.
+:::
+
+## Weber on Power: Force, Influence, and Authority
+
+- **Power** — in Max Weber's definition, the ability to exercise one's will over others, even when they resist
+
+::: {.center}
+![](../../../assets/chapter_14_assets/sources_of_power.svg){fig-alt="Three cards. Force: the actual or threatened use of coercion to impose one's will on others. Influence: power exercised through persuasion, as through a newspaper editorial, expert testimony, or a social media influencer. Authority: institutionalized power recognized by the people over whom it is exercised." style="max-height: 440px !important;"}
+:::
+
+- **Force** — the actual or threatened use of **coercion**
+- **Influence** — power exercised through **persuasion**. No one is forced, and no rule requires anything
+- **Authority** — power that people **recognize as legitimate**
+
+## Weber's Three Types of Authority
+
+::: {.center}
+![](../../../assets/chapter_14_assets/weber_authority.svg){fig-alt="Three cards. Traditional authority: legitimate power conferred by custom and accepted practice, as with a monarch who inherits the crown or a tribal chief. Rational-legal authority: power made legitimate by law, meaning written rules such as a constitution. Charismatic authority: power made legitimate by a leader's exceptional personal or emotional appeal." style="max-height: 460px !important;"}
+:::
+
+| Clue words in a question | Type |
+|---|---|
+| "custom," "always been done this way," "inherited" | **Traditional** |
+| "law," "constitution," "written rules," "regulations" | **Rational-legal** |
+| "personal appeal," "devoted followers," "exceptional leader" | **Charismatic** |
+
+## Practice from Class: Force, Influence, or Which Type of Authority?
+
+::: {.board}
+Classify each case as force, influence, or traditional, rational-legal, or charismatic authority.
+:::
+
+1. A traffic officer stops a driver on the Fifth Ring Road and writes a ticket
+2. The dean approves a student's request for an extra course, citing university regulations
+3. The eldest uncle settles a family disagreement, because that is how the family has always done it
+4. Classmates will join any campaign that one admired student leader backs
+5. A beauty influencer's review sells out a new perfume in a weekend
+6. A government imprisons a political dissident
+
+::: {.fragment}
+**Answers:** 1 and 2 rational-legal · 3 traditional · 4 charismatic · 5 influence · 6 force
+:::
+
+## Monarchy, Oligarchy, Totalitarianism, and Representative Democracy {.smaller}
+
+:::: {.columns}
+::: {.column width="62%"}
+- **Monarchy** — a government headed by a single member of a **royal family**, usually by inheritance
+- **Oligarchy** — **a few** individuals rule
+- **Totalitarianism** — virtually **complete government control and surveillance** over all aspects of social and political life
+- **Representative democracy** — certain individuals are **elected to speak for the people**
+:::
+
+::: {.column width="38%"}
+::: {.center}
+![](../../../assets/chapter_14_assets/s36_pyongyang_mass_games_2019.jpg){fig-alt="A stadium at night. Thousands of performers fill the field, and a wall of spectators holding coloured cards forms a giant slogan in Korean." style="max-height: 320px !important;"}
+:::
+
+::: {.small .center}
+Mass Games, Pyongyang, 2019. Jan Engelhardt, CC BY-SA 4.0.
+:::
+:::
+::::
+
+::: {.example-box}
+**Totalitarianism, from class:** Germany under Hitler, the Soviet Union in the 1930s, and North Korea today.
+:::
+
+## Elite and Pluralist Models of Power
+
+::: {.center}
+![](../../../assets/chapter_14_assets/figure_14_4.png){fig-alt="Figure 14-4, power elite models. On the left, C. Wright Mills's 1956 model is a pyramid. The top layer, the power elite, contains the corporate rich, the executive branch, and military leaders. The middle layer contains interest group leaders, legislators, and local opinion leaders. The bottom layer contains the unorganized, exploited masses. On the right, G. William Domhoff's 2014 model shows three overlapping circles: the social upper class, the corporate community, and the policy-planning network." style="max-height: 480px !important;"}
+:::
+
+| | **Power elite model** | **Pluralist model** |
+|---|---|---|
+| **Who holds power** | A small group of **business, government, and military** leaders (C. Wright Mills) | **Many competing groups**, with no single group in charge (Robert Dahl) |
+
+## Deindustrialization, Downsizing, Offshoring, and the Sharing Economy {.smaller}
+
+:::: {.columns}
+::: {.column width="62%"}
+- **Deindustrialization** — the systematic, widespread **withdrawal of investment** in factories and plants. When a company closes a plant and stops investing in a town, people lose jobs, and local stores lose customers
+- **Downsizing** — reductions in a company's workforce as part of deindustrialization
+- **Offshoring** — transferring work to **foreign contractors**, including office and professional work such as computer programming
+- **Sharing economy** — connecting owners of **underused assets** with others willing to pay to use them, such as Uber and Airbnb
+:::
+
+::: {.column width="38%"}
+::: {.center}
+![](../../../assets/chapter_14_assets/s63_packard_plant_detroit.jpg){fig-alt="A huge abandoned concrete factory with every window gone, overgrown with weeds." style="max-height: 420px !important;"}
+:::
+
+::: {.small .center}
+Deindustrialization: the abandoned Packard plant, Detroit, 2009. Albert Duce, CC BY-SA 3.0.
+:::
+:::
+::::
+
+## Practice from Class: Which Economic Trend Is This?
+
+::: {.board}
+Sharing economy, offshoring, deindustrialization, or downsizing?
+:::
+
+1. A family rents its Khiran chalet to strangers through an app on weekends it does not use
+2. A bank moves its customer-service call center to another country
+3. A car maker closes a plant and stops investing in the town
+4. A company eliminates two layers of middle managers to cut costs
+5. A student rents out her camera, for a fee, through a peer-to-peer app
+
+::: {.fragment}
+**Answers:** 1 and 5 sharing economy · 2 offshoring · 3 deindustrialization · 4 downsizing
+:::
+
+## Chapter 14 Practice Questions {.smaller}
+
+:::: {.columns}
+::: {.column width="50%"}
+**1.** In this economic system, the means of production are owned collectively, and the goal is to meet people's needs rather than to make a profit:
+
+A. capitalism\
+B. socialism\
+C. the informal economy\
+D. the sharing economy
+
+::: {.fragment}
+**Answer: B.**
+:::
+
+**2.** Robert Dahl found that different groups won on different issues, and no single group was in charge. His findings support the:
+
+A. power elite model\
+B. pluralist model\
+C. totalitarian model\
+D. oligarchy
+
+::: {.fragment}
+**Answer: B.**
+:::
+:::
+
+::: {.column width="50%"}
+**3.** A king rules because his father ruled before him, and his people accept that custom. This is:
+
+A. traditional authority\
+B. charismatic authority\
+C. rational-legal authority\
+D. influence
+
+::: {.fragment}
+**Answer: A.**
+:::
+
+**4.** A government is headed by a single member of a royal family, who inherited the position. This is a(n):
+
+A. monarchy\
+B. oligarchy\
+C. totalitarian state\
+D. representative democracy
+
+::: {.fragment}
+**Answer: A.**
+:::
+:::
+::::
+
+# Chapter 15: Health, Population, and the Environment {background-color="#1B2A4A"}
+
+::: {.takeaway}
+Who decides who is sick, what drives a population's growth, and why does the economy keep harming the environment? Chapter 15 treats each as a social question.
+:::
+
+## Parsons's Sick Role
+
+- **Sick role** — societal expectations about the attitudes and behavior of a person viewed as being ill (Talcott **Parsons**, a functionalist)
+    - **Exempted:** the sick are excused from normal responsibilities, such as work, and are generally not blamed for their condition
+    - **Obligated:** they must try to get well, including seeking **competent professional care**
+- Doctors act as **gatekeepers**: they certify who is ill and who has recovered
+
+::: {.takeaway}
+The sick role is a two-part bargain: society excuses you, and in return you must try to get better.
+:::
+
+## Medicalization of Society
+
+:::: {.columns}
+::: {.column width="50%"}
+- **Medicalization of society** — the growing role of medicine as a major institution of **social control**
+- Problems once handled at home, such as old age, anxiety, child development, and grief, are now diagnosed and treated by doctors
+:::
+
+::: {.column width="50%"}
+::: {.board}
+From class: which of these do doctors now diagnose and treat? Which would your grandparents have handled at home?
+:::
+
+1. Trouble sleeping during finals week
+2. A child who cannot sit still in class
+3. Snoring
+4. Grief that lasts months after a parent's death
+5. Nervousness before public speaking
+6. Wrinkles and aging skin
+:::
+::::
+
+::: {.small}
+Terms that may appear as options: **social epidemiology** — the study of how disease and health are distributed across a population. **Comorbidity** — more than one disorder in the same person.
+:::
+
+## Four Perspectives on Health and Illness {.smaller}
+
+| | **Functionalist** | **Conflict** | **Interactionist** | **Labeling** |
+|---|---|---|---|---|
+| **Major emphasis** | Control of the number of people who are considered sick | Overmedicalization; major inequities in health care | Doctor–patient relationship; interaction of medical staff | Definition of illness and health |
+| **Key idea** | The **sick role** | **Medicalization** | Medical school teaches students to **act like doctors** (Howard Becker) | **Labels** change how others treat us and how we see ourselves |
+
+- **Interactionist:** Becker found that medical school socializes students into the **role** of a doctor, not only into medical facts
+- **Labeling:** physicians can label people sick, as judges label people criminal. A label such as "diabetic" in a shared record can change how others treat a person
+
+## Practice from Class: Which Perspective on Health?
+
+::: {.board}
+Functionalist, conflict, interactionist, or labeling?
+:::
+
+1. "Once the clinic wrote 'diabetic' in her file, her manager began treating her as fragile."
+2. "Specialists settle in wealthy districts, so patients elsewhere wait months for an appointment."
+3. "A sick note excuses you from work, as long as you are trying to get better."
+4. "The doctor typed through the whole consultation and barely looked up."
+5. "Babies in the poorest countries die at many times the rate of babies in rich ones."
+6. "In medical school, students learned to act like doctors before they knew much medicine."
+
+::: {.fragment}
+**Answers:** 1 labeling · 2 conflict · 3 functionalist (the sick role) · 4 interactionist · 5 conflict · 6 interactionist (Becker)
+:::
+
+## Complementary, Alternative, and Holistic Medicine {.smaller}
+
+:::: {.columns}
+::: {.column width="50%"}
+- **Complementary** — a nonmainstream practice used **together with** conventional medicine
+- **Alternative** — a nonmainstream practice used **in place of** conventional medicine
+- **Holistic medicine** — treats the whole person: physical, mental, emotional, and spiritual
+:::
+
+::: {.column width="50%"}
+::: {.board}
+From class: complementary or alternative?
+:::
+
+1. A patient takes her diabetes medication and also drinks an herbal mixture from an attar shop
+2. A man stops his blood-pressure pills and relies on herbs instead
+3. After a back injury, a student combines physiotherapy with **hijama**
+4. A family treats a child's fever with **kay** instead of going to a clinic
+5. A patient prays for recovery the night before surgery
+
+::: {.fragment}
+**Complementary:** 1, 3, and 5. **Alternative:** 2 and 4.
+:::
+:::
+::::
+
+::: {.takeaway}
+The herb is the same in cases 1 and 2. What changes the answer is whether the patient keeps the conventional treatment.
+:::
+
+## Fertility, Mortality, and Migration
+
+- A society's norms and values shape the three components of population change:
+    - **Fertility** — the level of reproduction. It depends on the **age at which people marry** and on their use of contraception
+    - **Mortality** — the death rate. It depends on nutrition, immunization, sanitation, and health care
+    - **Migration** — the relatively permanent movement of people to a new place of residence. It depends on kinship ties, tolerance, and job opportunities
+
+::: {.question-box}
+From class: if the average age at marriage rises by five years, which component changes first?
+:::
+
+## The Demographic Transition {.smaller}
+
+:::: {.columns}
+::: {.column width="52%"}
+- **Demographic transition** — changes in birthrates and death rates during a nation's development
+    1. **Pretransition:** high birthrates and high death rates; **little growth**
+    2. **Transition:** death rates fall, mainly because **fewer infants die**, while birthrates stay high: **rapid growth**
+    3. **Posttransition:** low birthrates and low death rates; **little growth**
+
+::: {.example-box}
+**Kuwait, from class:** infant deaths fell from **117** per 1,000 in 1960 to **31** in 1980, while Kuwaiti women still had **6.6** children on average in 1980. Death rates fell first, and birthrates followed later.
+:::
+:::
+
+::: {.column width="48%"}
+::: {.center}
+![](../../../assets/chapter_15_assets/figure_15_6_a.png){fig-alt="Figure 15-6, the demographic transition. In stage I, births stay near 45 and deaths fluctuate near 40. In stage II, deaths fall steeply while births stay high, a gap labelled the period of rapid population growth. In stage III, births fall and deaths level off." style="max-height: 640px !important;"}
+:::
+:::
+::::
+
+## Four Views of the Environment {.smaller}
+
+| View | Associated with | The argument |
+|---|---|---|
+| **Treadmill of production** | Allan **Schnaiberg** | Capitalism must keep raising profits. It must always create more demand, buy natural resources as cheaply as possible, and make products quickly and cheaply, **whatever the damage to the environment** |
+| **Ecological modernization** | Critics of the conflict view | Environmentally friendly practices can serve **economic self-interest**: feed industrial waste back into production, and change consumption |
+| **Environmental justice** | — | The **poor and minorities** bear a disproportionate share of environmental hazards, as in Flint, Michigan |
+| **Human ecology** | Barry **Commoner** | "Everything is connected to everything else": people and their environment shape each other |
+
+::: {.question-box}
+From class: think of the phone upgraded every year. Who keeps the treadmill turning: consumers, companies, or the system?
+:::
+
+## Chapter 15 Practice Questions {.smaller}
+
+:::: {.columns}
+::: {.column width="50%"}
+**1.** A student combines physiotherapy with hijama after a back injury. The hijama is:
+
+A. alternative medicine\
+B. complementary medicine\
+C. medicalization\
+D. the sick role
+
+::: {.fragment}
+**Answer: B.** Used together with conventional treatment.
+:::
+
+**2.** Better sanitation and immunization lower a country's death rate. Which component of population change is affected?
+
+A. Fertility\
+B. Mortality\
+C. Migration\
+D. Medicalization
+
+::: {.fragment}
+**Answer: B.**
+:::
+:::
+
+::: {.column width="50%"}
+**3.** A factory captures its waste heat and sells it back as electricity, cutting both costs and emissions. This illustrates:
+
+A. the treadmill of production\
+B. environmental justice\
+C. ecological modernization\
+D. human ecology
+
+::: {.fragment}
+**Answer: C.** The green choice is also the profitable one.
+:::
+
+**4.** A poor neighborhood sits beside a highway and an incinerator, while wealthier neighborhoods do not. Which concept describes this?
+
+A. Environmental justice\
+B. Ecological modernization\
+C. The treadmill of production\
+D. The sick role
+
+::: {.fragment}
+**Answer: A.**
+:::
+:::
+::::
+
+# Ideas That Cross Chapters: Preparing for the Bonus Questions {background-color="#1B2A4A"}
+
+::: {.takeaway}
+Five ideas appear in more than one chapter, some from before the midterm. The bonus questions ask whether you can recognize the same idea in a new setting.
+:::
+
+## Labeling Theory in Chapter 7 (Deviance) and Chapter 15 (Health)
+
+:::: {.columns}
+::: {.column width="50%"}
+### Chapter 7: deviance
+
+- Howard **Becker**: "Deviant behavior is behavior that people so label"
+- Chambliss's Saints and Roughnecks behaved alike, but only the working-class Roughnecks were labeled delinquent
+:::
+
+::: {.column width="50%"}
+### Chapter 15: health
+
+- Physicians can label someone **sick**, just like judges label someone criminal
+- "Diabetic" in a shared medical record can change how a manager treats an employee
+:::
+::::
+
+::: {.takeaway}
+In both chapters, labeling theory says the same thing: a label changes how others treat and perceive us, and how we see ourselves.
+:::
+
+## Weber's Definition of Power in Chapter 8 and Chapter 14
+
+- **Power** — the ability to exercise one's will over others, even when they are reluctant. The definition is the same in both chapters
+- **Chapter 8:** power is one of Weber's three rankings, alongside class and status
+- **Chapter 14:** power comes from three sources: force, influence, and authority
+
+::: {.question-box}
+Do not confuse power with prestige or esteem. **Prestige** is the respect a **job** carries. **Esteem** is the reputation a **person** earns at work. **Power** is the ability to make others do what you want.
+:::
+
+## Marx After the Midterm: Chapters 8, 14, and 15
+
+| Chapter | Marx's idea |
+|---|---|
+| **8** | Many workers do not see that they are treated unfairly: **false consciousness** |
+| **14** | Government officials serve the capitalists who own the factories: Marx's **elite model** |
+| **15** | Poverty and hunger come from **capitalism** and the unequal distribution of resources, not from population growth. Marx rejected **Malthus**, who blamed population growing faster than food |
+
+::: {.takeaway}
+Marx's ideas are **conflict** ideas: inequality serves the powerful. Any claim that inequality is necessary or useful for society comes from the **functionalists**, such as Davis and Moore.
+:::
+
+## Lenski's Sociocultural Evolution in Chapters 5, 8, and 14
+
+- **Sociocultural evolution** — Gerhard **Lenski**'s approach to long-term social change. He groups societies mainly by their level of **technology**
+- **Chapter 5:** hunting-and-gathering, horticultural, agrarian, industrial, postindustrial, and postmodern societies
+- **Chapter 8:** more advanced technology produces a surplus, which makes greater inequality possible
+- **Chapter 14:** Lenski classifies preindustrial societies by how they organize the economy; an industrial society depends on machines
+
+## Oligarchy in Chapter 5 and Chapter 14
+
+:::: {.columns}
+::: {.column width="50%"}
+### Chapter 5: organizations
+
+- **Iron law of oligarchy** — Robert **Michels**'s principle that even a democratic organization will eventually be ruled by **a few** individuals
+:::
+
+::: {.column width="50%"}
+### Chapter 14: governments
+
+- **Oligarchy** — a form of government in which **a few** individuals rule
+:::
+::::
+
+::: {.takeaway}
+*Oligarchy* means rule by a small group, whether in a club or a national government. Compare **monarchy**, rule by one royal family member, and **democracy**, rule by the people.
+:::
+
+## Pairs of Terms That Are Easy to Confuse: Chapters 8 and 9 {.smaller}
+
+| Pair | The question that separates them |
+|---|---|
+| Income or wealth | Is it money coming in, or something you own? |
+| Absolute or relative poverty | Is the family below a fixed minimum, or far behind the rest of its own society? |
+| False consciousness or class consciousness | Does the worker accept the owners' view, or do workers see a shared interest and act together? |
+| Prestige or esteem | Does the respect belong to the job, or to the particular person? |
+| Intergenerational or intragenerational mobility | Is a person compared with a parent, or with his or her own earlier career? |
+| Horizontal or vertical mobility | Is the new position the same rank, or a different one? |
+| Castes or estates | Is rank fixed by religion and birth, or by who owns the land? |
+| Colonialism or neocolonialism | Do outsiders still rule, or has rule ended while dependence continues? |
+| Globalization or modernization | Is it worldwide connection through trade and ideas, or one nation moving from traditional to modern institutions? |
+| Functionalist or conflict view of multinationals | Do they bring jobs and technology, or exploit workers in every nation? |
+
+## Pairs of Terms That Are Easy to Confuse: Chapters 12, 14, and 15 {.smaller}
+
+| Pair | The question that separates them |
+|---|---|
+| Polygyny or polyandry | One man with several wives, or one woman with several husbands? |
+| Polygyny or serial monogamy | Several wives at the same time, or one after another? |
+| Patrilineal or bilateral descent | Does only the father's side count, or do both sides count equally? |
+| Endogamy or exogamy | Does the rule say marry **within** the group, or **outside** it? |
+| Nuclear or extended family | Do only parents and their children live together, or other relatives too? |
+| Influence or authority | Is it persuasion, or a recognized right to give orders? |
+| Traditional or rational-legal authority | Does the right to rule come from custom, or from written rules? |
+| Monarchy, oligarchy, or totalitarianism | Does one royal rule, do a few rule, or does the government control almost every part of life? |
+| Deindustrialization or offshoring | Is investment withdrawn from a town's factories, or is work sent to foreign contractors? |
+| Informal economy or sharing economy | Is a transaction hidden from the government, or is an underused asset rented through a platform? |
+| Complementary or alternative medicine | Is it used together with conventional medicine, or instead of it? |
+| Sick role or medicalization | Is it about what society expects of a sick person, or about medicine's growing control over everyday life? |
+| Treadmill of production or ecological modernization | Does capitalism necessarily harm the environment, or can green practices serve economic self-interest? |
+
+## Before the Exam
+
+- For every term in this review, say the definition in your own words and give one example from Kuwait
+- Redo the **classify activities** on these slides. They work the same way as most exam questions: a short scene, and a concept to name
+- Learn which theorist belongs to which perspective
+- On exam day, read every option before you choose. Answer every bonus question: a wrong bonus answer costs nothing
+
+::: {.takeaway}
+Most of these concepts describe something you have already seen in Kuwait: Friday lunch at your grandparents' house, a line outside a restaurant an influencer recommended, an engagement where families "ask about" each other. If you can name the pattern behind the scene, you are ready.
+:::
